@@ -10,20 +10,16 @@
       </form>
       <div class="home-actions"><a href="/datasety.html">Przeglądaj dane</a><a href="/kalkulatory.html">Wybierz kalkulator</a></div>
     </div>
+    $environment_atlas
     <nav class="home-routes" aria-labelledby="home-routes-title">
       <h2 id="home-routes-title">Co można obliczyć na podstawie danych poLCA?</h2>
       <ul>
-        <li><a href="/oblicz-energie-2025.html"><strong>Energia elektryczna</strong><span>Przelicz kWh na ślad węglowy i inne wskaźniki środowiskowe.</span></a></li>
-        <li><a href="/wyroby.html"><strong>Wyrób budowlany</strong><span>Znajdź dane i metody dla rodziny wyrobów ($family_total rodzin według rozporządzenia CPR 2024/3110).</span></a></li>
-        <li><a href="/zastosowanie-danych.html#budynek"><strong>Budynek</strong><span>Sprawdź, jak dobrać dane dla materiałów i etapu użytkowania budynku.</span></a></li>
+        <li><a href="/oblicz-energie-2025.html"><img class="home-route-photo" src="/images/strip-energy.jpg" width="560" height="190" loading="lazy" alt=""><strong>Energia elektryczna</strong><span>Przelicz kWh na ślad węglowy i inne wskaźniki środowiskowe.</span></a></li>
+        <li><a href="/wyroby.html"><img class="home-route-photo" src="/images/wyroby-beton.webp" width="560" height="190" loading="lazy" alt=""><strong>Wyrób budowlany</strong><span>Znajdź dane i metody dla rodziny wyrobów ($family_total rodzin według rozporządzenia CPR 2024/3110).</span></a></li>
+        <li><a href="/zastosowanie-danych.html#budynek"><img class="home-route-photo" src="/images/blog-en15804-a3-avs3plus.jpg" width="560" height="190" loading="lazy" alt=""><strong>Budynek</strong><span>Sprawdź, jak dobrać dane dla materiałów i etapu użytkowania budynku.</span></a></li>
       </ul>
     </nav>
-    <figure class="home-illustration">
-      <a class="home-map-link" href="/mapa-danych.html">
-        <span class="home-atlas-art"><picture><source media="(max-width: 760px)" srcset="/images/polca-atlas-mini.webp"><img src="/images/polca-atlas-rzezba.webp" fetchpriority="high" width="1496" height="992" alt="Energia wiatru w Szymankowie, budynki w Warszawie i kruszywa na Dolnym Śląsku."></picture>$atlas_labels</span>
-        <span class="home-map-caption"><strong>Mapa danych środowiskowych <span aria-hidden="true">→</span></strong><small>Energia, surowce, transport i budynki w Polsce</small></span>
-      </a>
-    </figure>
+
   </div>
 </section>
 <div class="portal-shell">

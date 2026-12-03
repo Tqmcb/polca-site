@@ -4,6 +4,8 @@ import json
 import math
 from html import escape
 
+from environment_atlas import ATLAS_HEAD, atlas
+
 
 def build(api):
     root, page = api['ROOT'], api['page']
@@ -89,7 +91,8 @@ def build(api):
         coordinate = (f' Położenie: <a href="{escape(item["coordinate_source"])}">źródło punktu orientacyjnego</a>.'
                       if item.get('coordinate_source') else '')
         source_rows.append(f'<li><strong>{escape(item["name"])}</strong> — <a href="{escape(item["source"])}">opis źródłowy</a>.{coordinate}</li>')
-    body = f'''<p class="map-measure">Przykłady energii, surowców, materiałów, transportu i budynków w polskim otoczeniu. Mapa pomaga rozpoznać tematy, których dotyczą dane środowiskowe.</p>
+    body = f'''{atlas(root, full=True)}
+<h2 id="ilustracja" class="atlas-detail-title">Gdzie w Polsce wytwarza się energię i materiały budowlane?</h2>
 <p class="portal-map-hint">Na telefonie przesuń mapę w bok, aby zobaczyć całość.</p>
 <figure class="portal-map-large" tabindex="0" role="region" aria-label="Mapa tematów danych, przewijana na małym ekranie"><a href="/images/polca-mapa-danych.svg" aria-label="Otwórz ilustrację mapy w pełnym rozmiarze"><img src="/images/polca-mapa-danych.svg" width="800" height="650" alt="Mapa Polski: wiatr, fotowoltaika, elektrownia, kruszywa, cement, transport i budynki oraz nazwy 13 miast."></a></figure>
 <div class="portal-prose"><h2>Od energii i surowców do budynku</h2>
@@ -97,10 +100,10 @@ def build(api):
 <p>Pracę z danymi można zacząć od <a href="/dane-wspolne.html">energii, paliw i transportu</a>, <a href="/wyroby.html">rodzaju wyrobu budowlanego</a> lub <a href="/zastosowanie-danych.html#budynek">zastosowania danych do budynku</a>.</p>
 <h2>Oznaczenia i położenie</h2>
 <p>Kontur Polski, rzeki i miasta pochodzą z <a href="https://www.naturalearthdata.com/">Natural Earth</a>. Linie prowadzą od szkiców do punktów odniesienia. Budynki przy Warszawie i transport przy Poznaniu są symbolami tematów, bez wskazania konkretnej inwestycji lub przewoźnika.</p>
-<p id="rzezba">Rzeźba terenu na stronie głównej pochodzi z <a href="https://registry.opendata.aws/terrain-tiles/">Mapzen Terrain Tiles</a>. Z tych samych danych wysokościowych opracowaliśmy cieniowanie mapy Polski i poziomice Łysogór widoczne w tle nagłówków portalu. Europejski model terenu wykorzystuje dane programu Copernicus finansowanego przez Unię Europejską (EU-DEM). Dane globalne udostępniły także Służba Geologiczna Stanów Zjednoczonych (USGS) i amerykańska Narodowa Administracja Oceaniczna i Atmosferyczna (NOAA). <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Wykaz twórców danych i warunki wykorzystania</a>.</p>
+<p id="rzezba">Rzeźba terenu na mapie pochodzi z <a href="https://registry.opendata.aws/terrain-tiles/">Mapzen Terrain Tiles</a>. Z tych samych danych wysokościowych opracowaliśmy cieniowanie mapy Polski i poziomice Łysogór widoczne w tle nagłówków portalu. Europejski model terenu wykorzystuje dane programu Copernicus finansowanego przez Unię Europejską (EU-DEM). Dane globalne udostępniły także Służba Geologiczna Stanów Zjednoczonych (USGS) i amerykańska Narodowa Administracja Oceaniczna i Atmosferyczna (NOAA). <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Wykaz twórców danych i warunki wykorzystania</a>.</p>
 <ul>{''.join(source_rows)}</ul>
 <p>Punkty farm i zakładów są orientacyjne w skali kraju. Nie określają granic ani położenia pojedynczego urządzenia; źródło punktu Szymankowa nie deklaruje dokładnej lokalizacji. Regiony kruszyw oznaczono przy Rogoźnicy i Morawicy. Dla Morawicy wykorzystano dane © <a href="https://www.openstreetmap.org/copyright">autorów OpenStreetMap</a>. Szkice przedstawiają typ obiektu, nie jego rzeczywisty wygląd.</p>
 <p>Osobny materiał z wartościami liczbowymi: <a href="/mapa-polski.html">zgłoszone emisje CO₂ z zakładów w Polsce — mapa i dane za 2024 rok</a>.</p></div>'''
     page('mapa-danych.html', 'Polska w danych środowiskowych',
          'Energia, surowce, transport i budynki — przykłady na mapie Polski.', body,
-         head_extra='<link rel="stylesheet" href="/assets/map.css?v=20261122-linki">')
+         head_extra=ATLAS_HEAD + '<link rel="stylesheet" href="/assets/map.css?v=20261122-linki">')

@@ -36,6 +36,19 @@ class HomepageTests(unittest.TestCase):
             'transportu i materiałów budowlanych. Przy każdej wartości podajemy jednostkę, rok, źródło i status.'
         ])
 
+    def test_atlas_uses_the_geographic_city_list_on_both_pages(self):
+        names = [city['name'] for city in read_json('content/home-map.json')['cities']]
+        for filename in ('index.html', 'mapa-danych.html'):
+            with self.subTest(page=filename):
+                page = html.parse(str(ROOT / filename))
+                self.assertCountEqual(page.xpath('//*[@class="ea-city"]/text/text()'), names)
+                self.assertEqual(page.xpath('//*[@name="atlas-temat"][@checked]/@value'), ['wszystkie'])
+                self.assertEqual(len(page.xpath('//svg//*[@class="ea-place"]')), len(read_json('content/topic-map.json')['items']))
+                for theme in page.xpath('//*[@name="atlas-temat" and @value!="wszystkie"]/@value'):
+                    selected = f'contains(concat(" ", normalize-space(@class), " "), " ea-{theme} ")'
+                    self.assertTrue(page.xpath(f'//svg/g[{selected}]//*[@class="ea-place"]'))
+                    self.assertTrue(page.xpath(f'//div[{selected}]/div/a/@href'))
+
     def test_polish_count_forms(self):
         forms = {0: 'pozycji', 1: 'pozycję', 2: 'pozycje', 4: 'pozycje', 5: 'pozycji',
                  12: 'pozycji', 13: 'pozycji', 14: 'pozycji', 21: 'pozycji', 22: 'pozycje', 112: 'pozycji'}

@@ -76,22 +76,26 @@ def main(cache, output):
         + (1 - a) * b * heights[iy + 1, ix]
         + a * b * heights[iy + 1, ix + 1]
     )
+    # Traditional elevation tints with northwest illumination. The same
+    # terrain continues beyond the national border in a subdued ink.
     dy, dx = np.gradient(z)
-    shade = np.clip((-0.68 * dx - 0.73 * dy) / 12, -1, 1)
-    bands = np.clip(np.log1p(np.maximum(z, 0)) / np.log(1500), 0, 1)
-    rgb = np.stack(
-        [
-            230 - 74 * bands + 34 * shade,
-            241 - 55 * bands + 26 * shade,
-            239 - 31 * bands + 18 * shade,
-        ],
-        axis=-1,
-    )
-    surface = Image.fromarray(np.uint8(np.clip(rgb, 0, 255))).convert("RGBA")
+    shade = np.clip((-0.65 * dx - 0.76 * dy) / 9, -1, 1)
+    levels = [0, 60, 170, 330, 600, 1100, 1900, 2600]
+    colors = np.array([
+        [154, 204, 184], [179, 213, 179], [210, 221, 175], [228, 213, 156],
+        [206, 170, 119], [173, 131, 98], [183, 166, 145], [244, 236, 218],
+    ])
+    rgb = np.stack([np.interp(z, levels, channel) for channel in colors.T], axis=-1)
+    rgb += shade[:, :, None] * np.array([43, 45, 37])
+    surface = Image.fromarray(np.uint8(np.clip(rgb, 0, 255)))
     size = surface.size
     mask = Image.new("L", size, 0)
     boundary = [image_point(*coord[:2]) for coord in ring]
     ImageDraw.Draw(mask).polygon(boundary, fill=255)
+    context = np.array([232, 236, 220]) + shade[:, :, None] * 16
+    sea = z < -1
+    context[sea] = [207, 228, 224]
+    outside = Image.fromarray(np.uint8(np.clip(context, 0, 255)))
     ink = ImageDraw.Draw(surface)
     for river in geography["rivers"]:
         geom = river["geometry"]
@@ -102,11 +106,11 @@ def main(cache, output):
         )
         for stream in streams:
             ink.line(
-                [image_point(*coord[:2]) for coord in stream], fill="#6594a4", width=2
+                [image_point(*coord[:2]) for coord in stream], fill="#57999c", width=2
             )
-    ink.line(boundary + [boundary[0]], fill="#eff7f5", width=3, joint="curve")
-    surface.putalpha(mask.filter(ImageFilter.GaussianBlur(0.45)))
-    surface.save(output, "WEBP", quality=86, method=6)
+    atlas = Image.composite(surface, outside, mask.filter(ImageFilter.GaussianBlur(0.6)))
+    ImageDraw.Draw(atlas).line(boundary + [boundary[0]], fill="#638879", width=2, joint="curve")
+    atlas.save(output, "WEBP", quality=88, method=6)
 
 
 if __name__ == "__main__":
