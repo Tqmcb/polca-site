@@ -42,9 +42,9 @@ body.portal .ea-heading a, body.portal .ea-note a { color: #155347; font-weight:
 .ea-place path { fill: var(--ea-amber); }
 .ea-place text { fill: #883615; font-size: 13px; font-weight: 700; }
 .ea-legend { display: flex; align-items: center; gap: 16px; padding: 5px 16px; background: #f1f3e8; border-bottom: 1px solid #d5dccd; color: #41574d; font-size: .8rem; }
-.ea-legend span { display: flex; align-items: center; gap: 7px; }
-.ea-legend span::before { content: ""; width: 6px; height: 6px; background: #173c35; border-radius: 50%; }
-.ea-legend span + span::before { width: 7px; height: 7px; background: var(--ea-amber); border-radius: 0; transform: rotate(45deg); }
+.ea-legend > span { display: flex; align-items: center; gap: 7px; }
+.ea-legend > span::before { content: ""; width: 6px; height: 6px; background: #173c35; border-radius: 50%; }
+.ea-legend > span + span::before { width: 7px; height: 7px; background: var(--ea-amber); border-radius: 0; transform: rotate(45deg); }
 .ea-legend { flex-wrap: wrap; column-gap: 13px; row-gap: 2px; }
 .ea-legend .ea-relief-key { margin-inline-start: auto; }
 .ea-legend .ea-relief-key::before { display: none; }
@@ -67,13 +67,13 @@ body.portal .ea-note p { margin: 0 0 3px; color: #345347; line-height: 1.35; fon
 .portal-main > .environment-atlas { max-width: 840px; margin-inline: auto; }
 .portal-main > .atlas-detail-title { margin: 56px 0 16px; text-wrap: balance; }
 @container (max-width: 540px) {
-  .ea-zoom { display: block; position: absolute; z-index: 1; inset: 5px 5px auto auto; }
+  .ea-zoom { display: block; margin-inline-start: auto; }
   .ea-zoom span { display: inline-flex; min-height: 34px; padding: 5px 8px; align-items: center; background: #fffef9; border: 1px solid #aebfb2; font-size: .84rem; cursor: pointer; }
   .ea-zoom .ea-reduce, .ea-zoom input:checked ~ .ea-enlarge { display: none; }
   .ea-zoom input:checked ~ .ea-reduce { display: inline-flex; }
   .ea-zoom input:focus-visible ~ span { outline: 3px solid #1355c4; }
   .ea-scroll { aspect-ratio: 655 / 510; overflow: auto; }
-  .ea-canvas:has(.ea-zoom input:checked) .ea-map { min-width: 760px; }
+  .environment-atlas:has(.ea-zoom input:checked) .ea-map { min-width: 760px; }
   .ea-grid text, .ea-north { display: none; }
   .ea-legend { padding-inline: 8px; }
 }

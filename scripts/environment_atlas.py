@@ -92,7 +92,7 @@ def atlas(root, *, full=False):
     filters = ['<label><input type="radio" name="atlas-temat" value="wszystkie" checked><span>Wszystkie</span></label>']
     count = sum(len(theme[3]) for theme in THEMES)
     notes = [f'<div class="ea-note ea-choice ea-wszystkie"><div><p>Na mapie przedstawiamy {count} przykładów. '
-             'Szkice pokazują, gdzie wytwarza się energię, pozyskuje surowce i jak wykorzystuje się dane w transporcie i budownictwie.</p>'
+             'Szkice oznaczają miejsca wytwarzania energii, wydobycia kruszyw i produkcji cementu. Przy Poznaniu pokazujemy transport, a przy Warszawie budynki.</p>'
              '<a href="/datasety.html">Katalog danych poLCA&nbsp;<span aria-hidden="true">→</span></a></div></div>']
     for key, label, icon, _, note, href, link in THEMES:
         filters.append(f'<label><input type="radio" name="atlas-temat" value="{key}">'
@@ -107,7 +107,6 @@ def atlas(root, *, full=False):
     return f'''<section class="environment-atlas" aria-labelledby="atlas-heading">
 <header class="ea-heading"><h2 id="atlas-heading">{heading}</h2>{full_link}</header>
 <fieldset class="ea-filters"><legend class="ea-sr">Temat mapy</legend>{''.join(filters)}</fieldset>
-<div class="ea-canvas"><label class="ea-zoom"><input type="checkbox" aria-label="Powiększenie mapy"><span class="ea-enlarge">Powiększ +</span><span class="ea-reduce">Pomniejsz −</span></label>
-<div class="ea-scroll" tabindex="0" role="region" aria-label="Mapa Polski, po powiększeniu można ją przesuwać">{draw_map(geography, topics)}</div></div>
-<div class="ea-legend"><span>Miasto</span><span>Przykład tematu</span><span class="ea-relief-key" aria-label="Skala wysokości terenu od 0 do 2600 metrów nad poziomem morza">0 <i></i> 2600 m n.p.m.</span></div>
+<div class="ea-canvas"><div class="ea-scroll" tabindex="0" role="region" aria-label="Mapa Polski, po powiększeniu można ją przesuwać">{draw_map(geography, topics)}</div></div>
+<div class="ea-legend"><span>Miasto</span><span>Przykład tematu</span><span class="ea-relief-key" aria-label="Skala wysokości terenu od 0 do 2600 metrów nad poziomem morza">0 <i></i> 2600 m n.p.m.</span><label class="ea-zoom"><input type="checkbox" aria-label="Powiększenie mapy"><span class="ea-enlarge">Powiększ +</span><span class="ea-reduce">Pomniejsz −</span></label></div>
 {''.join(notes)}</section>'''
