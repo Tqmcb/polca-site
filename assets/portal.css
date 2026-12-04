@@ -26,6 +26,8 @@ body.portal {
   --portal-font: "Source Sans 3", "Source Sans 3 Fallback", Arial, sans-serif;
   --portal-ink: #142c45;
   --portal-link: #1355c4;
+  --portal-action: #214e41;
+  --portal-action-hover: #173c32;
   --portal-muted: #526173;
   --portal-line: #d4dce4;
   --portal-soft: #f3f6fa;
@@ -96,12 +98,12 @@ body.portal .portal-search-link { border: 1px solid var(--portal-line); flex-shr
 .portal-search-control input::placeholder, #catalog-filters input::placeholder { color: #626f7e; opacity: 1; }
 .portal-search-control button, .portal-button, #catalog-filters button[type="submit"] {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  min-height: 48px; padding: 10px 20px; border: 1px solid var(--portal-link); border-radius: 4px;
-  background: var(--portal-link); color: #fff; font-weight: 600; line-height: 1.35; text-decoration: none;
+  min-height: 48px; padding: 10px 20px; border: 1px solid var(--portal-action); border-radius: 4px;
+  background: var(--portal-action); color: #fff; font-weight: 600; line-height: 1.35; text-decoration: none;
 }
 body.portal a.portal-button { color: #fff; text-decoration: none; }
-.portal-search-control button:hover, .portal-button:hover, #catalog-filters button[type="submit"]:hover { background: var(--portal-ink); border-color: var(--portal-ink); }
-.portal-button-secondary, body.portal a.portal-button-secondary { background: #fff; color: var(--portal-link); }
+.portal-search-control button:hover, .portal-button:hover, #catalog-filters button[type="submit"]:hover { background: var(--portal-action-hover); border-color: var(--portal-action-hover); }
+.portal-button-secondary, body.portal a.portal-button-secondary { background: #fff; color: var(--portal-link); border-color: var(--portal-link); }
 .portal-button-secondary:hover, body.portal a.portal-button-secondary:hover { background: var(--portal-soft); color: var(--portal-ink); }
 .portal-task-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin: 24px 0 40px; border: 1px solid var(--portal-line); border-radius: 4px; }
 .portal-task { min-width: 0; padding: 24px; border-right: 1px solid var(--portal-line); }
@@ -143,6 +145,14 @@ body.portal .portal-categories > a:hover strong { color: var(--portal-link); }
 #catalog-filters { margin: 0; min-width: 0; }
 #catalog-filters > label:not(:first-child), #catalog-filters .portal-field + .portal-field { margin-top: 20px; }
 #catalog-filters input, #catalog-filters select { margin-bottom: 16px; }
+/* Native selection also covers bookmarked searches, history and form reset. */
+#catalog-filters select:has(option:checked:not([value=""]):not([value="all"])) {
+  background-color: var(--portal-action); border-color: var(--portal-action);
+  color: #fff; color-scheme: dark; font-weight: 600;
+}
+#catalog-filters select option { background-color: #fff; color: var(--portal-ink); }
+body.portal input:is([type="checkbox"], [type="radio"]) { accent-color: var(--portal-action); }
+body.portal .product-checkbox:has(input:checked) { color: var(--portal-action); font-weight: 650; }
 #catalog-filters .portal-search-control { flex-direction: column; align-items: stretch; gap: 8px; margin-bottom: 20px; }
 #catalog-filters .portal-search-control input { margin-bottom: 0; min-height: 48px; }
 #catalog-filters .portal-search-control button[type="submit"] { width: 100%; margin: 0; }
@@ -359,6 +369,8 @@ body.portal-legacy {background:#fff!important;}
 body.portal-legacy main.polca-content > .portal-breadcrumbs {max-width:1180px;width:calc(100% - 64px);margin:32px auto 24px;}
 body.portal-legacy .en25-crumb {display:none;}
 #energy-form button, .portal-actions button {min-height:48px;padding:10px 18px;border:1px solid var(--portal-link);border-radius:4px;background:var(--portal-link);color:#fff;font-weight:600;}
+#energy-form button {background:var(--portal-action);border-color:var(--portal-action);}
+#energy-form button:hover {background:var(--portal-action-hover);border-color:var(--portal-action-hover);}
 .portal-actions button {background:white;color:var(--portal-link);}
 .portal-actions button:disabled {opacity:.5;}
 @media(max-width:540px){body.portal-legacy main.polca-content > .portal-breadcrumbs{width:calc(100% - 32px);margin-top:24px;}}
@@ -493,7 +505,16 @@ body.portal-legacy .en25-nav a {font-size:1rem;min-height:44px;padding-block:10p
 body.portal-legacy .en25-nav a:hover {background-color:var(--portal-soft);}
 body.portal-legacy .en25-files a {text-decoration:none;}
 body.portal-legacy .en25-files a:hover {color:var(--portal-ink);}
-body.portal-legacy .en25-btn {font-size:1rem;background:var(--portal-link);border-color:var(--portal-link);border-radius:4px;}
+body.portal-legacy .en25-btn {font-size:1rem;background:var(--portal-action);border-color:var(--portal-action);border-radius:4px;}
+body.portal-legacy .pdf-callout-btn:not(.secondary) {background:var(--portal-action);border-color:var(--portal-action);color:white;}
+body.portal-legacy :is(.en25-btn:not(.en25-btn-light), .pdf-callout-btn:not(.secondary)):hover {background:var(--portal-action-hover);border-color:var(--portal-action-hover);}
+body.portal-legacy .en25-water-options input:checked + span {background:var(--portal-action);color:white;}
+/* The historical filter-pill rule declares both its background and text important. */
+body.portal-legacy .tool-filter-pill.active {
+  background:var(--portal-action) !important; color:white !important; border-color:var(--portal-action) !important;
+}
+body.portal-legacy .material-chip.active {background:var(--portal-action);border-color:var(--portal-action);color:white;}
+body.portal-legacy .material-chip.active .material-chip-cat {color:white;opacity:1;}
 body.portal-legacy .en25-btn-light {background:#fff;color:var(--portal-link) !important;border-color:var(--portal-line);}
 
 body.portal-article .card > .portal-table-wrap {border:0;margin:12px 0 0;}

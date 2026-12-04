@@ -14,7 +14,7 @@ ROOT=Path(__file__).resolve().parents[1]
 CAT=json.loads((ROOT/'data/portal-catalog.json').read_text())
 CHANGE_ENTRIES=json.loads((ROOT/'data/rejestr-zmian.json').read_text())['wpisy']
 FONT_PRELOAD='<link rel="preload" href="/assets/fonts/SourceSans3-roman.woff2" as="font" type="font/woff2" crossorigin>'
-PORTAL_CSS='/assets/portal.css?v=20261124a'
+PORTAL_CSS='/assets/portal.css?v=20261204'
 # The published catalog retains its original addresses. Use current routes in the portal.
 TOOL_PAGES = {
  'tool-przelicznik': 'przelicznik-jednostek.html',
@@ -55,7 +55,7 @@ def crumb(title,parent=None):
  return '<nav class="portal-breadcrumbs" aria-label="Ścieżka strony">'+a('Strona główna','/')+'<span aria-hidden="true">/</span>'+((a(parent[0],parent[1])+'<span aria-hidden="true">/</span>') if parent else '')+f'<span aria-current="page">{e(title)}</span></nav>'
 def page(path,title,lead,body,parent=None,attrs='',home=False,head_extra='',pagehead=True,main_class=None,show_crumb=True,og_type='website',head_metadata=None):
  mainhead='' if home else (crumb(title,parent) if show_crumb else '')+('' if not pagehead else f'<header class="portal-pagehead"><h1>{e(title)}</h1><p class="portal-lead">{e(lead)}</p></header>')
- home_css='<link rel="stylesheet" href="/assets/home.css?v=20261203">' if home else ''
+ home_css='<link rel="stylesheet" href="/assets/home.css?v=20261204">' if home else ''
  body_class='portal portal-home' if home else 'portal'
  main_class=main_class or ('portal-main home-main' if home else 'portal-main portal-shell')
  if head_metadata is None:

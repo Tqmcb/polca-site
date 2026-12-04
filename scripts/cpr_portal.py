@@ -279,7 +279,7 @@ def build(api):
             body += concrete_guide(evidence, references, api['section_table'], api['num'])
             build_concrete_calculator(root, catalog, references, page)
         if f['id'] in (15, 24):
-            extra += ('<link rel="stylesheet" href="/assets/aggregate-guide.css?v=7">'
+            extra += ('<link rel="stylesheet" href="/assets/aggregate-guide.css?v=20261204">'
                       '<script src="/assets/aggregate-guide.js?v=2" defer></script>')
 
         if has_methods or has_tools:

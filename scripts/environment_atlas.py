@@ -4,7 +4,7 @@ from html import escape
 
 from atlas_projection import WIDTH, HEIGHT, project, projection
 
-ATLAS_HEAD = ('<link rel="stylesheet" href="/assets/atlas.css?v=20261203">'
+ATLAS_HEAD = ('<link rel="stylesheet" href="/assets/atlas.css?v=20261204">'
               '<script src="/js/atlas.js?v=20261203" defer></script>')
 # These offsets position type only. Points always use the source coordinates.
 CITY_LABELS = {
