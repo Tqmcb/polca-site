@@ -43,7 +43,7 @@ body.portal .home-main p a { font-weight: 600; }
 .home-search label { display: block; margin-bottom: 8px; color: #253f38; font-size: var(--text-sm); font-weight: 600; }
 .home-search .portal-search-control { display: flex; gap: 0; flex-wrap: nowrap; }
 .home-search .portal-search-control input { min-width: 0; min-height: 54px; padding: 12px 14px; border: 1px solid #9faea1; border-right: 0; border-radius: 3px 0 0 3px; background: #fff; }
-.home-search .portal-search-control button { min-width: 84px; width: auto; border-radius: 0 3px 3px 0; padding-inline: 18px; color: white; background: #155347; border-color: #155347; }
+.home-search .portal-search-control button { min-width: 84px; width: auto; border-radius: 0 3px 3px 0; padding-inline: 18px; }
 .home-actions { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-top: 10px; }
 body.portal .home-actions a { display: inline-block; padding-block: 8px; font-size: var(--text-base); font-weight: 600; color: #185646; }
 .home-actions a::after { content: " →"; }
@@ -86,8 +86,8 @@ body.portal .home-routes a:hover strong { color: var(--portal-link); text-decora
 .home-water-link { display: inline-block; margin: 8px 0; padding-block: 5px; font-size: var(--text-base); }
 .home-energy-copy .home-primary { margin-right: 18px; }
 .home-energy-copy strong { color: var(--portal-ink); font-weight: 600; }
-body.portal .home-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 10px 20px; color: #fff; background: var(--portal-link); text-decoration: none; font-weight: 600; }
-body.portal .home-primary:hover { color: #fff; background: var(--portal-ink); text-decoration: none; }
+body.portal .home-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 10px 20px; color: #fff; background: var(--portal-action); text-decoration: none; font-weight: 600; }
+body.portal .home-primary:hover { color: #fff; background: var(--portal-action-hover); text-decoration: none; }
 .home-example-status { padding-left: 24px; border-left: 1px solid var(--portal-line); font-size: var(--text-sm); line-height: 1.5; }
 .home-example-status p { margin-bottom: 10px; }
 .home-example-status strong { font-weight: 600; }

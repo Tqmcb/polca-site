@@ -73,7 +73,7 @@ body.portal .aggregate-choice {
 }
 .aggregate-choice + .aggregate-choice { border-inline-start: 1px solid var(--stage-rule); }
 body.portal .aggregate-choice:hover { background: #dcebe1; }
-body.portal .aggregate-choice[aria-current="true"] { background: var(--stage-green); color: white; }
+body.portal .aggregate-choice[aria-current="true"] { background: var(--portal-action); color: white; }
 .aggregate-guide .aggregate-help {
   grid-column: 1 / -1;
   margin: 0;
@@ -162,9 +162,9 @@ body.portal .aggregate-point {
 body.portal .aggregate-point:is(:hover, :focus-visible) { background: #e5f2e9; }
 body.portal .aggregate-point[aria-current="true"] {
   z-index: 2;
-  background: var(--stage-green);
+  background: var(--portal-action);
   border-color: #fff;
-  outline: 1px solid var(--stage-green);
+  outline: 1px solid var(--portal-action);
   color: white;
 }
 .aggregate-point-scope {
