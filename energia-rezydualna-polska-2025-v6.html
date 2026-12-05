@@ -6,7 +6,7 @@
       <div><dt>Niskie napięcie</dt><dd><strong>0,834405</strong> kg ekw. CO₂/kWh</dd></div>
     </dl>
     <p>Wartości obejmują cały cykl życia dostarczonej energii. Odpowiadają wskaźnikowi całkowitego potencjału globalnego ocieplenia (GWP-total).</p>
-    <p><a href="#porownanie-wegla">Jak podział paliw wpływa na wynik?</a> · <a href="#wskazniki">37 wskaźników modelu bazowego</a> · <a href="/data/energia-rezydualna-polska-2025-v6.csv" download>Pobierz dane bazowe (CSV)</a></p>
+    <p><a href="#porownanie-wegla">Jak podział paliw wpływa na wynik?</a> · <a href="#paliwa-2025">Wyniki przeglądu z 5 grudnia 2026 r.</a> · <a href="#wskazniki">37 wskaźników modelu bazowego</a> · <a href="/data/energia-rezydualna-polska-2025-v6.csv" download>Pobierz dane bazowe (CSV)</a></p>
   </section>
 
   <section aria-labelledby="zastosowanie">
@@ -122,6 +122,13 @@
     <p><a href="/data/energia-rezydualna-polska-2025-v6-porownanie-wegla.csv" download>Pobierz porównanie trzech wariantów dla 37 wskaźników (CSV)</a>. Arkusz zawiera również różnicę między pełnym wariantem porównawczym a bazowym. Zmianę procentową odnosimy do modelu bazowego. Jeżeli wynik bazowy wynosi zero, pole procentowe pozostaje puste.</p>
   </section>
 
+  <section aria-labelledby="paliwa-2025">
+    <h2 id="paliwa-2025">Jak dane o paliwach za 2025 r. wpływają na wynik?</h2>
+    <p>5 grudnia 2026 r. sprawdziliśmy, jak zmienią się wyniki, jeśli krajową część kategorii „węgiel kamienny” podzielimy według produkcji energii za 2025 r. W modelu bazowym v6 przyjęliśmy podział za 2024 r. W pierwszej próbie wykorzystaliśmy <a href="https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_pehcf/default/table?lang=pl">wstępne dane Eurostatu o produkcji brutto</a>, a w drugiej <a href="https://www.entsoe.eu/publications/data/power-stats/2025/monthly_domestic_values_2025.csv">dane operatorów sieci przesyłowych o produkcji netto</a>.</p>
+    <p>W obu próbach wpływ 1 kWh na klimat był o 0,22–0,23% niższy niż w modelu bazowym, zarówno na średnim, jak i na niskim napięciu. Dla 11 z 37 wskaźników na każdym poziomie napięcia kierunek zmiany zależał od źródła danych. Przy średnim napięciu wpływ pyłu na zdrowie wzrósł o 2,34% w próbie opartej na danych Eurostatu, a spadł o 1,42% w próbie opartej na danych operatorów.</p>
+    <p>Do konsultacji przedstawiamy wariant oparty na danych brutto Eurostatu. Dane netto operatorów posłużyły do sprawdzenia, jak wybór źródła wpływa na wyniki. <a href="/data/energia-rezydualna-polska-2025-v6-paliwa-2025.csv" download>Pobierz porównanie 37 wskaźników dla obu napięć (CSV)</a>. W arkuszu oznaczyliśmy wskaźniki, dla których zmiana miała przeciwny kierunek. Źródłem wartości bazowych pozostaje <a href="#wskazniki">wersja v6, przebieg 005</a>.</p>
+  </section>
+
   <section class="residual-status" aria-labelledby="status">
     <h2 id="status">Status oceny i uwagi do modelu</h2>
     <p><strong>Wersja v6, obliczenie run-005.</strong> W ramach kontroli wewnętrznej odtworzyliśmy obliczenia dla obu poziomów napięcia. Model nie przeszedł recenzji naukowej niezależnego eksperta ani formalnej kwalifikacji do stosowania w deklaracjach środowiskowych wyrobów (EPD). Przydatność danych do konkretnej deklaracji ocenia się zgodnie z zasadami jej programu.</p>
@@ -180,7 +187,7 @@
 
   <section aria-labelledby="warunki">
     <h2 id="warunki">Warunki wykorzystania danych</h2>
-    <p>Karta i oba pliki do pobrania zawierają zagregowane wyniki własnych obliczeń poLCA. <a href="https://www.bafu.admin.ch/dam/en/sd-web/-9ZObeMCZy8A/BAFU-20XY%20Terms%20of%20Use_EN%201.pdf">Warunki korzystania z danych źródłowych</a> określa szwajcarski Federalny Urząd Środowiska. Przy cytowaniu wyniku prosimy wskazać poLCA, wersję v6, wariant obliczeń, rok atrybutów i poziom napięcia.</p>
+    <p>Karta i pliki do pobrania zawierają zagregowane wyniki własnych obliczeń poLCA. <a href="https://www.bafu.admin.ch/dam/en/sd-web/-9ZObeMCZy8A/BAFU-20XY%20Terms%20of%20Use_EN%201.pdf">Warunki korzystania z danych źródłowych</a> określa szwajcarski Federalny Urząd Środowiska. Przy cytowaniu wyniku prosimy wskazać poLCA, wersję v6, wariant obliczeń, rok atrybutów i poziom napięcia.</p>
   </section>
 </div>
 </main><footer class="portal-footer"><div class="portal-shell"><div><a class="portal-brand" href="/">po<span>LCA</span></a><p>Dane i modele do oceny cyklu życia.</p><p>Multicert Sp. z o.o.<br>Operator programu EPD Polska</p></div><div><h2>Dane i obliczenia</h2><a href="/wyroby.html">Rodziny wyrobów</a><a href="/dane-wspolne.html">Energia, paliwa i transport</a><a href="/datasety.html">Katalog danych</a><a href="/kalkulatory.html">Kalkulatory</a><a href="/pobierz.html">Pliki do pobrania</a></div><div><h2>Pomoc</h2><a href="/jak-korzystac.html">Jak korzystać z portalu</a><a href="/pytania.html">Pytania i odpowiedzi</a><a href="/blog.html">Artykuły i wyjaśnienia</a><a href="/metodyka.html">Metody i źródła</a></div><div><h2>O projekcie</h2><a href="/o-polca/">O poLCA</a><a href="/rejestr-zmian.html">Rejestr zmian</a><a href="/o-polca/cytowanie.html">Jak cytować</a><a href="mailto:info@epd.org.pl">info@epd.org.pl</a></div></div><div class="portal-shell portal-footer-bottom"><span>© 2026 Multicert</span><span>Warunki wykorzystania danych podano w opisie każdego zbioru.</span><a href="https://epd.org.pl/">Program EPD Polska</a></div></footer></body></html>

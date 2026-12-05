@@ -1,0 +1,75 @@
+﻿napiecie;kod;wskaznik;jednostka;na;bazowy_v6_run005;wariant_eurostat_brutto_2025;zmiana_brutto_wzgledem_bazy_proc;proba_operatorzy_netto_2025;zmiana_netto_wzgledem_bazy_proc;przeciwny_kierunek_zmiany
+średnie;GWP-total;Potencjał globalnego ocieplenia — łącznie;kg ekw. CO₂;1 kWh;0.7966910117799431;0.7949044188384836;-0.22425167537260018;0.7948370532449156;-0.23270734922506497;nie
+średnie;GWP-fossil;Potencjał globalnego ocieplenia — pochodzenie kopalne;kg ekw. CO₂;1 kWh;0.7956039915858217;0.7938136856289456;-0.2250247580215924;0.7937442475910732;-0.2337524716337374;nie
+średnie;GWP-biogenic;Potencjał globalnego ocieplenia — pochodzenie biogeniczne;kg ekw. CO₂;1 kWh;0.0010595531730363454;0.0010629408750579838;0.31972930739571215;0.0010651418328202751;0.5274543955084724;nie
+średnie;GWP-luluc;Potencjał globalnego ocieplenia — użytkowanie gruntów i jego zmiany;kg ekw. CO₂;1 kWh;2.7467021084905103e-05;2.779233447977528e-05;1.1843781452112272;2.7663821022289982e-05;0.7164953810481974;nie
+średnie;ODP;Potencjał zubożenia warstwy ozonowej;kg ekw. CFC-11;1 kWh;4.777817517011051e-09;4.786727722834934e-09;0.18649112889219954;4.694209405234663e-09;-1.7499226682205304;tak
+średnie;AP;Potencjał zakwaszenia;mol ekw. H⁺;1 kWh;0.001348347520437615;0.0013546310330256773;0.46601580770681866;0.0013209532760170626;-2.0316901989526723;tak
+średnie;EP-fw;Potencjał eutrofizacji wód słodkich;kg ekw. P;1 kWh;7.129580364243657e-05;6.989483561368795e-05;-1.965007696350228;6.986871902104185e-05;-2.0016390144809333;nie
+średnie;EP-mar;Potencjał eutrofizacji morskiej;kg ekw. N;1 kWh;0.00029170265917575296;0.00029231300274579897;0.20923483240455326;0.00028882147344411104;-0.9877132213271936;tak
+średnie;EP-ter;Potencjał eutrofizacji lądowej;mol ekw. N;1 kWh;0.0032284171491993013;0.0032352739802612167;0.2123898723439761;0.003197458280620493;-0.9589488330678321;tak
+średnie;POCP;Potencjał powstawania ozonu przygruntowego;kg ekw. niemetanowych lotnych związków organicznych;1 kWh;0.0009573581008267937;0.0009587324750311246;0.14355905101173178;0.0009416936277268636;-1.636218786512793;tak
+średnie;ADP-mm;Potencjał wyczerpywania zasobów abiotycznych — minerały i metale;kg ekw. Sb;1 kWh;4.0103442111259406e-07;4.0138938333705803e-07;0.08851166029070368;4.0125976141411993e-07;0.056189765681635084;nie
+średnie;ADP-fossil;Potencjał wyczerpywania zasobów abiotycznych — paliwa kopalne;MJ (wartość opałowa);1 kWh;8.642884680313694;8.651867482569234;0.10393291809157626;8.649967717881092;0.08195223966751725;nie
+średnie;WDP;Potencjał pozbawienia wody;m³ ekw. wody pozbawionej dostępności (średnia światowa);1 kWh;0.10629827089712544;0.10648674216972732;0.17730417532782072;0.10611453609598898;-0.1728483441788856;tak
+średnie;PM;Potencjalna zachorowalność związana z pyłem;przypadki zachorowań;1 kWh;6.0520946450965955e-09;6.193631152714648e-09;2.3386367186561605;5.9663542494254055e-09;-1.4167061273679329;tak
+średnie;IRP;Potencjalny wpływ promieniowania jonizującego na zdrowie;kBq ekw. U-235;1 kWh;0.006492322593057317;0.006518390291130395;0.4015157549465254;0.006534177698826451;0.6446861684583077;nie
+średnie;ETP-fw;Potencjał ekotoksyczności wód słodkich;CTUe (jednostki ekotoksyczności);1 kWh;2.384671384703921;2.371548999701575;-0.5502806418744923;2.3737891503457402;-0.456341046736385;nie
+średnie;HTP-c;Potencjał toksyczności dla ludzi — skutki rakotwórcze;CTUh (jednostki toksyczności dla ludzi);1 kWh;3.313604485728736e-10;3.255369590331663e-10;-1.7574485925487848;3.187302869851067e-10;-3.8116080667331818;nie
+średnie;HTP-nc;Potencjał toksyczności dla ludzi — skutki inne niż rakotwórcze;CTUh (jednostki toksyczności dla ludzi);1 kWh;9.094267532364179e-09;9.137624134518071e-09;0.47674649991983964;9.213810326698682e-09;1.3144851293309836;nie
+średnie;SQP;Potencjalny wpływ użytkowania gruntów na jakość gleby;punkty;1 kWh;2.5993879650021103;2.6101659031118047;0.4146336851138594;2.6161503838541815;0.6448602162416176;nie
+średnie;PERE;Odnawialna energia pierwotna z wyłączeniem zasobów użytych jako surowce;MJ (wartość opałowa);1 kWh;1.1223465083672781;1.1234424442918949;0.09764684225828489;1.1241699367606914;0.16246572514097551;nie
+średnie;PERM;Odnawialne zasoby energii pierwotnej użyte jako surowce;MJ (wartość opałowa);1 kWh;0.0;0.0;;0.0;;nie
+średnie;PERT;Całkowite wykorzystanie odnawialnych zasobów energii pierwotnej;MJ (wartość opałowa);1 kWh;1.1223465083672781;1.1234424442918949;0.09764684225828489;1.1241699367606914;0.16246572514097551;nie
+średnie;PENRE;Nieodnawialna energia pierwotna z wyłączeniem zasobów użytych jako surowce;MJ (wartość opałowa);1 kWh;8.68267655259845;8.691661467794365;0.10348093864243368;8.689760657101395;0.08158894852331765;nie
+średnie;PENRM;Nieodnawialne zasoby energii pierwotnej użyte jako surowce;MJ (wartość opałowa);1 kWh;0.0;0.0;;0.0;;nie
+średnie;PENRT;Całkowite wykorzystanie nieodnawialnych zasobów energii pierwotnej;MJ (wartość opałowa);1 kWh;8.682676552598451;8.691661467794363;0.10348093864239274;8.689760657101395;0.08158894852329718;nie
+średnie;SM;Wykorzystanie materiałów wtórnych;kg;1 kWh;0.001744488566419394;0.0017548072880479303;0.5915041134213738;0.001749542429358182;0.28970456075623274;nie
+średnie;RSF;Wykorzystanie odnawialnych paliw wtórnych;MJ (wartość opałowa);1 kWh;0.0026910573305914593;0.0027536163210305836;2.3246992818757457;0.00266069973103778;-1.12809189193331;tak
+średnie;NRSF;Wykorzystanie nieodnawialnych paliw wtórnych;MJ (wartość opałowa);1 kWh;0.0;0.0;;0.0;;nie
+średnie;FW;Zużycie netto zasobów wody słodkiej;m³;1 kWh;0.0024796774817902557;0.002484081606660316;0.17760877785125403;0.0024754201731641053;-0.1716879980325797;tak
+średnie;HWD;Odpady niebezpieczne poddane unieszkodliwianiu;kg;1 kWh;0.05933604473502232;0.060175131959763775;1.4141273293300534;0.06087902332142866;2.600406874601835;nie
+średnie;NHWD;Odpady inne niż niebezpieczne poddane unieszkodliwianiu;kg;1 kWh;2.319262861343271;2.268792806765368;-2.176124811858179;2.2666964602982915;-2.2665132926991354;nie
+średnie;RWD;Odpady promieniotwórcze poddane unieszkodliwianiu;kg;1 kWh;0.00020513859397442309;0.00020599443076068058;0.4171993039808968;0.00020649106036069637;0.659293972952699;nie
+średnie;CRU;Komponenty przeznaczone do ponownego użycia;kg;1 kWh;0.0;0.0;;0.0;;nie
+średnie;MFR;Materiały przeznaczone do recyklingu;kg;1 kWh;6.76995506966734e-06;6.792720632544962e-06;0.33627347070031205;6.772174025765091e-06;0.03277652620906305;nie
+średnie;MER;Materiały przeznaczone do odzysku energii;kg;1 kWh;0.0;0.0;;0.0;;nie
+średnie;EEE;Eksportowana energia elektryczna;MJ;1 kWh;0.0007553150990863499;0.0007616819485971835;0.8429395253100466;0.0007500673870952065;-0.6947712282584088;tak
+średnie;EET;Eksportowana energia cieplna;MJ;1 kWh;0.003627624608262982;0.0036711034831832744;1.198549453580631;0.0035703908425285696;-1.5777201864836186;tak
+niskie;GWP-total;Potencjał globalnego ocieplenia — łącznie;kg ekw. CO₂;1 kWh;0.8344047068544689;0.8325391177924875;-0.22358323804455768;0.8324687735570447;-0.23201370767935922;nie
+niskie;GWP-fossil;Potencjał globalnego ocieplenia — pochodzenie kopalne;kg ekw. CO₂;1 kWh;0.8332622377895521;0.8313927715372008;-0.22435509105879384;0.8313202632221085;-0.2330568312558127;nie
+niskie;GWP-biogenic;Potencjał globalnego ocieplenia — pochodzenie biogeniczne;kg ekw. CO₂;1 kWh;0.00111297473688141;0.0011165122297764956;0.3178412571158513;0.001118810505243688;0.5243396969306012;nie
+niskie;GWP-luluc;Potencjał globalnego ocieplenia — użytkowanie gruntów i jego zmiany;kg ekw. CO₂;1 kWh;2.949432803519503e-05;2.983402551026192e-05;1.1517383093506497;2.9699829692603407e-05;0.696749751895203;nie
+niskie;ODP;Potencjał zubożenia warstwy ozonowej;kg ekw. CFC-11;1 kWh;5.097229024253343e-09;5.1065332043714336e-09;0.18253408025851176;5.009924090262303e-09;-1.7127920596785149;tak
+niskie;AP;Potencjał zakwaszenia;mol ekw. H⁺;1 kWh;0.001479255711409723;0.0014858170562371234;0.44355717384030985;0.0014506502011302027;-1.9337772407354414;tak
+niskie;EP-fw;Potencjał eutrofizacji wód słodkich;kg ekw. P;1 kWh;8.28748352255603e-05;8.141192189484678e-05;-1.7652081319159274;8.13846505290834e-05;-1.798114822697454;nie
+niskie;EP-mar;Potencjał eutrofizacji morskiej;kg ekw. N;1 kWh;0.0003091029921120407;0.00030974032267677416;0.20618712241467113;0.00030609441166724286;-0.9733262121601587;tak
+niskie;EP-ter;Potencjał eutrofizacji lądowej;mol ekw. N;1 kWh;0.003435018754216606;0.003442178767408261;0.20844174963719225;0.003402691006103611;-0.9411228999350202;tak
+niskie;POCP;Potencjał powstawania ozonu przygruntowego;kg ekw. niemetanowych lotnych związków organicznych;1 kWh;0.0010175435241193476;0.001018978667751213;0.14104002412157482;0.001001186429563123;-1.607508098523964;tak
+niskie;ADP-mm;Potencjał wyczerpywania zasobów abiotycznych — minerały i metale;kg ekw. Sb;1 kWh;1.1964248892616399e-06;1.1967955465210577e-06;0.03098040359613048;1.1966601932259588e-06;0.019667257546282773;nie
+niskie;ADP-fossil;Potencjał wyczerpywania zasobów abiotycznych — paliwa kopalne;MJ (wartość opałowa);1 kWh;9.048796741364693;9.05817672784343;0.10366004173634931;9.056192963024767;0.08173707368475938;nie
+niskie;WDP;Potencjał pozbawienia wody;m³ ekw. wody pozbawionej dostępności (średnia światowa);1 kWh;0.11160780592684652;0.11180461065863771;0.1763359920543442;0.11141594709467997;-0.1719044923186656;tak
+niskie;PM;Potencjalna zachorowalność związana z pyłem;przypadki zachorowań;1 kWh;6.5085877531120874e-09;6.656382449013917e-09;2.2707644347448683;6.41905625400996e-09;-1.3755902585675055;tak
+niskie;IRP;Potencjalny wpływ promieniowania jonizującego na zdrowie;kBq ekw. U-235;1 kWh;0.006905103894762616;0.006932324204027049;0.394205643814849;0.006948809668864246;0.632948826950752;nie
+niskie;ETP-fw;Potencjał ekotoksyczności wód słodkich;CTUe (jednostki ekotoksyczności);1 kWh;2.523772334345155;2.5100697290345737;-0.5429414184515388;2.512408930338891;-0.45025471797210503;nie
+niskie;HTP-c;Potencjał toksyczności dla ludzi — skutki rakotwórcze;CTUh (jednostki toksyczności dla ludzi);1 kWh;3.5482084971248007e-10;3.4873986834524826e-10;-1.7138173735166276;3.416322320019723e-10;-3.7169793492109697;nie
+niskie;HTP-nc;Potencjał toksyczności dla ludzi — skutki inne niż rakotwórcze;CTUh (jednostki toksyczności dla ludzi);1 kWh;1.038680702039331e-08;1.0432080681150603e-08;0.43587659488044855;1.0511635527421346e-08;1.2017986546101258;nie
+niskie;SQP;Potencjalny wpływ użytkowania gruntów na jakość gleby;punkty;1 kWh;2.7358689933981823;2.747123489585625;0.41136824221483437;2.7533725805539895;0.6397816268996925;nie
+niskie;PERE;Odnawialna energia pierwotna z wyłączeniem zasobów użytych jako surowce;MJ (wartość opałowa);1 kWh;1.177477205705706;1.1786215996110851;0.09719032350128251;1.1793812589386052;0.16170616498330917;nie
+niskie;PERM;Odnawialne zasoby energii pierwotnej użyte jako surowce;MJ (wartość opałowa);1 kWh;0.0;0.0;;0.0;;nie
+niskie;PERT;Całkowite wykorzystanie odnawialnych zasobów energii pierwotnej;MJ (wartość opałowa);1 kWh;1.177477205705706;1.1786215996110851;0.09719032350128251;1.1793812589386052;0.16170616498330917;nie
+niskie;PENRE;Nieodnawialna energia pierwotna z wyłączeniem zasobów użytych jako surowce;MJ (wartość opałowa);1 kWh;9.090352385130137;9.099734577975166;0.10321044165874727;9.097749720901454;0.08137567673853839;nie
+niskie;PENRM;Nieodnawialne zasoby energii pierwotnej użyte jako surowce;MJ (wartość opałowa);1 kWh;0.0;0.0;;0.0;;nie
+niskie;PENRT;Całkowite wykorzystanie nieodnawialnych zasobów energii pierwotnej;MJ (wartość opałowa);1 kWh;9.090352385130137;9.099734577975164;0.10321044165872773;9.097749720901453;0.08137567673851885;nie
+niskie;SM;Wykorzystanie materiałów wtórnych;kg;1 kWh;0.0022037163884971274;0.0022144913634548303;0.4889456290267549;0.0022089937133989365;0.23947386920365688;nie
+niskie;RSF;Wykorzystanie odnawialnych paliw wtórnych;MJ (wartość opałowa);1 kWh;0.002909275531952398;0.0029746006351605843;2.2454079199692307;0.0028775756386184926;-1.0896146819284587;tak
+niskie;NRSF;Wykorzystanie nieodnawialnych paliw wtórnych;MJ (wartość opałowa);1 kWh;0.0;0.0;;0.0;;nie
+niskie;FW;Zużycie netto zasobów wody słodkiej;m³;1 kWh;0.002604777448083838;0.0026093763060522786;0.1765547368288187;0.002600331897996791;-0.17066909460219004;tak
+niskie;HWD;Odpady niebezpieczne poddane unieszkodliwianiu;kg;1 kWh;0.1047044445025038;0.10558063286763167;0.8368206042169681;0.10631564753978907;1.5388105490084987;nie
+niskie;NHWD;Odpady inne niż niebezpieczne poddane unieszkodliwianiu;kg;1 kWh;2.4305802329374875;2.377878590838058;-2.1682741176470746;2.3756895521665484;-2.258336508587528;nie
+niskie;RWD;Odpady promieniotwórcze poddane unieszkodliwianiu;kg;1 kWh;0.0002177604567347047;0.0002186541352611516;0.4103952296241131;0.00021917272387087102;0.6485415935212149;nie
+niskie;CRU;Komponenty przeznaczone do ponownego użycia;kg;1 kWh;0.0;0.0;;0.0;;nie
+niskie;MFR;Materiały przeznaczone do recyklingu;kg;1 kWh;7.201070591131553e-06;7.224842757755963e-06;0.33011989430692273;7.203387660749892e-06;0.0321767380143815;nie
+niskie;MER;Materiały przeznaczone do odzysku energii;kg;1 kWh;0.0;0.0;;0.0;;nie
+niskie;EEE;Eksportowana energia elektryczna;MJ;1 kWh;0.0011433641848485247;0.001150012551429999;0.5814740980674593;0.0011378844396508806;-0.4792650732163773;tak
+niskie;EET;Eksportowana energia cieplna;MJ;1 kWh;0.005558672467674544;0.005604073807619568;0.8167658772674102;0.005498908049685228;-1.0751563136138091;tak

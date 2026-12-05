@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "poLCA — rejestr przeglądów i zmian bazy referencyjnej",
-    "version": "2026.11",
-    "updated_at": "2026-11-24",
+    "version": "2026.12",
+    "updated_at": "2026-12-05",
     "operator": "Multicert Sp. z o.o. / EPD Polska",
     "purpose": "Publiczny zapis przeglądów okresowych, aktualizacji danych i zmian metodycznych w bazie poLCA. Rejestr realizuje zasadę audytowalności z polityki aktualizacji: każde wydanie ma numer wersji, datę przeglądu i opis zmian.",
     "policy_url": "data/update-policy.json",
@@ -54,6 +54,16 @@
     }
   ],
   "wpisy": [
+    {
+      "data": "2026-12-05",
+      "kategoria": "doprecyzowanie",
+      "status": "zakonczony",
+      "dotyczy": "Polski miks rezydualny energii elektrycznej za 2025 r., model v6, przebieg 005",
+      "tytul": "Miks rezydualny v6 — wpływ danych o paliwach za 2025 r.",
+      "opis": "W przeglądzie technicznym porównaliśmy dwa warianty podziału paliw z wynikami bazowymi v6. W obu wariantach wpływ 1 kWh na klimat spadł o 0,22–0,23% na średnim i niskim napięciu. Dla 11 z 37 wskaźników kierunek zmiany zależał od źródła danych. Do konsultacji przedstawiamy wariant oparty na danych brutto Eurostatu. Dane netto operatorów posłużyły do sprawdzenia wrażliwości wyniku na wybór źródła. Wyniki bazowe cytujemy z wersji v6, przebieg 005.",
+      "podstawa": "Eurostat, wstępne dane o produkcji energii elektrycznej brutto według paliw za 2025 r. oraz dane operatorów sieci o produkcji netto za ten sam rok.",
+      "link": "/energia-rezydualna-polska-2025-v6.html#paliwa-2025"
+    },
     {
       "data": "2026-11-24",
       "kategoria": "przeglad_metody",
@@ -312,6 +322,6 @@
       "podstawa": "Polityka aktualizacji poLCA — audytowalność"
     }
   ],
-  "metadata_revision": "2026-11-23",
+  "metadata_revision": "2026-12-05",
   "current_catalog_url": "/data/portal-catalog.json"
 }
