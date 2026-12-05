@@ -34,7 +34,7 @@
         <div class="home-equation-term"><span class="home-equation-label">Wskaźnik na 1 kWh</span><strong>$energy_factor</strong><span class="home-equation-unit">kg CO₂e/kWh</span></div>
         <span class="home-equation-operator" aria-label="równa się">=</span>
         <div class="home-equation-term home-equation-result"><span class="home-equation-label">Wkład energii w ślad węglowy</span><output id="home-energy-result" for="home-energy-use" aria-live="off">$example_value</output><span class="home-equation-unit">kg CO₂e</span></div>
-        <figcaption>Średnia krajowa dla odbiorców końcowych w $energy_year r., z uwzględnieniem strat sieciowych, bez rozliczania gwarancji pochodzenia.</figcaption>
+        <figcaption>Średnia krajowa dla odbiorców końcowych w $energy_year r., z uwzględnieniem strat sieciowych, bez rozliczania gwarancji pochodzenia. <a href="/energia-rezydualna-polska-2025-v6.html">Miks rezydualny dla Polski za 2025 r.</a> opisuje energię pozostałą po rozliczeniu jej pochodzenia.</figcaption>
       </figure>
       <div class="home-energy-presets" hidden><span>Przykłady</span><button type="button" data-energy-preset="100">100 kWh</button><button type="button" data-energy-preset="1000">1000 kWh</button><button type="button" data-energy-preset="10000">10 000 kWh</button></div>
       <p id="home-energy-error" hidden></p><span class="home-sr-only" id="home-energy-announcement" role="status"></span>
