@@ -892,7 +892,7 @@
       "status_id": "reference",
       "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
       "boundary": "A1–A3",
-      "description": "Wynik A1–A3 deklaracji branżowej FMI dla wełny mineralnej o gęstości 100 kg/m³, przeliczony na 1 kg. Deklaracje zakładów w Polsce podają po przeliczeniu wyniki od 0,51 do 1,73 kg CO₂e/kg.",
+      "description": "Wynik A1–A3 deklaracji branżowej FMI dla wełny mineralnej o gęstości 100 kg/m³, przeliczony na 1 kg. Deklaracje zakładów w Polsce podają po przeliczeniu wyniki od 0,73 do 1,73 kg CO₂e/kg.",
       "methodology_href": "/wyroby/04.html",
       "keywords": [
         "POLCA-MINERAL-WOOL-DE-SECTOR-2026",
