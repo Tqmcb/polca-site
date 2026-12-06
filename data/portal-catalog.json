@@ -2890,7 +2890,7 @@
       "year_type": "publication",
       "status_id": "reference",
       "status_label": "Wartość referencyjna",
-      "description": "Wynik A1–A3 deklaracji branżowej FMI dla wełny mineralnej o gęstości 100 kg/m³, przeliczony na 1 kg. Deklaracje zakładów w Polsce podają po przeliczeniu wyniki od 0,51 do 1,73 kg CO₂e/kg.",
+      "description": "Wynik A1–A3 deklaracji branżowej FMI dla wełny mineralnej o gęstości 100 kg/m³, przeliczony na 1 kg. Deklaracje zakładów w Polsce podają po przeliczeniu wyniki od 0,73 do 1,73 kg CO₂e/kg.",
       "href": "/dane/polca-mineral-wool-de-sector-2026.html",
       "unit": "kg CO₂e/kg",
       "boundary": "A1–A3",
@@ -2948,13 +2948,13 @@
           "url": "https://www.paroc.com/en/documents/uploads/epd-pl-1#page=9"
         },
         {
-          "name": "EPD-IES-0002844 (EPD International)",
+          "name": "EPD-IES-0002844:004 (EPD International)",
           "type": "manufacturer_epd",
           "role": "Do porównania; nie użyto jej do wyznaczenia wartości.",
           "manufacturer": "URSA Polska, Dąbrowa Górnicza",
-          "product": "wełna szklana URSA GOLD 35, 19 kg/m³",
+          "product": "wełna szklana URSA GOLD 35, 19 kg/m³; wynik przeliczony z 2,09 kg CO₂e na 1 m² przy masie 2,85 kg/m²",
           "source_valid_until": "2030-02-23",
-          "gwp_total_kg_co2e": 0.51,
+          "gwp_total_kg_co2e": 0.73,
           "url": "https://www.environdec.com/library/epd2844"
         },
         {
