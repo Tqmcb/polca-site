@@ -1,0 +1,115 @@
+{
+  "registry": {
+    "id": "POLCA-REF-MMA-2026-MVP",
+    "name": "poLCA — katalog źródłowy wskaźników i parametrów modeli",
+    "version": "2026.11-cement-netto",
+    "status": "legacy_metadata",
+    "published_at": "2026-11-24",
+    "operator": "Multicert Sp. z o.o. / EPD Polska",
+    "methodology_basis": [
+      "EN 15804+A2",
+      "ISO 14040",
+      "ISO 14044",
+      "ISO 14025",
+      "CPR 2024/3110 — historyczne odniesienie"
+    ],
+    "use_rule": "Dobór danych wymaga oceny rodzaju wskaźnika, granicy systemu, reprezentatywności i zasad właściwego programu EPD. Sam wpis w katalogu nie rozstrzyga zastosowania.",
+    "default_value_rule": "Wartość referencyjną można rozważyć przy luce danych po uzasadnieniu jej doboru. Katalog nie ustanawia obowiązku użycia poLCA ani zakazu innych właściwych źródeł.",
+    "producer_data_rule": "Dane kluczowe dla wyniku, w szczególności lepiszcze, cement, energia, paliwa, główne surowce i transport, mają pochodzić od producenta, dostawcy, EPD albo zweryfikowanych dokumentów klienta, jeżeli są dostępne.",
+    "ready_dataset_rule": "Plik zachowano dla odczytu starszego schematu. Bieżące opisy, metryki i statusy są w current_catalog_url; zastosowanie w EPD wymaga oceny konkretnego przypadku.",
+    "dpp_readiness": {
+      "status": "not_implemented",
+      "format": "JSON",
+      "export_formats": [
+        "JSON"
+      ],
+      "note": "Własny schemat JSON; brak zwalidowanego eksportu ILCD+EPD i wdrożonego paszportu cyfrowego.",
+      "documentation_url": "/o-polca/gotowosc-dpp.html"
+    },
+    "methodology_basis_status": "references_not_conformity_assessment"
+  },
+  "dataset": {
+    "code": "POLCA-GYPSUM-BOARD-PL-MEDIAN-2026",
+    "name": "Płyty gipsowo-kartonowe typu A 12,5 mm — mediana EPD zakładów w Polsce",
+    "category": "materiał",
+    "module_default": "A1-A3",
+    "unit": "m²",
+    "gwp_total_kg_co2e": 1.14,
+    "year": 2026,
+    "publication_year": 2026,
+    "last_reviewed_at": "2026-12-06",
+    "next_review_due": "2027-12-06",
+    "review_cycle": "annual",
+    "geography": "PL",
+    "technology": "Kalcynacja gipsu, formowanie rdzenia gipsowego między dwiema warstwami kartonu, suszenie i cięcie płyt typu A według EN 520.",
+    "data_quality": "manufacturer_epd_reference",
+    "status": "published_sector_dataset",
+    "source_name": "Mediana czterech EPD: Saint-Gobain Rigips (Szarbków), Siniat (Gacki), Knauf (Rogowiec)",
+    "source_url": "https://media.siniat.pl/cert_915861_pl/original/1353178841/epd_hub-2932_siniat-smart-a.pdf#page=7",
+    "scope": "Mediana wyników A1–A3 z czterech ważnych deklaracji środowiskowych płyt gipsowo-kartonowych typu A o grubości 12,5 mm z trzech zakładów w Polsce. Wyniki wynoszą od 0,75 do 1,93 kg CO₂e/m² przy masie 7,0–8,1 kg/m². Moduł D nie jest uwzględniony. W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy płyt.",
+    "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze czterech deklaracji. Wszystkie deklaracje podają wynik na 1 m², dlatego wyników nie przeliczano. Dla deklaracji Knauf wynik obliczono jako sumę modułów A1, A2 i A3.",
+    "limitations": "Rozrzut wyników wynika głównie z ujęcia węgla biogenicznego w kartonie i opakowaniach; GWP-fossil wynosi od 1,64 do 2,19 kg CO₂e/m². Deklaracja Knauf podaje jeden wynik dla płyt o grubości 9,5, 12,5 i 15 mm. Dwie deklaracje dotyczą zakładu Siniat w Gackach.",
+    "preferred_replacement": "W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy płyt.",
+    "publication_status": "published_sector_dataset",
+    "review_required": false,
+    "use_allowed_for": [
+      "screening",
+      "internal_report",
+      "epd_preparation"
+    ],
+    "source_trace": [
+      {
+        "name": "EPD-IES-0017478",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Saint-Gobain Construction Products Polska (Rigips), Szarbków",
+        "product": "RIGIPS PRO typ A 12,5 mm, 8,10 kg/m²",
+        "source_valid_until": "2029-11-30",
+        "gwp_total_kg_co2e": 0.75,
+        "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/819f7300-18b8-4be2-0f2a-08dcf8f6f30e/Documents#page=11"
+      },
+      {
+        "name": "HUB-2932",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Etex Poland (Siniat), Gacki",
+        "product": "Siniat Smart A 12,5 mm, 6,99 kg/m²",
+        "source_valid_until": "2030-02-21",
+        "gwp_total_kg_co2e": 1.08,
+        "url": "https://media.siniat.pl/cert_915861_pl/original/1353178841/epd_hub-2932_siniat-smart-a.pdf#page=7"
+      },
+      {
+        "name": "HUB-2930",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Etex Poland (Siniat), Gacki",
+        "product": "Nida Expert typ A 12,5 mm, 8,00 kg/m²",
+        "source_valid_until": "2030-02-21",
+        "gwp_total_kg_co2e": 1.2,
+        "url": "https://media.siniat.pl/cert_915858_pl/original/-566498130/epd_hub-2930_nida-expert-nida-gieta_pl.pdf#page=7"
+      },
+      {
+        "name": "03-12/2023 (Łukasiewicz-ICiMB)",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Knauf, Rogowiec",
+        "product": "płyty standard A10, A13 i A15; wynik wspólny dla grupy",
+        "source_valid_until": "2028-12-11",
+        "gwp_total_kg_co2e": 1.93,
+        "url": "https://icimb.lukasiewicz.gov.pl/wp-content/uploads/sites/46/2025/12/pdf49.pdf#page=15"
+      }
+    ],
+    "methodology_url": "/wyroby/07.html",
+    "evidence_level": "sector_proxy",
+    "selection_mode": "context_specific_assessment",
+    "product_groups": [
+      "ogolne-epd"
+    ],
+    "material_role": "sucha zabudowa, płyta gipsowo-kartonowa",
+    "record_use_status": "reference_requires_assessment",
+    "epd_use_status": "requires_context_specific_assessment",
+    "data_level": "aggregated_indicators_and_parameters"
+  },
+  "metadata_revision": "2026-11-23",
+  "current_catalog_url": "/data/portal-catalog.json"
+}

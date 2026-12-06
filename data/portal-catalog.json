@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "catalog_version": "2026-12-06.1",
   "counts": {
-    "data_positions": 41,
+    "data_positions": 42,
     "withdrawn_positions": 12,
     "parameter_sets": 1,
     "control_references": 8,
@@ -3190,6 +3190,104 @@
       "value": 3.34,
       "cpr_family_ids": [
         3
+      ],
+      "cpr_related": [],
+      "cpr_scope_note": null
+    },
+    {
+      "id": "POLCA-GYPSUM-BOARD-PL-MEDIAN-2026",
+      "title": "Płyty gipsowo-kartonowe typu A 12,5 mm — mediana EPD zakładów w Polsce",
+      "kind": "dataset",
+      "category_id": "materialy",
+      "category_label": "Materiały",
+      "year": 2026,
+      "year_type": "publication",
+      "status_id": "reference",
+      "status_label": "Wartość referencyjna",
+      "description": "Mediana wyników A1–A3 z czterech ważnych deklaracji środowiskowych płyt gipsowo-kartonowych typu A o grubości 12,5 mm z zakładów w Polsce. Wyniki wynoszą od 0,75 do 1,93 kg CO₂e/m². Moduł D nie jest uwzględniony.",
+      "href": "/dane/polca-gypsum-board-pl-median-2026.html",
+      "unit": "kg CO₂e/m²",
+      "boundary": "A1–A3",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "source_name": "Mediana czterech EPD: Saint-Gobain Rigips (Szarbków), Siniat (Gacki), Knauf (Rogowiec)",
+      "source_url": "https://media.siniat.pl/cert_915861_pl/original/1353178841/epd_hub-2932_siniat-smart-a.pdf#page=7",
+      "formats": [
+        "JSON"
+      ],
+      "downloads": [
+        {
+          "label": "Rekord z metryką — JSON",
+          "format": "JSON",
+          "href": "/data/portal-records/POLCA-GYPSUM-BOARD-PL-MEDIAN-2026.json"
+        }
+      ],
+      "methodology_href": "/wyroby/07.html",
+      "related_ids": [],
+      "keywords": [
+        "POLCA-GYPSUM-BOARD-PL-MEDIAN-2026",
+        "płyta gipsowo-kartonowa",
+        "płyty g-k",
+        "GKB",
+        "gips",
+        "sucha zabudowa",
+        "mediana",
+        "ślad węglowy",
+        "wpływ na klimat",
+        "wyrób",
+        "produkt"
+      ],
+      "record_type": "indicator_value",
+      "geography": "PL",
+      "reference_unit": "m²",
+      "source_record_href": "/data/datasets/POLCA-GYPSUM-BOARD-PL-MEDIAN-2026.json",
+      "source_trace": [
+        {
+          "name": "EPD-IES-0017478",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Saint-Gobain Construction Products Polska (Rigips), Szarbków",
+          "product": "RIGIPS PRO typ A 12,5 mm, 8,10 kg/m²",
+          "source_valid_until": "2029-11-30",
+          "gwp_total_kg_co2e": 0.75,
+          "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/819f7300-18b8-4be2-0f2a-08dcf8f6f30e/Documents#page=11"
+        },
+        {
+          "name": "HUB-2932",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Etex Poland (Siniat), Gacki",
+          "product": "Siniat Smart A 12,5 mm, 6,99 kg/m²",
+          "source_valid_until": "2030-02-21",
+          "gwp_total_kg_co2e": 1.08,
+          "url": "https://media.siniat.pl/cert_915861_pl/original/1353178841/epd_hub-2932_siniat-smart-a.pdf#page=7"
+        },
+        {
+          "name": "HUB-2930",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Etex Poland (Siniat), Gacki",
+          "product": "Nida Expert typ A 12,5 mm, 8,00 kg/m²",
+          "source_valid_until": "2030-02-21",
+          "gwp_total_kg_co2e": 1.2,
+          "url": "https://media.siniat.pl/cert_915858_pl/original/-566498130/epd_hub-2930_nida-expert-nida-gieta_pl.pdf#page=7"
+        },
+        {
+          "name": "03-12/2023 (Łukasiewicz-ICiMB)",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Knauf, Rogowiec",
+          "product": "płyty standard A10, A13 i A15; wynik wspólny dla grupy",
+          "source_valid_until": "2028-12-11",
+          "gwp_total_kg_co2e": 1.93,
+          "url": "https://icimb.lukasiewicz.gov.pl/wp-content/uploads/sites/46/2025/12/pdf49.pdf#page=15"
+        }
+      ],
+      "limitations": "Rozrzut wyników wynika głównie z ujęcia węgla biogenicznego w kartonie i opakowaniach; GWP-fossil wynosi od 1,64 do 2,19 kg CO₂e/m². Deklaracja Knauf podaje jeden wynik dla płyt o grubości 9,5, 12,5 i 15 mm. Dwie deklaracje dotyczą zakładu Siniat w Gackach.",
+      "publication_year": 2026,
+      "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze czterech deklaracji. Wszystkie deklaracje podają wynik na 1 m², dlatego wyników nie przeliczano. Dla deklaracji Knauf wynik obliczono jako sumę modułów A1, A2 i A3.",
+      "value": 1.14,
+      "cpr_family_ids": [
+        7
       ],
       "cpr_related": [],
       "cpr_scope_note": null

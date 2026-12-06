@@ -944,6 +944,26 @@
         "mediana"
       ],
       "include_source_trace": true
+    },
+    "POLCA-GYPSUM-BOARD-PL-MEDIAN-2026": {
+      "title": "Płyty gipsowo-kartonowe typu A 12,5 mm — mediana EPD zakładów w Polsce",
+      "category_id": "materialy",
+      "year_type": "publication",
+      "status_id": "reference",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "boundary": "A1–A3",
+      "description": "Mediana wyników A1–A3 z czterech ważnych deklaracji środowiskowych płyt gipsowo-kartonowych typu A o grubości 12,5 mm z zakładów w Polsce. Wyniki wynoszą od 0,75 do 1,93 kg CO₂e/m². Moduł D nie jest uwzględniony.",
+      "methodology_href": "/wyroby/07.html",
+      "keywords": [
+        "POLCA-GYPSUM-BOARD-PL-MEDIAN-2026",
+        "płyta gipsowo-kartonowa",
+        "płyty g-k",
+        "GKB",
+        "gips",
+        "sucha zabudowa",
+        "mediana"
+      ],
+      "include_source_trace": true
     }
   },
   "residual_energy_2025": {
