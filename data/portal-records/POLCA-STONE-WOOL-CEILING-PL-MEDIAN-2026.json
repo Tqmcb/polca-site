@@ -11,7 +11,7 @@
     "year_type": "publication",
     "status_id": "reference",
     "status_label": "Wartość referencyjna",
-    "description": "Mediana wyników A1–A3 z jedenastu ważnych deklaracji środowiskowych płyt sufitowych z wełny kamiennej z zakładu Rockfon w Cigacicach, na 1 kg płyty. Wyniki wynoszą od 0,631 do 1,02 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+    "description": "Mediana wyników A1–A3 z jedenastu ważnych deklaracji środowiskowych płyt sufitowych z wełny kamiennej z zakładu Rockfon w Cigacicach. Wartość dotyczy 1 kg płyty. Wyniki wynoszą od 0,631 do 1,02 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
     "href": "/dane/polca-stone-wool-ceiling-pl-median-2026.html",
     "unit": "kg CO₂e/kg",
     "boundary": "A1–A3",
@@ -169,7 +169,7 @@
         "url": "https://ibudata.lca-data.com/resource/sources/f7aa9a18-f2ce-4ea1-bbd5-3d5a1fbb7316/ECOMIN_Alpha_15_Board__24405.pdf?version=00.02.000#page=6"
       }
     ],
-    "limitations": "Wszystkie deklaracje pochodzą od jednego producenta i z jednego zakładu. Wyniki tworzą dwie grupy: płyty Krios+ mają 0,63–0,70 kg CO₂e/kg, a płyty Tropic 360 0,94–1,02 kg CO₂e/kg; mediana leży na granicy tych grup. Ujemny GWP-biogenic w A1–A3 wynika głównie z drewnianych i tekturowych opakowań. Płyta z wełny mineralnej z zakładu Knauf we Francji ma wynik ponad trzykrotnie wyższy na 1 kg.",
+    "limitations": "Wszystkie deklaracje pochodzą od jednego producenta i z jednego zakładu. Wyniki tworzą dwie grupy: płyty Krios+ i płyty dB41 mają 0,63–0,70 kg CO₂e/kg, a pozostałe płyty Tropic 360 – 0,94–1,02 kg CO₂e/kg. Mediana jest najwyższym wynikiem niższej grupy. Ujemny GWP-biogenic w A1–A3 wynika głównie z węgla biogenicznego w drewnianych i tekturowych opakowaniach. Wynik płyty z wełny mineralnej z zakładu Knauf we Francji jest w przeliczeniu na 1 kg ponad trzykrotnie wyższy od mediany.",
     "publication_year": 2026,
     "methodology_note": "Wartość jest środkowym wynikiem w uporządkowanym zbiorze jedenastu deklaracji. Wyniki podane na 1 m² przeliczono na 1 kg według masy powierzchniowej podanej w deklaracji.",
     "value": 0.697,

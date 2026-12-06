@@ -11,7 +11,7 @@
     "year_type": "publication",
     "status_id": "reference",
     "status_label": "Wartość referencyjna",
-    "description": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych aluminiowych systemów ścian osłonowych z zakładów w Polsce, na 1 kg profili z przekładkami i uszczelkami, bez szkła. Wyniki wynoszą od 3,00 do 12,5 kg CO₂e/kg.",
+    "description": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych aluminiowych systemów ścian osłonowych z zakładów w Polsce. Wartość dotyczy 1 kg profili z przekładkami i uszczelkami, bez szkła. Wyniki wynoszą od 3,00 do 12,5 kg CO₂e/kg.",
     "href": "/dane/polca-alu-curtain-wall-pl-median-2026.html",
     "unit": "kg CO₂e/kg",
     "boundary": "A1–A3",
@@ -53,7 +53,7 @@
         "type": "manufacturer_epd",
         "role": "Wynik A1–A3 uwzględniony w medianie.",
         "manufacturer": "Aluprof, Bielsko-Biała",
-        "product": "systemy fasadowe MB-SR50N, MB-SR60N i inne; profile z 78% aluminium z recyklingu",
+        "product": "systemy fasadowe MB-SR50N, MB-SR60N i inne; profile o udziale 78% aluminium z recyklingu",
         "source_valid_until": "2030-02-28",
         "gwp_total_kg_co2e": 3.0,
         "url": "https://www.itb.pl/wp-content/uploads/2026/09/ITB-EPD_690_ALUPROF-S.A.-FACADE-SYSTEMS_v1.pdf#page=7"
@@ -73,7 +73,7 @@
         "type": "manufacturer_epd",
         "role": "Wynik A1–A3 uwzględniony w medianie.",
         "manufacturer": "Aluron, Zawiercie",
-        "product": "systemy fasadowe AF 50, ATF 50 i inne; przyjęto 20% aluminium z recyklingu",
+        "product": "systemy fasadowe AF 50, ATF 50 i inne; w deklaracji przyjęto udział 20% aluminium z recyklingu",
         "source_valid_until": "2028-10-04",
         "gwp_total_kg_co2e": 12.5,
         "url": "https://www.itb.pl/wp-content/uploads/2024/03/ITB-EPD_526_Aluron-K.-Baran-and-Partners-S.K.A.-ALURON-aluminium-facade-systems.pdf#page=11"
@@ -89,7 +89,7 @@
         "url": "https://itb.pl/wp-content/uploads/2024/09/ITB-EPD_605_Yawal-Spolka-Akcyjna-Facade-and-elevation-systems.pdf#page=7"
       }
     ],
-    "limitations": "Wyniki różnią się ponad czterokrotnie, głównie z powodu różnego udziału aluminium z recyklingu: w deklaracji Aluprof 78%, w deklaracji Aluron 20%. Deklaracji ITB-EPD nr 605/2024 (Yawal) nie uwzględniono, ponieważ wynik GWP-total różni się w niej od sumy składowych o 16%. Wynik ściany z wypełnieniem wymaga doliczenia szkła.",
+    "limitations": "Wyniki różnią się ponad czterokrotnie, głównie z powodu różnego udziału aluminium z recyklingu: w deklaracji Aluprof 78%, w deklaracji Aluron 20%. Deklaracji ITB-EPD nr 605/2024 (Yawal) nie uwzględniono, ponieważ wynik GWP-total różni się w niej od sumy GWP-fossil, GWP-biogenic i GWP-luluc o 16%. Do wyniku ściany z wypełnieniem należy doliczyć wynik szkła.",
     "publication_year": 2026,
     "methodology_note": "Wartość jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji. Wszystkie deklaracje podają wynik na 1 kg systemu bez szkła, dlatego wyników nie przeliczano. Deklaracje nie podają masy profili na 1 m² ściany, więc wartości na 1 m² nie wyznaczono.",
     "value": 7.66,

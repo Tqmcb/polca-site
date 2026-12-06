@@ -3576,7 +3576,7 @@
       "year_type": "publication",
       "status_id": "reference",
       "status_label": "Wartość referencyjna",
-      "description": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych aluminiowych systemów ścian osłonowych z zakładów w Polsce, na 1 kg profili z przekładkami i uszczelkami, bez szkła. Wyniki wynoszą od 3,00 do 12,5 kg CO₂e/kg.",
+      "description": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych aluminiowych systemów ścian osłonowych z zakładów w Polsce. Wartość dotyczy 1 kg profili z przekładkami i uszczelkami, bez szkła. Wyniki wynoszą od 3,00 do 12,5 kg CO₂e/kg.",
       "href": "/dane/polca-alu-curtain-wall-pl-median-2026.html",
       "unit": "kg CO₂e/kg",
       "boundary": "A1–A3",
@@ -3618,7 +3618,7 @@
           "type": "manufacturer_epd",
           "role": "Wynik A1–A3 uwzględniony w medianie.",
           "manufacturer": "Aluprof, Bielsko-Biała",
-          "product": "systemy fasadowe MB-SR50N, MB-SR60N i inne; profile z 78% aluminium z recyklingu",
+          "product": "systemy fasadowe MB-SR50N, MB-SR60N i inne; profile o udziale 78% aluminium z recyklingu",
           "source_valid_until": "2030-02-28",
           "gwp_total_kg_co2e": 3.0,
           "url": "https://www.itb.pl/wp-content/uploads/2026/09/ITB-EPD_690_ALUPROF-S.A.-FACADE-SYSTEMS_v1.pdf#page=7"
@@ -3638,7 +3638,7 @@
           "type": "manufacturer_epd",
           "role": "Wynik A1–A3 uwzględniony w medianie.",
           "manufacturer": "Aluron, Zawiercie",
-          "product": "systemy fasadowe AF 50, ATF 50 i inne; przyjęto 20% aluminium z recyklingu",
+          "product": "systemy fasadowe AF 50, ATF 50 i inne; w deklaracji przyjęto udział 20% aluminium z recyklingu",
           "source_valid_until": "2028-10-04",
           "gwp_total_kg_co2e": 12.5,
           "url": "https://www.itb.pl/wp-content/uploads/2024/03/ITB-EPD_526_Aluron-K.-Baran-and-Partners-S.K.A.-ALURON-aluminium-facade-systems.pdf#page=11"
@@ -3654,7 +3654,7 @@
           "url": "https://itb.pl/wp-content/uploads/2024/09/ITB-EPD_605_Yawal-Spolka-Akcyjna-Facade-and-elevation-systems.pdf#page=7"
         }
       ],
-      "limitations": "Wyniki różnią się ponad czterokrotnie, głównie z powodu różnego udziału aluminium z recyklingu: w deklaracji Aluprof 78%, w deklaracji Aluron 20%. Deklaracji ITB-EPD nr 605/2024 (Yawal) nie uwzględniono, ponieważ wynik GWP-total różni się w niej od sumy składowych o 16%. Wynik ściany z wypełnieniem wymaga doliczenia szkła.",
+      "limitations": "Wyniki różnią się ponad czterokrotnie, głównie z powodu różnego udziału aluminium z recyklingu: w deklaracji Aluprof 78%, w deklaracji Aluron 20%. Deklaracji ITB-EPD nr 605/2024 (Yawal) nie uwzględniono, ponieważ wynik GWP-total różni się w niej od sumy GWP-fossil, GWP-biogenic i GWP-luluc o 16%. Do wyniku ściany z wypełnieniem należy doliczyć wynik szkła.",
       "publication_year": 2026,
       "methodology_note": "Wartość jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji. Wszystkie deklaracje podają wynik na 1 kg systemu bez szkła, dlatego wyników nie przeliczano. Deklaracje nie podają masy profili na 1 m² ściany, więc wartości na 1 m² nie wyznaczono.",
       "value": 7.66,
@@ -3674,7 +3674,7 @@
       "year_type": "publication",
       "status_id": "reference",
       "status_label": "Wartość referencyjna",
-      "description": "Mediana wyników A1–A3 z jedenastu ważnych deklaracji środowiskowych płyt sufitowych z wełny kamiennej z zakładu Rockfon w Cigacicach, na 1 kg płyty. Wyniki wynoszą od 0,631 do 1,02 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+      "description": "Mediana wyników A1–A3 z jedenastu ważnych deklaracji środowiskowych płyt sufitowych z wełny kamiennej z zakładu Rockfon w Cigacicach. Wartość dotyczy 1 kg płyty. Wyniki wynoszą od 0,631 do 1,02 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
       "href": "/dane/polca-stone-wool-ceiling-pl-median-2026.html",
       "unit": "kg CO₂e/kg",
       "boundary": "A1–A3",
@@ -3832,7 +3832,7 @@
           "url": "https://ibudata.lca-data.com/resource/sources/f7aa9a18-f2ce-4ea1-bbd5-3d5a1fbb7316/ECOMIN_Alpha_15_Board__24405.pdf?version=00.02.000#page=6"
         }
       ],
-      "limitations": "Wszystkie deklaracje pochodzą od jednego producenta i z jednego zakładu. Wyniki tworzą dwie grupy: płyty Krios+ mają 0,63–0,70 kg CO₂e/kg, a płyty Tropic 360 0,94–1,02 kg CO₂e/kg; mediana leży na granicy tych grup. Ujemny GWP-biogenic w A1–A3 wynika głównie z drewnianych i tekturowych opakowań. Płyta z wełny mineralnej z zakładu Knauf we Francji ma wynik ponad trzykrotnie wyższy na 1 kg.",
+      "limitations": "Wszystkie deklaracje pochodzą od jednego producenta i z jednego zakładu. Wyniki tworzą dwie grupy: płyty Krios+ i płyty dB41 mają 0,63–0,70 kg CO₂e/kg, a pozostałe płyty Tropic 360 – 0,94–1,02 kg CO₂e/kg. Mediana jest najwyższym wynikiem niższej grupy. Ujemny GWP-biogenic w A1–A3 wynika głównie z węgla biogenicznego w drewnianych i tekturowych opakowaniach. Wynik płyty z wełny mineralnej z zakładu Knauf we Francji jest w przeliczeniu na 1 kg ponad trzykrotnie wyższy od mediany.",
       "publication_year": 2026,
       "methodology_note": "Wartość jest środkowym wynikiem w uporządkowanym zbiorze jedenastu deklaracji. Wyniki podane na 1 m² przeliczono na 1 kg według masy powierzchniowej podanej w deklaracji.",
       "value": 0.697,
@@ -3852,7 +3852,7 @@
       "year_type": "publication",
       "status_id": "reference",
       "status_label": "Wartość referencyjna",
-      "description": "Mediana wyników A1–A3 z pięciu europejskich deklaracji środowiskowych igłowanych geowłóknin z polipropylenu, na 1 kg. Dla geowłókniny o gramaturze 200 g/m² wartość odpowiada 0,49 kg CO₂e/m². Moduł D nie jest uwzględniony.",
+      "description": "Mediana wyników A1–A3 z pięciu europejskich deklaracji środowiskowych igłowanych geowłóknin z polipropylenu. Wartość dotyczy 1 kg geowłókniny; dla gramatury 200 g/m² odpowiada 0,49 kg CO₂e/m². Moduł D nie jest uwzględniony.",
       "href": "/dane/polca-pp-geotextile-eu-median-2026.html",
       "unit": "kg CO₂e/kg",
       "boundary": "A1–A3",
@@ -3923,7 +3923,7 @@
           "name": "EPD-IES-0015715",
           "type": "manufacturer_epd",
           "role": "Wynik A1–A3 uwzględniony w medianie.",
-          "manufacturer": "Dahl Sverige, zakład w Aalborgu (Dania)",
+          "manufacturer": "Dahl Sverige, Aalborg (Dania)",
           "product": "VOTEC Fiberduk, geowłóknina PP",
           "source_valid_until": "2029-08-29",
           "gwp_total_kg_co2e": 2.88,
@@ -3942,7 +3942,7 @@
         {
           "name": "EPD-IES-0009702",
           "type": "manufacturer_epd",
-          "role": "Do porównania; nie użyto jej do wyznaczenia wartości. GWP-total różni się od sumy składowych.",
+          "role": "Do porównania; nie użyto jej do wyznaczenia wartości. GWP-total różni się od sumy składowych o 3,8%.",
           "manufacturer": "Viganò Pavitex, Curno (Włochy)",
           "product": "geowłóknina PP, 502 g/m²",
           "source_valid_until": "2028-12-26",
@@ -3970,9 +3970,9 @@
           "url": "https://itb.pl/wp-content/uploads/2024/10/ITB-EPD_658_WARTER-POLYMERS-Sp.-z-o.o.-HDPE-foils.pdf#page=8"
         }
       ],
-      "limitations": "Dane zastępcze spoza Polski: część zakładów korzysta z energii ze źródeł odnawialnych, dlatego wartość może być niższa niż dla produkcji w Polsce. Deklaracji EPD-IES-0009702 (Viganò Pavitex) nie uwzględniono, ponieważ wynik GWP-total różni się w niej od sumy składowych o 3,8%. Wartość nie dotyczy geosiatek ani geomembran.",
+      "limitations": "Wartość wyznaczono na podstawie deklaracji zakładów spoza Polski. Część z nich korzysta z energii ze źródeł odnawialnych, dlatego wartość może być niższa niż dla geowłóknin wytwarzanych w Polsce. Deklaracji EPD-IES-0009702 (Viganò Pavitex) nie uwzględniono, ponieważ wynik GWP-total różni się w niej od sumy GWP-fossil, GWP-biogenic i GWP-luluc o 3,8%. Wartość nie dotyczy geosiatek ani geomembran.",
       "publication_year": 2026,
-      "methodology_note": "Nie ma deklaracji środowiskowych geowłóknin z zakładów w Polsce. Wartość jest środkowym wynikiem w uporządkowanym zbiorze pięciu deklaracji. Wyniki podane na 1 m² przeliczono na 1 kg według gramatury podanej w deklaracji.",
+      "methodology_note": "W dniu opracowania nie były dostępne ważne deklaracje środowiskowe geowłóknin z zakładów w Polsce. Wartość jest środkowym wynikiem w uporządkowanym zbiorze pięciu deklaracji. Wyniki podane na 1 m² przeliczono na 1 kg według gramatury podanej w deklaracji.",
       "value": 2.43,
       "cpr_family_ids": [
         8
