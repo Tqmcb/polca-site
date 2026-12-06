@@ -1,0 +1,125 @@
+{
+  "registry": {
+    "id": "POLCA-REF-MMA-2026-MVP",
+    "name": "poLCA — katalog źródłowy wskaźników i parametrów modeli",
+    "version": "2026.11-cement-netto",
+    "status": "legacy_metadata",
+    "published_at": "2026-11-24",
+    "operator": "Multicert Sp. z o.o. / EPD Polska",
+    "methodology_basis": [
+      "EN 15804+A2",
+      "ISO 14040",
+      "ISO 14044",
+      "ISO 14025",
+      "CPR 2024/3110 — historyczne odniesienie"
+    ],
+    "use_rule": "Dobór danych wymaga oceny rodzaju wskaźnika, granicy systemu, reprezentatywności i zasad właściwego programu EPD. Sam wpis w katalogu nie rozstrzyga zastosowania.",
+    "default_value_rule": "Wartość referencyjną można rozważyć przy luce danych po uzasadnieniu jej doboru. Katalog nie ustanawia obowiązku użycia poLCA ani zakazu innych właściwych źródeł.",
+    "producer_data_rule": "Dane kluczowe dla wyniku, w szczególności lepiszcze, cement, energia, paliwa, główne surowce i transport, mają pochodzić od producenta, dostawcy, EPD albo zweryfikowanych dokumentów klienta, jeżeli są dostępne.",
+    "ready_dataset_rule": "Plik zachowano dla odczytu starszego schematu. Bieżące opisy, metryki i statusy są w current_catalog_url; zastosowanie w EPD wymaga oceny konkretnego przypadku.",
+    "dpp_readiness": {
+      "status": "not_implemented",
+      "format": "JSON",
+      "export_formats": [
+        "JSON"
+      ],
+      "note": "Własny schemat JSON; brak zwalidowanego eksportu ILCD+EPD i wdrożonego paszportu cyfrowego.",
+      "documentation_url": "/o-polca/gotowosc-dpp.html"
+    },
+    "methodology_basis_status": "references_not_conformity_assessment"
+  },
+  "dataset": {
+    "code": "POLCA-STEEL-FASTENER-PL-MEDIAN-2026",
+    "name": "Łączniki ze stali węglowej (wkręty, kotwy) — mediana EPD zakładów w Polsce",
+    "category": "materiał",
+    "module_default": "A1-A3",
+    "unit": "kg",
+    "gwp_total_kg_co2e": 2.43,
+    "year": 2026,
+    "publication_year": 2026,
+    "last_reviewed_at": "2026-12-06",
+    "next_review_due": "2027-12-06",
+    "review_cycle": "annual",
+    "geography": "PL",
+    "technology": "Kształtowanie na zimno drutu ze stali węglowej, walcowanie gwintu, obróbka cieplna, powłoki cynkowe.",
+    "data_quality": "manufacturer_epd_reference",
+    "status": "published_sector_dataset",
+    "source_name": "Mediana trzech EPD: Wkręt-met, Rawlplug (Łańcut)",
+    "source_url": "https://www.itb.pl/wp-content/uploads/2026/05/ITB-EPD_918_Wkret-met-Sp.-z-o.o.-Timber-screws.pdf#page=7",
+    "scope": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych łączników mechanicznych ze stali węglowej (wkrętów do drewna, kotew rozporowych i wkrętów do betonu) z zakładów w Polsce. Wyniki wynoszą od 2,39 do 2,74 kg CO₂e/kg. Moduł D nie jest uwzględniony. W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy łączników.",
+    "methodology_note": "Wartość jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji. Wszystkie deklaracje podają wynik na 1 kg. Dla deklaracji wydanych przez Łukasiewicz-ICiMB wynik A1–A3 obliczono jako sumę wyników modułów A1, A2 i A3.",
+    "limitations": "Deklaracje pochodzą od dwóch producentów. Wartość nie dotyczy łączników ze stali nierdzewnej, łączników z elementami z tworzywa sztucznego ani kotew chemicznych. Wyniki deklaracji tych wyrobów są wyższe (3,0–5,4 kg CO₂e/kg). Deklaracji ITB-EPD nr 661/2024 (zestawy śrub HV) i ITB-EPD nr 651/2024 (gwoździe) nie uwzględniono, ponieważ wynik GWP-total różni się w nich od sumy GWP-fossil, GWP-biogenic i GWP-luluc o ponad 2,5%.",
+    "preferred_replacement": "W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy łączników.",
+    "publication_status": "published_sector_dataset",
+    "review_required": false,
+    "use_allowed_for": [
+      "screening",
+      "internal_report",
+      "epd_preparation"
+    ],
+    "source_trace": [
+      {
+        "name": "ITB-EPD nr 918/2026",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Wkręt-met, Kuźnica Kiedrzyńska i Wanaty",
+        "product": "wkręty do drewna",
+        "source_valid_until": "2031-02-27",
+        "gwp_total_kg_co2e": 2.43,
+        "url": "https://www.itb.pl/wp-content/uploads/2026/05/ITB-EPD_918_Wkret-met-Sp.-z-o.o.-Timber-screws.pdf#page=7"
+      },
+      {
+        "name": "01-10/2025 (Łukasiewicz-ICiMB)",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Rawlplug, Łańcut",
+        "product": "kotwa mechaniczna R-HPTIII-ZP",
+        "source_valid_until": "2030-10-01",
+        "gwp_total_kg_co2e": 2.74,
+        "url": "https://lukasiewicz.gov.pl/wp-content/uploads/sites/46/2026/07/EPD_01-10-2025_Rawlplug-S.A._Mechanical-anchor-R-HPTIII-ZP_01.10.2025.pdf#page=12"
+      },
+      {
+        "name": "06-11/2025 (Łukasiewicz-ICiMB)",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Rawlplug, Łańcut",
+        "product": "wkręt do betonu R-HLX",
+        "source_valid_until": "2030-11-27",
+        "gwp_total_kg_co2e": 2.39,
+        "url": "https://lukasiewicz.gov.pl/wp-content/uploads/sites/46/2026/07/EPD_06-11-2025_Rawlplug-S.A._Concrete-screw-anchor-R-HLX_27.11.2025.pdf#page=12"
+      },
+      {
+        "name": "ITB-EPD nr 922/2026",
+        "type": "manufacturer_epd",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Kotwy ze stali węglowej, ze stali nierdzewnej i z mosiądzu.",
+        "manufacturer": "Wkręt-met, Kuźnica Kiedrzyńska i Wanaty",
+        "product": "kotwy średnionośne i łączniki rozporowe",
+        "source_valid_until": "2031-02-27",
+        "gwp_total_kg_co2e": 3.08,
+        "url": "https://www.itb.pl/wp-content/uploads/2026/05/ITB-EPD_922_Wkret-met-Sp.-z-o.o.-Medium-load-anchors-and-expansion-fasteners.pdf#page=7"
+      },
+      {
+        "name": "02-10/2025 (Łukasiewicz-ICiMB)",
+        "type": "manufacturer_epd",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Kotwa ze stali nierdzewnej.",
+        "manufacturer": "Rawlplug, Łańcut",
+        "product": "kotwa mechaniczna R-HPTIII-A4",
+        "source_valid_until": "2030-10-02",
+        "gwp_total_kg_co2e": 5.43,
+        "url": "https://lukasiewicz.gov.pl/wp-content/uploads/sites/46/2026/07/EPD_02-10-2025_Rawlplug-S.A._Mechanical-anchor-R-HPTIII-A4_02.10.2025.pdf#page=12"
+      }
+    ],
+    "methodology_url": "/wyroby/33.html",
+    "evidence_level": "sector_proxy",
+    "selection_mode": "context_specific_assessment",
+    "product_groups": [
+      "ogolne-epd"
+    ],
+    "material_role": "łączniki, stal węglowa",
+    "record_use_status": "reference_requires_assessment",
+    "epd_use_status": "requires_context_specific_assessment",
+    "data_level": "aggregated_indicators_and_parameters"
+  },
+  "metadata_revision": "2026-11-23",
+  "current_catalog_url": "/data/portal-catalog.json"
+}

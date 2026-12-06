@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0",
+  "catalog_version": "2026-12-06.1",
+  "record": {
+    "id": "POLCA-PLASTIC-SEWER-PIPE-PL-MEDIAN-2026",
+    "title": "Rury kanalizacyjne z PP i PVC-U — mediana EPD zakładów w Polsce",
+    "kind": "dataset",
+    "category_id": "materialy",
+    "category_label": "Materiały",
+    "year": 2026,
+    "year_type": "publication",
+    "status_id": "reference",
+    "status_label": "Wartość referencyjna",
+    "description": "Mediana wyników A1–A3 z sześciu ważnych deklaracji środowiskowych rur kanalizacyjnych z PP i PVC-U z zakładów w Polsce. Wyniki wynoszą od 1,84 do 2,81 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+    "href": "/dane/polca-plastic-sewer-pipe-pl-median-2026.html",
+    "unit": "kg CO₂e/kg",
+    "boundary": "A1–A3",
+    "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+    "source_name": "Mediana sześciu EPD: Pipelife Polska (Kartoszyno, Strzałków), Kaczmarek Malewo (Malewo)",
+    "source_url": "https://www.itb.pl/wp-content/uploads/2025/07/ITB-EPD_803_Pipelife-Polska-S.A.-Polypropylene-PP-pipes-and-fittings-for-low-noise-soil-system.pdf#page=7",
+    "formats": [
+      "JSON"
+    ],
+    "downloads": [
+      {
+        "label": "Rekord z metryką — JSON",
+        "format": "JSON",
+        "href": "/data/portal-records/POLCA-PLASTIC-SEWER-PIPE-PL-MEDIAN-2026.json"
+      }
+    ],
+    "methodology_href": "/wyroby/18.html",
+    "related_ids": [],
+    "keywords": [
+      "POLCA-PLASTIC-SEWER-PIPE-PL-MEDIAN-2026",
+      "rury kanalizacyjne",
+      "kanalizacja",
+      "rury PP",
+      "rury PVC-U",
+      "rury z tworzyw",
+      "mediana",
+      "ślad węglowy",
+      "wpływ na klimat",
+      "wyrób",
+      "produkt"
+    ],
+    "record_type": "indicator_value",
+    "geography": "PL",
+    "reference_unit": "kg",
+    "source_record_href": "/data/datasets/POLCA-PLASTIC-SEWER-PIPE-PL-MEDIAN-2026.json",
+    "source_trace": [
+      {
+        "name": "ITB-EPD nr 803/2025",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Pipelife Polska, Kartoszyno i Strzałków",
+        "product": "rury i kształtki PP do kanalizacji wewnętrznej",
+        "source_valid_until": "2030-06-27",
+        "gwp_total_kg_co2e": 2.28,
+        "url": "https://www.itb.pl/wp-content/uploads/2025/07/ITB-EPD_803_Pipelife-Polska-S.A.-Polypropylene-PP-pipes-and-fittings-for-low-noise-soil-system.pdf#page=7"
+      },
+      {
+        "name": "ITB-EPD nr 805/2025",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Pipelife Polska, Kartoszyno i Strzałków",
+        "product": "rury i kształtki PVC-U do kanalizacji i drenażu, DN 50–400",
+        "source_valid_until": "2030-06-27",
+        "gwp_total_kg_co2e": 2.64,
+        "url": "https://www.itb.pl/wp-content/uploads/2025/07/ITB-EPD_805_Pipelife-Polska-S.A.-Pipes-and-fittings-made-of-unplasticized-polyvinyl-chloride-PVC-U-for-sewerage-and-drainage.pdf#page=7"
+      },
+      {
+        "name": "05-05/2024 (Łukasiewicz-ICiMB)",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Kaczmarek Malewo, Malewo",
+        "product": "rury kanalizacyjne PP",
+        "source_valid_until": "2029-05-27",
+        "gwp_total_kg_co2e": 2.54,
+        "url": "https://icimb.lukasiewicz.gov.pl/wp-content/uploads/sites/46/2025/12/pdf53.pdf#page=10"
+      },
+      {
+        "name": "03-06/2024 (Łukasiewicz-ICiMB)",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Kaczmarek Malewo, Malewo",
+        "product": "rury kanalizacyjne PP ML",
+        "source_valid_until": "2029-06-11",
+        "gwp_total_kg_co2e": 1.84,
+        "url": "https://icimb.lukasiewicz.gov.pl/wp-content/uploads/sites/46/2025/12/pdf45.pdf#page=9"
+      },
+      {
+        "name": "02-05/2024 (Łukasiewicz-ICiMB)",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Kaczmarek Malewo, Malewo",
+        "product": "rury strukturalne K2-Kan z PP",
+        "source_valid_until": "2029-05-22",
+        "gwp_total_kg_co2e": 2.81,
+        "url": "https://icimb.lukasiewicz.gov.pl/wp-content/uploads/sites/46/2025/12/pdf32.pdf#page=9"
+      },
+      {
+        "name": "04-06/2024 (Łukasiewicz-ICiMB)",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Kaczmarek Malewo, Malewo",
+        "product": "rury kanalizacyjne PVC-U",
+        "source_valid_until": "2029-06-12",
+        "gwp_total_kg_co2e": 2.14,
+        "url": "https://icimb.lukasiewicz.gov.pl/wp-content/uploads/sites/46/2025/12/pdf51.pdf#page=9"
+      }
+    ],
+    "limitations": "Deklaracje pochodzą od dwóch producentów. Mediana czterech deklaracji rur z PP również wynosi 2,41 kg CO₂e/kg. Deklaracje nie podają masy 1 m rury, dlatego wartości na 1 m nie wyznaczono. Wartość nie dotyczy studzienek ani komór. Deklaracje ITB-EPD nr 803/2025 i 805/2025 obejmują łącznie rury i kształtki.",
+    "publication_year": 2026,
+    "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze sześciu deklaracji. Wszystkie deklaracje podają wynik na 1 kg. Dla deklaracji wydanych przez Łukasiewicz-ICiMB wynik A1–A3 obliczono jako sumę wyników modułów A1, A2 i A3.",
+    "value": 2.41,
+    "cpr_family_ids": [
+      18
+    ],
+    "cpr_related": [],
+    "cpr_scope_note": null
+  },
+  "usage_note": "Rodzaj wskaźnika, jednostka, granice i status są opisane w rekordzie. Dobierz dane do metody oceny i zastosowania."
+}

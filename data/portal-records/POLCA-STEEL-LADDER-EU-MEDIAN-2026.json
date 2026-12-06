@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "catalog_version": "2026-12-06.1",
+  "record": {
+    "id": "POLCA-STEEL-LADDER-EU-MEDIAN-2026",
+    "title": "Stalowe drabiny mocowane na stałe — mediana EPD producentów europejskich (dane zastępcze)",
+    "kind": "dataset",
+    "category_id": "materialy",
+    "category_label": "Materiały",
+    "year": 2026,
+    "year_type": "publication",
+    "status_id": "reference",
+    "status_label": "Wartość referencyjna",
+    "description": "Mediana wyników A1–A3 z trzech deklaracji środowiskowych stalowych drabin i wyrobów bezpieczeństwa dachowego z zakładów w Finlandii i Szwecji. Wyniki wynoszą od 2,66 do 4,16 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+    "href": "/dane/polca-steel-ladder-eu-median-2026.html",
+    "unit": "kg CO₂e/kg",
+    "boundary": "A1–A3",
+    "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+    "source_name": "Mediana trzech EPD: Eltel Networks, Piristeel, CW Lundberg",
+    "source_url": "https://manage.epdhub.com/declarations/file/download/epdSigned/lang/1181/en#page=9",
+    "formats": [
+      "JSON"
+    ],
+    "downloads": [
+      {
+        "label": "Rekord z metryką — JSON",
+        "format": "JSON",
+        "href": "/data/portal-records/POLCA-STEEL-LADDER-EU-MEDIAN-2026.json"
+      }
+    ],
+    "methodology_href": "/wyroby/36.html",
+    "related_ids": [],
+    "keywords": [
+      "POLCA-STEEL-LADDER-EU-MEDIAN-2026",
+      "drabiny",
+      "drabina dachowa",
+      "drabina ścienna",
+      "EN 12951",
+      "dane zastępcze",
+      "ślad węglowy",
+      "wpływ na klimat",
+      "wyrób",
+      "produkt"
+    ],
+    "record_type": "indicator_value",
+    "geography": "EU",
+    "reference_unit": "kg",
+    "source_record_href": "/data/datasets/POLCA-STEEL-LADDER-EU-MEDIAN-2026.json",
+    "source_trace": [
+      {
+        "name": "EPD-IES-0010196",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Eltel Networks, Salo (Finlandia)",
+        "product": "ocynkowane stalowe drabiny bezpieczeństwa, średnio 21,1 kg/szt.; 56,2 kg CO₂e/szt.",
+        "source_valid_until": "2028-12-13",
+        "gwp_total_kg_co2e": 2.66,
+        "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/a7d2695b-3a02-4241-7b47-08db9241f6b6/Documents#page=12"
+      },
+      {
+        "name": "HUB-1043",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Piristeel, Kauhava (Finlandia)",
+        "product": "drabiny ścienne i dachowe, ławy kominiarskie, płotki przeciwśniegowe",
+        "source_valid_until": "2029-01-23",
+        "gwp_total_kg_co2e": 2.89,
+        "url": "https://manage.epdhub.com/declarations/file/download/epdSigned/lang/1181/en#page=9"
+      },
+      {
+        "name": "EPD-IES-0013650",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "CW Lundberg, Mora (Szwecja)",
+        "product": "systemy bezpieczeństwa dachowego, w tym drabiny dachowe i fasadowe",
+        "source_valid_until": "2029-06-18",
+        "gwp_total_kg_co2e": 4.16,
+        "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/f146f6d7-8cf2-4ca7-230a-08dc685f6882/Documents#page=8"
+      }
+    ],
+    "limitations": "Dane zastępcze: deklaracje dotyczą zakładów spoza Polski. Deklaracja Eltel dotyczy wyłącznie drabin. Deklaracje Piristeel i CW Lundberg podają średni wynik dla grupy wyrobów bezpieczeństwa dachowego o zbliżonym składzie materiałowym, w tym drabin, ław kominiarskich i płotków przeciwśniegowych. Wartość nie dotyczy drabin aluminiowych ani schodów strychowych.",
+    "publication_year": 2026,
+    "methodology_note": "W dniu opracowania nie były dostępne deklaracje środowiskowe drabin mocowanych na stałe z zakładów w Polsce. Przyjęto jedną deklarację na producenta. Wynik deklaracji Eltel, podany na sztukę, przeliczono na 1 kg na podstawie średniej masy drabiny 21,1 kg.",
+    "value": 2.89,
+    "cpr_family_ids": [
+      36
+    ],
+    "cpr_related": [],
+    "cpr_scope_note": null
+  },
+  "usage_note": "Rodzaj wskaźnika, jednostka, granice i status są opisane w rekordzie. Dobierz dane do metody oceny i zastosowania."
+}

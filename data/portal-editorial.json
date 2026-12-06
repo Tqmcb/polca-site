@@ -1084,6 +1084,143 @@
         "dane zastępcze"
       ],
       "include_source_trace": true
+    },
+    "POLCA-PLASTIC-SEWER-PIPE-PL-MEDIAN-2026": {
+      "title": "Rury kanalizacyjne z PP i PVC-U — mediana EPD zakładów w Polsce",
+      "category_id": "materialy",
+      "year_type": "publication",
+      "status_id": "reference",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "boundary": "A1–A3",
+      "description": "Mediana wyników A1–A3 z sześciu ważnych deklaracji środowiskowych rur kanalizacyjnych z PP i PVC-U z zakładów w Polsce. Wyniki wynoszą od 1,84 do 2,81 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+      "methodology_href": "/wyroby/18.html",
+      "keywords": [
+        "POLCA-PLASTIC-SEWER-PIPE-PL-MEDIAN-2026",
+        "rury kanalizacyjne",
+        "kanalizacja",
+        "rury PP",
+        "rury PVC-U",
+        "rury z tworzyw",
+        "mediana"
+      ],
+      "include_source_trace": true
+    },
+    "POLCA-STEEL-PANEL-RADIATOR-EU-MEDIAN-2026": {
+      "title": "Stalowe grzejniki płytowe — mediana EPD producentów europejskich (dane zastępcze)",
+      "category_id": "materialy",
+      "year_type": "publication",
+      "status_id": "reference",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "boundary": "A1–A3",
+      "description": "Mediana wyników A1–A3 z deklaracji środowiskowych stalowych grzejników płytowych czterech producentów, w tym z deklaracji Purmo dla zakładu w Rybniku. Wyniki wynoszą od 2,66 do 2,90 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+      "methodology_href": "/wyroby/27.html",
+      "keywords": [
+        "POLCA-STEEL-PANEL-RADIATOR-EU-MEDIAN-2026",
+        "grzejnik",
+        "grzejniki płytowe",
+        "grzejnik stalowy",
+        "ogrzewanie",
+        "dane zastępcze"
+      ],
+      "include_source_trace": true
+    },
+    "POLCA-FIRE-DAMPER-EU-MEDIAN-2026": {
+      "title": "Klapy przeciwpożarowe — mediana EPD producentów europejskich (dane zastępcze)",
+      "category_id": "materialy",
+      "year_type": "publication",
+      "status_id": "reference",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "boundary": "A1–A3",
+      "description": "Mediana wyników A1–A3 z sześciu deklaracji środowiskowych klap przeciwpożarowych według EN 15650 z zakładów pięciu producentów w Niemczech, Szwecji, Chorwacji i Hiszpanii. Wyniki wynoszą od 2,42 do 5,10 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+      "methodology_href": "/wyroby/10.html",
+      "keywords": [
+        "POLCA-FIRE-DAMPER-EU-MEDIAN-2026",
+        "klapa przeciwpożarowa",
+        "klapy przeciwpożarowe",
+        "EN 15650",
+        "ochrona przeciwpożarowa",
+        "dane zastępcze"
+      ],
+      "include_source_trace": true
+    },
+    "POLCA-CU-PVC-CABLE-PL-MEDIAN-2026": {
+      "title": "Kable i przewody z żyłami miedzianymi w izolacji PVC — mediana EPD zakładu w Polsce",
+      "category_id": "materialy",
+      "year_type": "publication",
+      "status_id": "reference",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "boundary": "A1–A3",
+      "description": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych kabli i przewodów 5×10 mm² z żyłami miedzianymi w izolacji PVC z zakładu NKT w Warszowicach. Wyniki wynoszą od 5,70 do 6,03 kg CO₂e/kg kabla. Moduł D nie jest uwzględniony.",
+      "methodology_href": "/wyroby/31.html",
+      "keywords": [
+        "POLCA-CU-PVC-CABLE-PL-MEDIAN-2026",
+        "kable",
+        "kabel miedziany",
+        "przewody",
+        "kable PVC",
+        "kable energetyczne",
+        "mediana"
+      ],
+      "include_source_trace": true
+    },
+    "POLCA-STEEL-FASTENER-PL-MEDIAN-2026": {
+      "title": "Łączniki ze stali węglowej (wkręty, kotwy) — mediana EPD zakładów w Polsce",
+      "category_id": "materialy",
+      "year_type": "publication",
+      "status_id": "reference",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "boundary": "A1–A3",
+      "description": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych łączników ze stali węglowej (wkrętów i kotew) z zakładów Wkręt-met i Rawlplug w Polsce. Wyniki wynoszą od 2,39 do 2,74 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+      "methodology_href": "/wyroby/33.html",
+      "keywords": [
+        "POLCA-STEEL-FASTENER-PL-MEDIAN-2026",
+        "łączniki",
+        "kotwy",
+        "wkręty",
+        "mocowania",
+        "łączniki stalowe",
+        "mediana"
+      ],
+      "include_source_trace": true
+    },
+    "POLCA-STEEL-LADDER-EU-MEDIAN-2026": {
+      "title": "Stalowe drabiny mocowane na stałe — mediana EPD producentów europejskich (dane zastępcze)",
+      "category_id": "materialy",
+      "year_type": "publication",
+      "status_id": "reference",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "boundary": "A1–A3",
+      "description": "Mediana wyników A1–A3 z trzech deklaracji środowiskowych stalowych drabin i wyrobów bezpieczeństwa dachowego z zakładów w Finlandii i Szwecji. Wyniki wynoszą od 2,66 do 4,16 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+      "methodology_href": "/wyroby/36.html",
+      "keywords": [
+        "POLCA-STEEL-LADDER-EU-MEDIAN-2026",
+        "drabiny",
+        "drabina dachowa",
+        "drabina ścienna",
+        "EN 12951",
+        "dane zastępcze"
+      ],
+      "include_source_trace": true
+    },
+    "POLCA-STEEL-ROAD-BARRIER-PL-MEDIAN-2026": {
+      "title": "Stalowe bariery ochronne — mediana EPD zakładów w Polsce",
+      "category_id": "materialy",
+      "year_type": "publication",
+      "status_id": "reference",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "boundary": "A1–A3",
+      "description": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych stalowych barier ochronnych według EN 1317 z zakładów Stalprodukt i Saferoad w Polsce. Wyniki wynoszą od 1,96 do 2,79 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+      "methodology_href": "/wyroby/12.html",
+      "keywords": [
+        "POLCA-STEEL-ROAD-BARRIER-PL-MEDIAN-2026",
+        "bariery ochronne",
+        "bariery drogowe",
+        "bariera stalowa",
+        "EN 1317",
+        "bezpieczeństwo ruchu drogowego",
+        "mediana"
+      ],
+      "include_source_trace": true
     }
   },
   "residual_energy_2025": {
