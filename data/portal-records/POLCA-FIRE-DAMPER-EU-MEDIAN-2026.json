@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "catalog_version": "2026-12-06.1",
+  "record": {
+    "id": "POLCA-FIRE-DAMPER-EU-MEDIAN-2026",
+    "title": "Klapy przeciwpożarowe — mediana EPD producentów europejskich (dane zastępcze)",
+    "kind": "dataset",
+    "category_id": "materialy",
+    "category_label": "Materiały",
+    "year": 2026,
+    "year_type": "publication",
+    "status_id": "reference",
+    "status_label": "Wartość referencyjna",
+    "description": "Mediana wyników A1–A3 z sześciu europejskich deklaracji środowiskowych klap przeciwpożarowych według EN 15650, pięciu producentów. Wyniki wynoszą od 2,42 do 5,10 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+    "href": "/dane/polca-fire-damper-eu-median-2026.html",
+    "unit": "kg CO₂e/kg",
+    "boundary": "A1–A3",
+    "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+    "source_name": "Mediana sześciu EPD: TROX, Bevent Rasch (dwie), Swegon (Klimaoprema), Ekovent, Koolair",
+    "source_url": "https://epd-global.com/getfile.php/1350669-1704208407/EPDer/Byggevarer/NEPD-5678-4958_FKR-EU.pdf#page=8",
+    "formats": [
+      "JSON"
+    ],
+    "downloads": [
+      {
+        "label": "Rekord z metryką — JSON",
+        "format": "JSON",
+        "href": "/data/portal-records/POLCA-FIRE-DAMPER-EU-MEDIAN-2026.json"
+      }
+    ],
+    "methodology_href": "/wyroby/10.html",
+    "related_ids": [],
+    "keywords": [
+      "POLCA-FIRE-DAMPER-EU-MEDIAN-2026",
+      "klapa przeciwpożarowa",
+      "klapy przeciwpożarowe",
+      "EN 15650",
+      "ochrona przeciwpożarowa",
+      "dane zastępcze",
+      "ślad węglowy",
+      "wpływ na klimat",
+      "wyrób",
+      "produkt"
+    ],
+    "record_type": "indicator_value",
+    "geography": "EU",
+    "reference_unit": "kg",
+    "source_record_href": "/data/datasets/POLCA-FIRE-DAMPER-EU-MEDIAN-2026.json",
+    "source_trace": [
+      {
+        "name": "NEPD-5678-4958",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "TROX, Isselburg (Niemcy)",
+        "product": "klapa FKR-EU, 10,53 kg/szt.; 42,9 kg CO₂e/szt.",
+        "source_valid_until": "2029-01-02",
+        "gwp_total_kg_co2e": 4.07,
+        "url": "https://epd-global.com/getfile.php/1350669-1704208407/EPDer/Byggevarer/NEPD-5678-4958_FKR-EU.pdf#page=8"
+      },
+      {
+        "name": "S-P-09032",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Bevent Rasch, Motala (Szwecja)",
+        "product": "klapa BSKC6-125 z napędem, 3,3 kg/szt.; 12,9 kg CO₂e/szt.",
+        "source_valid_until": "2028-05-16",
+        "gwp_total_kg_co2e": 3.91,
+        "url": "https://api.environdec.com/api/v1/EPDLibrary/Files/ddb9ea88-776e-4e5d-8747-08db523a4d9e/Data#page=8"
+      },
+      {
+        "name": "S-P-11211",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Bevent Rasch, Motala (Szwecja)",
+        "product": "klapa OPTIMUS 60 z napędem",
+        "source_valid_until": "2028-12-18",
+        "gwp_total_kg_co2e": 4.0,
+        "url": "https://api.environdec.com/api/v1/EPDLibrary/Files/bfcd1b0e-e6fb-4ce6-f757-08dbfcbc4c1b/Data#page=10"
+      },
+      {
+        "name": "HUB-0210",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Klimaoprema (Swegon), Nova Gradiška (Chorwacja)",
+        "product": "klapa ThermShield FD z napędem, 4,98 kg/szt.; 25,4 kg CO₂e/szt.",
+        "source_valid_until": "2027-12-16",
+        "gwp_total_kg_co2e": 5.1,
+        "url": "https://www.swegon.com/globalassets/digizuite/10568-en-thermshieldfd_epd_en.pdf#page=8"
+      },
+      {
+        "name": "HUB-3103",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Ekovent, Vellinge (Szwecja)",
+        "product": "klapa EKO-RBG1 z napędem",
+        "source_valid_until": "2030-04-02",
+        "gwp_total_kg_co2e": 2.67,
+        "url": "https://stlpimeuscprod.z1.web.core.windows.net/assets/YjM1ZWUyM2EtN2VkMi00NzFlLTkzMzktMWQ1YjQ0NWFhY2Y0/5250591948780872732/EPD_Ekovent_EKO_RBG1_Hub_3103.pdf#page=9"
+      },
+      {
+        "name": "EPD-IES-0025145",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Koolair (Safeair), Hiszpania",
+        "product": "klapa BDK-60 bez napędu",
+        "source_valid_until": "2030-07-25",
+        "gwp_total_kg_co2e": 2.42,
+        "url": "https://api.environdec.com/api/v1/EPDLibrary/Files/c5be80ba-5952-4253-b2c7-08ddcb529281/Data#page=10"
+      },
+      {
+        "name": "ITB-EPD nr 617/2024",
+        "type": "manufacturer_epd",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Kurtyny dymowe, inny wyrób.",
+        "manufacturer": "NGR Technologie, Grodzisk Wielkopolski",
+        "product": "kurtyny dymowe według EN 12101-1",
+        "source_valid_until": "2029-03-28",
+        "gwp_total_kg_co2e": 1.45,
+        "url": "https://www.itb.pl/wp-content/uploads/2024/04/ITB-EPD_617_NGR-Technologie-Sp.-z-o.o.-Smoke-curtains.pdf#page=7"
+      },
+      {
+        "name": "ITB-EPD nr 687/2024",
+        "type": "manufacturer_epd",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Hydranty, inny wyrób.",
+        "manufacturer": "Fabryka Armatur JAFAR, Skołyszyn i Przysieki",
+        "product": "hydranty nadziemne i podziemne (grupa 8000)",
+        "source_valid_until": "2029-11-14",
+        "gwp_total_kg_co2e": 3.05,
+        "url": "https://www.itb.pl/wp-content/uploads/2025/03/ITB-EPD_687_Fabryka-Armatur-JAFAR-S.A.-Water-supply-sewage-industrial-gas-and-fire-protection-fittings.pdf#page=20"
+      }
+    ],
+    "limitations": "Wartość wyznaczono na podstawie deklaracji zakładów spoza Polski; przy energii elektrycznej z polskiej sieci wynik modułu A3 może być wyższy. Wynik zależy od udziału napędu w masie klapy. Wartość nie dotyczy czujek, tryskaczy, hydrantów ani kurtyn dymowych.",
+    "publication_year": 2026,
+    "methodology_note": "W dniu opracowania nie były dostępne deklaracje środowiskowe klap przeciwpożarowych z zakładów w Polsce. Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze sześciu deklaracji. Wyniki deklarowane na sztukę przeliczono na 1 kg na podstawie masy podanej w deklaracji.",
+    "value": 3.96,
+    "cpr_family_ids": [
+      10
+    ],
+    "cpr_related": [],
+    "cpr_scope_note": null
+  },
+  "usage_note": "Rodzaj wskaźnika, jednostka, granice i status są opisane w rekordzie. Dobierz dane do metody oceny i zastosowania."
+}

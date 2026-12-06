@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "catalog_version": "2026-12-06.1",
+  "record": {
+    "id": "POLCA-CU-PVC-CABLE-PL-MEDIAN-2026",
+    "title": "Kable z żyłami miedzianymi w izolacji PVC — mediana EPD zakładu w Polsce",
+    "kind": "dataset",
+    "category_id": "materialy",
+    "category_label": "Materiały",
+    "year": 2026,
+    "year_type": "publication",
+    "status_id": "reference",
+    "status_label": "Wartość referencyjna",
+    "description": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych kabli z żyłami miedzianymi w izolacji PVC 5×10 mm² z zakładu NKT w Warszowicach. Wartość dotyczy 1 kg kabla. Moduł D nie jest uwzględniony.",
+    "href": "/dane/polca-cu-pvc-cable-pl-median-2026.html",
+    "unit": "kg CO₂e/kg",
+    "boundary": "A1–A3",
+    "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+    "source_name": "Mediana trzech EPD NKT (Warszowice)",
+    "source_url": "https://www.epd-global.com/getfile.php/13270251-1787437445/EPDer/Byggevarer/Elektronisk/NEPD-5083-4420_YKY-zo--0-6-1-kV-5x10.pdf#page=6",
+    "formats": [
+      "JSON"
+    ],
+    "downloads": [
+      {
+        "label": "Rekord z metryką — JSON",
+        "format": "JSON",
+        "href": "/data/portal-records/POLCA-CU-PVC-CABLE-PL-MEDIAN-2026.json"
+      }
+    ],
+    "methodology_href": "/wyroby/31.html",
+    "related_ids": [],
+    "keywords": [
+      "POLCA-CU-PVC-CABLE-PL-MEDIAN-2026",
+      "kable",
+      "kabel miedziany",
+      "przewody",
+      "kable PVC",
+      "kable energetyczne",
+      "mediana",
+      "ślad węglowy",
+      "wpływ na klimat",
+      "wyrób",
+      "produkt"
+    ],
+    "record_type": "indicator_value",
+    "geography": "PL",
+    "reference_unit": "kg",
+    "source_record_href": "/data/datasets/POLCA-CU-PVC-CABLE-PL-MEDIAN-2026.json",
+    "source_trace": [
+      {
+        "name": "NEPD-5083-4420",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "NKT, Warszowice",
+        "product": "YKY(zo) 0,6/1 kV 5×10, 0,73 kg/m; 4,31 kg CO₂e/m",
+        "source_valid_until": "2028-09-29",
+        "gwp_total_kg_co2e": 5.9,
+        "url": "https://www.epd-global.com/getfile.php/13270251-1787437445/EPDer/Byggevarer/Elektronisk/NEPD-5083-4420_YKY-zo--0-6-1-kV-5x10.pdf#page=6"
+      },
+      {
+        "name": "NEPD-6164-5430",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "NKT, Warszowice",
+        "product": "YDY(zo) 450/750 V 5×10, 0,74 kg/m; 4,22 kg CO₂e/m",
+        "source_valid_until": "2029-02-28",
+        "gwp_total_kg_co2e": 5.7,
+        "url": "https://www.epd-global.com/getfile.php/13272651-1787480285/EPDer/Byggevarer/Elektronisk/NEPD-6164-5430_YDY-zo--450-750-5x10.pdf#page=8"
+      },
+      {
+        "name": "NEPD-6165-5429",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "NKT, Warszowice",
+        "product": "YDYpżo 450/750 V 5×10, 0,70 kg/m; 4,22 kg CO₂e/m",
+        "source_valid_until": "2029-02-28",
+        "gwp_total_kg_co2e": 6.03,
+        "url": "https://www.epd-global.com/getfile.php/13272654-1787480292/EPDer/Byggevarer/Elektronisk/NEPD-6165-5429_NKT-instal-YDYpzo-450-750-5x10_1.pdf#page=7"
+      },
+      {
+        "name": "NEPD-17460-21847",
+        "type": "manufacturer_epd",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Miedź według deklaracji dostawcy walcówki.",
+        "manufacturer": "NKT, Warszowice",
+        "product": "kabel bezhalogenowy 3G2,5",
+        "source_valid_until": "2031-08-25",
+        "gwp_total_kg_co2e": 2.03,
+        "url": "https://www.epd-global.com/getfile.php/13280615-1787662428/EPDer/Byggevarer/Elektronisk/NEPD-17460-21847_HXJ-NOIKLX-Xtra-NHXMH-J-3G2-5.pdf#page=7"
+      }
+    ],
+    "limitations": "Deklaracje pochodzą od jednego producenta. Wynik zależy głównie od udziału i pochodzenia miedzi. Nowsze deklaracje NKT z 2026 r., w których przyjęto miedź według deklaracji dostawcy walcówki, dają 2,0–2,4 kg CO₂e na 1 kg kabla. Wartość nie dotyczy kabli z żyłami aluminiowymi ani kabli światłowodowych.",
+    "publication_year": 2026,
+    "methodology_note": "Deklaracje podają wynik na 1 m kabla. Wynik przeliczono na 1 kg na podstawie masy kabla podanej w deklaracji (0,70–0,74 kg/m). Dla kabla 5×10 mm² wynik na 1 m wynosi 4,22–4,31 kg CO₂e/m.",
+    "value": 5.9,
+    "cpr_family_ids": [
+      31
+    ],
+    "cpr_related": [],
+    "cpr_scope_note": null
+  },
+  "usage_note": "Rodzaj wskaźnika, jednostka, granice i status są opisane w rekordzie. Dobierz dane do metody oceny i zastosowania."
+}

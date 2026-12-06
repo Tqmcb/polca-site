@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "catalog_version": "2026-12-06.1",
+  "record": {
+    "id": "POLCA-STEEL-PANEL-RADIATOR-EU-MEDIAN-2026",
+    "title": "Stalowe grzejniki płytowe — mediana EPD producentów europejskich (dane zastępcze)",
+    "kind": "dataset",
+    "category_id": "materialy",
+    "category_label": "Materiały",
+    "year": 2026,
+    "year_type": "publication",
+    "status_id": "reference",
+    "status_label": "Wartość referencyjna",
+    "description": "Mediana wyników A1–A3 z deklaracji środowiskowych stalowych grzejników płytowych czterech producentów, w tym Purmo z zakładu w Rybniku. Wyniki wynoszą od 2,66 do 2,90 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+    "href": "/dane/polca-steel-panel-radiator-eu-median-2026.html",
+    "unit": "kg CO₂e/kg",
+    "boundary": "A1–A3",
+    "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+    "source_name": "Mediana czterech EPD: Purmo (Rybnik), Kermi, Stelrad, Altech",
+    "source_url": "https://cdn.byggtjeneste.no/nobb/76997c2a-95a2-4093-9d01-4b7cee41cb61#page=8",
+    "formats": [
+      "JSON"
+    ],
+    "downloads": [
+      {
+        "label": "Rekord z metryką — JSON",
+        "format": "JSON",
+        "href": "/data/portal-records/POLCA-STEEL-PANEL-RADIATOR-EU-MEDIAN-2026.json"
+      }
+    ],
+    "methodology_href": "/wyroby/27.html",
+    "related_ids": [],
+    "keywords": [
+      "POLCA-STEEL-PANEL-RADIATOR-EU-MEDIAN-2026",
+      "grzejnik",
+      "grzejniki płytowe",
+      "grzejnik stalowy",
+      "ogrzewanie",
+      "dane zastępcze",
+      "ślad węglowy",
+      "wpływ na klimat",
+      "wyrób",
+      "produkt"
+    ],
+    "record_type": "indicator_value",
+    "geography": "EU",
+    "reference_unit": "kg",
+    "source_record_href": "/data/datasets/POLCA-STEEL-PANEL-RADIATOR-EU-MEDIAN-2026.json",
+    "source_trace": [
+      {
+        "name": "HUB-1251",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Purmo Group, Rybnik",
+        "product": "grzejniki płytowe Purmo, Radson, Thermopanel",
+        "source_valid_until": "2029-03-22",
+        "gwp_total_kg_co2e": 2.8,
+        "url": "https://cdn.byggtjeneste.no/nobb/76997c2a-95a2-4093-9d01-4b7cee41cb61#page=8"
+      },
+      {
+        "name": "EPD-VAS-20230254-CCB1-EN",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Vasco Group (Kermi), Plattling (Niemcy) i Stříbro (Czechy)",
+        "product": "grzejniki stalowe",
+        "source_valid_until": "2028-08-28",
+        "gwp_total_kg_co2e": 2.66,
+        "url": "https://vasco.eu/files/downloads/environmental-product-declaration/Environmental-Product-Declaration.pdf#page=5"
+      },
+      {
+        "name": "EPD-IES-0012322",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Stelrad, zakłady w Holandii i Turcji",
+        "product": "grzejniki płytowe z czterema przyłączami",
+        "source_valid_until": "2029-01-25",
+        "gwp_total_kg_co2e": 2.83,
+        "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/9ac3008f-6703-4e62-f144-08dc1774f3d4/Documents#page=8"
+      },
+      {
+        "name": "S-P-06735",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Altech (Dahl Sverige), zakład w Turcji",
+        "product": "grzejniki płytowe",
+        "source_valid_until": "2027-08-31",
+        "gwp_total_kg_co2e": 2.9,
+        "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/80577ec6-9a2f-42ee-7261-08da598ce856/Documents#page=7"
+      },
+      {
+        "name": "EPD-IES-0028477",
+        "type": "manufacturer_epd",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Grzejnik łazienkowy, inny wyrób.",
+        "manufacturer": "Zehnder, Bolesławiec",
+        "product": "grzejnik łazienkowy malowany",
+        "source_valid_until": "2031-03-02",
+        "gwp_total_kg_co2e": 4.19,
+        "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/74a60069-b925-451a-6202-08de630d56da/Documents#page=10"
+      }
+    ],
+    "limitations": "Dane zastępcze: trzy z czterech deklaracji dotyczą zakładów spoza Polski. Wynik deklaracji Purmo z zakładu w Rybniku (2,80 kg CO₂e/kg) różni się od mediany o mniej niż 1%. Deklaracje nie podają wyniku na sztukę ani na 1 kW mocy cieplnej.",
+    "publication_year": 2026,
+    "methodology_note": "W Polsce jest jedna deklaracja stalowych grzejników płytowych, dlatego przyjęto medianę deklaracji czterech producentów, po jednej deklaracji na producenta. Stelrad ma siedem deklaracji dla odmian grzejników; przyjęto deklarację, której wynik równa się medianie tych siedmiu wyników. Wszystkie deklaracje podają wynik na 1 kg.",
+    "value": 2.82,
+    "cpr_family_ids": [
+      27
+    ],
+    "cpr_related": [],
+    "cpr_scope_note": null
+  },
+  "usage_note": "Rodzaj wskaźnika, jednostka, granice i status są opisane w rekordzie. Dobierz dane do metody oceny i zastosowania."
+}
