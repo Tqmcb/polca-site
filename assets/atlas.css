@@ -1,6 +1,6 @@
 /* Theme selection is native HTML, including keyboard navigation and a static first view. */
 .environment-atlas {
-  --ea-ink: #153e37; --ea-amber: #963f1a;
+  --ea-ink: #153e37; --ea-topic: #963f1a;
   color: var(--ea-ink); background: #fffef9; border: 1px solid #aebfb2;
   min-width: 0; overflow: clip; container-type: inline-size;
 }
@@ -39,22 +39,38 @@ body.portal .ea-heading a, body.portal .ea-note a { color: #155347; font-weight:
 .ea-city text, .ea-place text { paint-order: stroke; stroke: #f0f3db; stroke-width: 3.2px; stroke-linejoin: round; fill: #163d32; font-size: 15px; font-weight: 650; }
 .ea-sea { font: italic 17px Georgia, serif; fill: #477272; letter-spacing: .12em; }
 .ea-place circle { fill: #fff4d0; fill-opacity: .75; stroke: #a05936; stroke-width: 1; }
-.ea-place path { fill: var(--ea-amber); }
+.ea-place path { fill: var(--ea-topic); }
 .ea-place text { fill: #883615; font-size: 13px; font-weight: 700; }
-/* The homepage map shares its column with the introduction. Size labels to the map itself. */
+/* On the homepage, keep thematic diamonds distinct from the round city marks. */
+.home-intro .environment-atlas {
+  --ea-ink: var(--home-navy);
+  --ea-topic: var(--home-red);
+  --ea-link: var(--home-blue);
+}
+body.portal .home-intro .ea-heading a, body.portal .home-intro .ea-note a { color: var(--ea-link); }
+body.portal .home-intro .ea-note p, .home-intro .ea-legend,
+.home-intro .ea-filters span { color: var(--ea-ink); }
+.home-intro .ea-grid path { stroke: var(--ea-ink); }
+.home-intro .ea-grid text, .home-intro .ea-north text, .home-intro .ea-north path { fill: var(--ea-ink); }
+.home-intro .ea-sea { fill: #375d88; }
+.home-intro .ea-city circle { fill: var(--ea-ink); stroke: white; }
+.home-intro .ea-place circle { fill: white; fill-opacity: .92; stroke: var(--ea-topic); }
+.home-intro .ea-leader { stroke: var(--ea-topic); }
 .home-intro .ea-city text, .home-intro .ea-place text {
-  stroke: #fffaf0; stroke-width: 2.5px; vector-effect: non-scaling-stroke;
+  stroke: rgba(255,255,255,.92); stroke-width: 2.5px; vector-effect: non-scaling-stroke;
   text-rendering: geometricPrecision;
 }
 .home-intro .ea-city text {
-  fill: #16392f; font-size: clamp(17px, 35px - 2.8cqw, 24px); font-weight: 700;
+  fill: var(--ea-ink); font-size: clamp(17px, 35px - 2.8cqw, 24px); font-weight: 700;
 }
-.home-intro .ea-place text { fill: #79300f; font-size: clamp(16px, 34px - 2.8cqw, 24px); }
+.home-intro .ea-place text { fill: var(--ea-topic); font-size: clamp(16px, 34px - 2.8cqw, 24px); }
 .home-intro .ea-energia .ea-place text { transform: translateY(2px); }
 .ea-legend { display: flex; align-items: center; gap: 16px; padding: 5px 16px; background: #f1f3e8; border-bottom: 1px solid #d5dccd; color: #41574d; font-size: .8rem; }
 .ea-legend > span { display: flex; align-items: center; gap: 7px; }
 .ea-legend > span::before { content: ""; width: 6px; height: 6px; background: #173c35; border-radius: 50%; }
-.ea-legend > span + span::before { width: 7px; height: 7px; background: var(--ea-amber); border-radius: 0; transform: rotate(45deg); }
+.ea-legend > span + span::before { width: 7px; height: 7px; background: var(--ea-topic); border-radius: 0; transform: rotate(45deg); }
+.home-intro .ea-legend > span:first-child::before { background: var(--ea-ink); }
+.home-intro .ea-relief-key i { border-color: #68788c; }
 .ea-legend { flex-wrap: wrap; column-gap: 13px; row-gap: 2px; }
 .ea-legend .ea-relief-key { margin-inline-start: auto; }
 .ea-legend .ea-relief-key::before { display: none; }
@@ -79,6 +95,7 @@ body.portal .ea-note p { margin: 0 0 3px; color: #345347; line-height: 1.35; fon
 @container (max-width: 540px) {
   .ea-zoom { display: block; margin-inline-start: auto; }
   .ea-zoom span { display: inline-flex; min-height: 34px; padding: 5px 8px; align-items: center; background: #fffef9; border: 1px solid #aebfb2; font-size: .84rem; cursor: pointer; }
+  .home-intro .ea-zoom span { color: var(--ea-link); background: white; border-color: #8594a8; }
   .ea-zoom .ea-reduce, .ea-zoom input:checked ~ .ea-enlarge { display: none; }
   .ea-zoom input:checked ~ .ea-reduce { display: inline-flex; }
   .ea-zoom input:focus-visible ~ span { outline: 3px solid #1355c4; }

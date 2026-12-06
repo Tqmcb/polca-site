@@ -28,7 +28,7 @@ class HomepageTests(unittest.TestCase):
         cls.catalog = read_json('data/portal-catalog.json')
 
     def test_title_and_catalogue_count(self):
-        self.assertEqual(self.home.xpath('//h1/text()'), ['Polskie dane do oceny cyklu życia wyrobów i budynków'])
+        self.assertEqual(self.home.xpath('string(//h1)'), 'Polskie dane do oceny cyklu życia wyrobów i budynków')
         count = self.catalog['counts']['data_positions']
         lead = self.home.xpath('//p[@class="home-description"]/text()')
         self.assertEqual(lead, [
