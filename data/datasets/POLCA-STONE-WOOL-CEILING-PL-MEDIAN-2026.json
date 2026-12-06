@@ -68,7 +68,7 @@
         "declared_result": "1 m² (2,4 kg): 3,636 kg CO₂e",
         "gwp_total_kg_co2e": 1.52,
         "difference_pct": 117,
-        "note": "Zbiór dotyczy płyt z włókien mineralnych formowanych na mokro ze spoiwem, a więc wyrobów wytwarzanych inną technologią niż płyty z wełny kamiennej.",
+        "note": "Zbiór dotyczy płyty z włókien mineralnych o masie 2,4 kg/m², zawierającej 12% żywicy i 3% oleju.",
         "retrieved_at": "2026-12-07"
       }
     ],

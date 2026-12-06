@@ -106,7 +106,7 @@
         "declared_result": "1 kg: 9,548 kg CO₂e",
         "gwp_total_kg_co2e": 9.55,
         "difference_pct": 40,
-        "note": "W zbiorze generycznym przyjęto większy udział polimeru niż w uszczelniaczach grupy 1 według FEICA.",
+        "note": "Zbiór nie podaje składu uszczelniacza.",
         "retrieved_at": "2026-12-07"
       }
     ],

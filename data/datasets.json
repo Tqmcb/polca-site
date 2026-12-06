@@ -4697,7 +4697,7 @@
           "declared_result": "1 m² (5,21 kg): 5,80 kg CO₂e",
           "gwp_total_kg_co2e": 5.8,
           "difference_pct": 74,
-          "note": "Masa papy w zbiorze generycznym jest zbliżona do masy pap uwzględnionych w medianie (5,3–5,8 kg/m²). Różnica wynika z ostrożnych założeń przyjętych w zbiorze generycznym.",
+          "note": "Masa papy w zbiorze generycznym jest zbliżona do masy pap uwzględnionych w medianie (5,3–5,8 kg/m²). Wyniki pięciu deklaracji zakładów w Polsce wynoszą od 2,86 do 3,90 kg CO₂e/m², a więc są niższe od wyniku zbioru generycznego.",
           "retrieved_at": "2026-12-07"
         }
       ],
@@ -4914,7 +4914,7 @@
           "declared_result": "1 m² (20 kg): 19,55 kg CO₂e",
           "gwp_total_kg_co2e": 977,
           "difference_pct": 72,
-          "note": "W zbiorze generycznym przyjęto ostrożne założenia dotyczące zużycia energii przy wypalaniu.",
+          "note": "Zbiór dotyczy płytek o niskiej nasiąkliwości, szkliwionych i wypalanych w piecu rolkowym.",
           "retrieved_at": "2026-12-07"
         }
       ],
@@ -5011,7 +5011,7 @@
           "declared_result": "1 kg: 2,865 kg CO₂e",
           "gwp_total_kg_co2e": 2.87,
           "difference_pct": 129,
-          "note": "W zbiorze generycznym przyjęto ostrożne założenia dotyczące zużycia energii przy wypalaniu. Wartość rekordu pochodzi z deklaracji jednego producenta.",
+          "note": "Zbiór dotyczy przeciętnego wyrobu ceramiki sanitarnej. Wartość rekordu pochodzi z deklaracji jednego producenta.",
           "retrieved_at": "2026-12-07"
         }
       ],
@@ -5112,7 +5112,7 @@
           "declared_result": "1 kg: 9,548 kg CO₂e",
           "gwp_total_kg_co2e": 9.55,
           "difference_pct": 40,
-          "note": "W zbiorze generycznym przyjęto większy udział polimeru niż w uszczelniaczach grupy 1 według FEICA.",
+          "note": "Zbiór nie podaje składu uszczelniacza.",
           "retrieved_at": "2026-12-07"
         }
       ],
@@ -5213,7 +5213,7 @@
           "declared_result": "1 m² (71,04 kg): 235,93 kg CO₂e",
           "gwp_total_kg_co2e": 3.32,
           "difference_pct": -57,
-          "note": "Zbiór obejmuje 1 m² ściany razem ze szkłem, którego wskaźnik na kilogram jest niższy niż wskaźnik aluminium.",
+          "note": "Wynik na 1 kg obliczono na podstawie podanej w zbiorze masy 1 m² ściany (71,04 kg/m²). Zbiór nie podaje udziału aluminium w tej masie.",
           "retrieved_at": "2026-12-07"
         }
       ],
@@ -5310,7 +5310,7 @@
           "declared_result": "1 m² (2,4 kg): 3,636 kg CO₂e",
           "gwp_total_kg_co2e": 1.52,
           "difference_pct": 117,
-          "note": "Zbiór dotyczy płyt z włókien mineralnych formowanych na mokro ze spoiwem, a więc wyrobów wytwarzanych inną technologią niż płyty z wełny kamiennej.",
+          "note": "Zbiór dotyczy płyty z włókien mineralnych o masie 2,4 kg/m², zawierającej 12% żywicy i 3% oleju.",
           "retrieved_at": "2026-12-07"
         }
       ],
@@ -5740,7 +5740,7 @@
           "declared_result": "1 kg: 4,445 kg CO₂e",
           "gwp_total_kg_co2e": 4.44,
           "difference_pct": 58,
-          "note": "W zbiorze generycznym przyjęto stal wytapianą w wielkim piecu przy małym udziale złomu.",
+          "note": "Wyniki czterech deklaracji uwzględnionych w medianie wynoszą od 2,66 do 2,90 kg CO₂e/kg.",
           "retrieved_at": "2026-12-07"
         }
       ],
@@ -6068,7 +6068,7 @@
           "declared_result": "1 kg: 3,461 kg CO₂e",
           "gwp_total_kg_co2e": 3.46,
           "difference_pct": 42,
-          "note": "W zbiorze generycznym przyjęto stal wytapianą w wielkim piecu przy małym udziale złomu.",
+          "note": "Wyniki trzech deklaracji uwzględnionych w medianie wynoszą od 2,39 do 2,74 kg CO₂e/kg.",
           "retrieved_at": "2026-12-07"
         }
       ],
@@ -6248,7 +6248,7 @@
           "declared_result": "1 kg: 2,922 kg CO₂e",
           "gwp_total_kg_co2e": 2.92,
           "difference_pct": 34,
-          "note": "Zbiór dotyczy stali wytapianej w wielkim piecu.",
+          "note": "Zbiór dotyczy stali wytwarzanej w procesie wielkopiecowym, z niewielkim udziałem złomu.",
           "retrieved_at": "2026-12-07"
         },
         {
@@ -6261,7 +6261,7 @@
           "declared_result": "1 t: 788,8 kg CO₂e",
           "gwp_total_kg_co2e": 0.789,
           "difference_pct": -64,
-          "note": "Średnia europejska z dużym udziałem stali wytapianej ze złomu w piecu elektrycznym.",
+          "note": "Deklaracja dotyczy kształtowników ze stali wytapianej w piecu elektrycznym wyłącznie ze złomu.",
           "retrieved_at": "2026-12-07"
         }
       ],

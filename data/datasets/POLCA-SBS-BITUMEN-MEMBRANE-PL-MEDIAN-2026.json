@@ -68,7 +68,7 @@
         "declared_result": "1 m² (5,21 kg): 5,80 kg CO₂e",
         "gwp_total_kg_co2e": 5.8,
         "difference_pct": 74,
-        "note": "Masa papy w zbiorze generycznym jest zbliżona do masy pap uwzględnionych w medianie (5,3–5,8 kg/m²). Różnica wynika z ostrożnych założeń przyjętych w zbiorze generycznym.",
+        "note": "Masa papy w zbiorze generycznym jest zbliżona do masy pap uwzględnionych w medianie (5,3–5,8 kg/m²). Wyniki pięciu deklaracji zakładów w Polsce wynoszą od 2,86 do 3,90 kg CO₂e/m², a więc są niższe od wyniku zbioru generycznego.",
         "retrieved_at": "2026-12-07"
       }
     ],

@@ -81,7 +81,7 @@
         "declared_result": "1 m² (20 kg): 19,55 kg CO₂e",
         "gwp_total_kg_co2e": 977,
         "difference_pct": 72,
-        "note": "W zbiorze generycznym przyjęto ostrożne założenia dotyczące zużycia energii przy wypalaniu.",
+        "note": "Zbiór dotyczy płytek o niskiej nasiąkliwości, szkliwionych i wypalanych w piecu rolkowym.",
         "retrieved_at": "2026-12-07"
       }
     ],

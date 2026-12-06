@@ -93,7 +93,7 @@
         "declared_result": "1 kg: 2,922 kg CO₂e",
         "gwp_total_kg_co2e": 2.92,
         "difference_pct": 34,
-        "note": "Zbiór dotyczy stali wytapianej w wielkim piecu.",
+        "note": "Zbiór dotyczy stali wytwarzanej w procesie wielkopiecowym, z niewielkim udziałem złomu.",
         "retrieved_at": "2026-12-07"
       },
       {
@@ -106,7 +106,7 @@
         "declared_result": "1 t: 788,8 kg CO₂e",
         "gwp_total_kg_co2e": 0.789,
         "difference_pct": -64,
-        "note": "Średnia europejska z dużym udziałem stali wytapianej ze złomu w piecu elektrycznym.",
+        "note": "Deklaracja dotyczy kształtowników ze stali wytapianej w piecu elektrycznym wyłącznie ze złomu.",
         "retrieved_at": "2026-12-07"
       }
     ],
