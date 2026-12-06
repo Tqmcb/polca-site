@@ -57,6 +57,21 @@
       "internal_report",
       "epd_preparation"
     ],
+    "independent_comparison": [
+      {
+        "source": "ÖKOBAUDAT",
+        "type": "association",
+        "dataset_name": "Gipsplatte nach DIN EN 520",
+        "data_provider": "Bundesverband der Gipsindustrie, DE 2022",
+        "uuid": "0773f90c-78ef-4727-a966-3b005c1a1469",
+        "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/0773f90c-78ef-4727-a966-3b005c1a1469?format=html",
+        "declared_result": "1 m² (12,5 mm, 680 kg/m³): 1,014 kg CO₂e",
+        "gwp_total_kg_co2e": 1.01,
+        "difference_pct": -11,
+        "note": "Porównanie dotyczy płyty o grubości 12,5 mm.",
+        "retrieved_at": "2026-12-07"
+      }
+    ],
     "source_trace": [
       {
         "name": "EPD-IES-0017478",

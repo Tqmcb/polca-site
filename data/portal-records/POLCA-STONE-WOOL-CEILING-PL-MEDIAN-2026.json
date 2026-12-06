@@ -172,6 +172,21 @@
     "limitations": "Wszystkie deklaracje pochodzą od jednego producenta i z jednego zakładu. Wyniki tworzą dwie grupy: płyty Krios+ i płyty dB41 mają 0,63–0,70 kg CO₂e/kg, a pozostałe płyty Tropic 360 – 0,94–1,02 kg CO₂e/kg. Mediana jest najwyższym wynikiem niższej grupy. Ujemny GWP-biogenic w A1–A3 wynika głównie z węgla biogenicznego w drewnianych i tekturowych opakowaniach. Wynik płyty z wełny mineralnej z zakładu Knauf we Francji jest w przeliczeniu na 1 kg ponad trzykrotnie wyższy od mediany.",
     "publication_year": 2026,
     "methodology_note": "Wartość jest środkowym wynikiem w uporządkowanym zbiorze jedenastu deklaracji. Wyniki podane na 1 m² przeliczono na 1 kg według masy powierzchniowej podanej w deklaracji.",
+    "independent_comparison": [
+      {
+        "source": "ÖKOBAUDAT",
+        "type": "generic",
+        "dataset_name": "Mineralfaser-Deckenplatten, 15 mm",
+        "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+        "uuid": "4160dc95-17a6-49c0-9a56-66d062c5c632",
+        "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/4160dc95-17a6-49c0-9a56-66d062c5c632?format=html",
+        "declared_result": "1 m² (2,4 kg): 3,636 kg CO₂e",
+        "gwp_total_kg_co2e": 1.52,
+        "difference_pct": 117,
+        "note": "Zbiór dotyczy płyt z włókien mineralnych formowanych na mokro ze spoiwem, a więc wyrobów wytwarzanych inną technologią niż płyty z wełny kamiennej.",
+        "retrieved_at": "2026-12-07"
+      }
+    ],
     "value": 0.697,
     "cpr_family_ids": [
       21

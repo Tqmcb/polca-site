@@ -92,6 +92,34 @@
     "limitations": "Deklaracje Ceramiki Paradyż i Cersanit podają średnie dla kilku grup płytek, w tym płytek ściennych. Deklaracje Tubądzin dotyczą wyłącznie gresu. Wynik na 1 m² zależy od masy powierzchniowej płytki, która rośnie wraz z jej grubością.",
     "publication_year": 2026,
     "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze czterech deklaracji, zaokrągloną do 1 kg CO₂e/t. Wyniki podane na 1 m² przeliczono na 1 t według masy powierzchniowej podanej w deklaracji.",
+    "independent_comparison": [
+      {
+        "source": "ÖKOBAUDAT",
+        "type": "association",
+        "dataset_name": "Keramische Fliesen und Platten",
+        "data_provider": "Bundesverband Keramische Fliesen, DE 2022",
+        "uuid": "3f07b058-0e84-48ca-bffe-9672b0affc71",
+        "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/3f07b058-0e84-48ca-bffe-9672b0affc71?format=html",
+        "declared_result": "1 m² (17,97 kg): 9,47 kg CO₂e",
+        "gwp_total_kg_co2e": 527,
+        "difference_pct": -7,
+        "note": "",
+        "retrieved_at": "2026-12-07"
+      },
+      {
+        "source": "ÖKOBAUDAT",
+        "type": "generic",
+        "dataset_name": "Steinzeugfliesen glasiert",
+        "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+        "uuid": "5618689c-57a8-4860-85d3-7403ad5ba201",
+        "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/5618689c-57a8-4860-85d3-7403ad5ba201?format=html",
+        "declared_result": "1 m² (20 kg): 19,55 kg CO₂e",
+        "gwp_total_kg_co2e": 977,
+        "difference_pct": 72,
+        "note": "W zbiorze generycznym przyjęto ostrożne założenia dotyczące zużycia energii przy wypalaniu.",
+        "retrieved_at": "2026-12-07"
+      }
+    ],
     "value": 567,
     "cpr_family_ids": [
       19

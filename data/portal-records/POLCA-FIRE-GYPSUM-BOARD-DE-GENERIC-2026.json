@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "catalog_version": "2026-12-06.1",
+  "record": {
+    "id": "POLCA-FIRE-GYPSUM-BOARD-DE-GENERIC-2026",
+    "title": "Płyty gipsowo-kartonowe ogniochronne — zbiór generyczny ÖKOBAUDAT (dane zastępcze)",
+    "kind": "dataset",
+    "category_id": "materialy",
+    "category_label": "Materiały",
+    "year": 2026,
+    "year_type": "publication",
+    "status_id": "reference",
+    "status_label": "Wartość referencyjna",
+    "description": "Wynik A1–A3 zbioru generycznego dla 1 m² płyty gipsowo-kartonowej ogniochronnej o grubości 12,5 mm, wyznaczony według EN 15804+A2 dla warunków produkcji w Niemczech. Moduł D nie jest uwzględniony.",
+    "href": "/dane/polca-fire-gypsum-board-de-generic-2026.html",
+    "unit": "kg CO₂e/m²",
+    "boundary": "A1–A3",
+    "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+    "source_name": "ÖKOBAUDAT, zbiór generyczny „Gipsbauplatte (Feuerschutz; 12,5mm)”, wersja 20.26.070 (Sphera dla BMWSB)",
+    "source_url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/46c055f0-84a2-423b-ae82-5264886e51ad?format=html",
+    "formats": [
+      "JSON"
+    ],
+    "downloads": [
+      {
+        "label": "Rekord z metryką — JSON",
+        "format": "JSON",
+        "href": "/data/portal-records/POLCA-FIRE-GYPSUM-BOARD-DE-GENERIC-2026.json"
+      }
+    ],
+    "methodology_href": "/wyroby/35.html",
+    "related_ids": [],
+    "keywords": [
+      "POLCA-FIRE-GYPSUM-BOARD-DE-GENERIC-2026",
+      "płyta ogniochronna",
+      "płyta gipsowo-kartonowa ogniochronna",
+      "ochrona przeciwpożarowa",
+      "ÖKOBAUDAT",
+      "dane zastępcze",
+      "ślad węglowy",
+      "wpływ na klimat",
+      "wyrób",
+      "produkt"
+    ],
+    "record_type": "indicator_value",
+    "geography": "DE",
+    "reference_unit": "m²",
+    "source_record_href": "/data/datasets/POLCA-FIRE-GYPSUM-BOARD-DE-GENERIC-2026.json",
+    "source_trace": [
+      {
+        "name": "ÖKOBAUDAT 46c055f0-84a2-423b-ae82-5264886e51ad",
+        "type": "public_database",
+        "role": "Źródło wartości rekordu.",
+        "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/46c055f0-84a2-423b-ae82-5264886e51ad?format=html"
+      }
+    ],
+    "limitations": "Wartość nie dotyczy płyt krzemianowo-wapniowych, farb pęczniejących, mas i kołnierzy ogniochronnych ani klap przeciwpożarowych.",
+    "publication_year": 2026,
+    "methodology_note": "Dla płyt krzemianowo-wapniowych, farb pęczniejących i mas uszczelniających są dostępne wyłącznie deklaracje pojedynczych producentów. Wartość rodziny podano tylko dla płyt gipsowo-kartonowych ogniochronnych, dla których istnieje zbiór generyczny w publicznej bazie niemieckiego ministerstwa budownictwa.",
+    "data_transfer": "Zbiór generyczny opracowany dla warunków produkcji w Niemczech i przyjęty dla Polski bez przeliczenia na polski miks energii elektrycznej.",
+    "value": 1.708,
+    "cpr_family_ids": [
+      35
+    ],
+    "cpr_related": [],
+    "cpr_scope_note": null
+  },
+  "usage_note": "Rodzaj wskaźnika, jednostka, granice i status są opisane w rekordzie. Dobierz dane do metody oceny i zastosowania."
+}

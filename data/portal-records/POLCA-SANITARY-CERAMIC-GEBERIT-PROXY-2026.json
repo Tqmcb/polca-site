@@ -82,6 +82,22 @@
     "limitations": "Dane zastępcze: deklaracja podaje średnią z zakładów w kilku krajach i nie podaje, jaki udział w tej średniej mają zakłady w Polsce. Deklaracji ITB-EPD nr 460/2023 (Cersanit) nie uwzględniono, ponieważ wynik GWP-total nie jest w niej równy sumie składowych.",
     "publication_year": 2026,
     "methodology_note": "Nie ma trzech spójnych deklaracji ceramiki sanitarnej z zakładów w Polsce. Spośród ważnych deklaracji dotyczących zakładów w Polsce przyjęto deklarację Geberit, ponieważ obejmuje dwa zakłady w Polsce. Wynik na sztukę obliczono jako iloczyn wyniku na 1 kg i masy wyrobu.",
+    "independent_comparison": [
+      {
+        "source": "ÖKOBAUDAT",
+        "type": "generic",
+        "dataset_name": "Sanitärkeramik",
+        "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+        "uuid": "f1974493-0668-4b34-880b-21c3f27345bc",
+        "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/f1974493-0668-4b34-880b-21c3f27345bc?format=html",
+        "declared_result": "1 kg: 2,865 kg CO₂e",
+        "gwp_total_kg_co2e": 2.87,
+        "difference_pct": 129,
+        "note": "W zbiorze generycznym przyjęto ostrożne założenia dotyczące zużycia energii przy wypalaniu. Wartość rekordu pochodzi z deklaracji jednego producenta.",
+        "retrieved_at": "2026-12-07"
+      }
+    ],
+    "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
     "value": 1.25,
     "cpr_family_ids": [
       11

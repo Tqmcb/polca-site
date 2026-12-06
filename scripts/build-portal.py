@@ -171,6 +171,26 @@ def build_copy():
    build_comparison(c)
    continue
   build_reading_page(c, page, links, sections)
+def independent_comparison(r):
+ items = r.get('independent_comparison')
+ if not items:return ''
+ types = {'generic':'zbiór generyczny', 'association':'średnia stowarzyszenia branżowego'}
+ caption = 'Porównanie z danymi ÖKOBAUDAT'
+ headings = ('Zbiór danych', f'GWP-total A1–A3 [{r["unit"]}]', 'Różnica', 'Rodzaj danych', 'Uwagi')
+ headers = ''.join(f'<th scope="col">{e(title)}</th>' for title in headings)
+ rows = []
+ for item in items:
+  pct = item['difference_pct']
+  difference = f'{pct:+d}'.replace('-', '−') if pct else '0'
+  rows.append(f'<tr><th scope="row">{a(item["dataset_name"], item["url"])}<br><small>{e(item["data_provider"])}; wynik w zbiorze: {e(item["declared_result"])}</small></th>'
+              f'<td>{num(item["gwp_total_kg_co2e"])}</td><td>{difference}%</td>'
+              f'<td>{e(types[item["type"]])}</td><td>{e(item["note"])}</td></tr>')
+ return ('<section class="portal-prose"><h2>Jak wartość wypada na tle niezależnych danych?</h2>'
+         f'<div class="portal-table-wrap" role="region" aria-label="{caption}" tabindex="0">'
+         f'<table><caption>{caption}</caption><thead><tr>{headers}</tr></thead>'
+         f'<tbody>{"".join(rows)}</tbody></table></div>'
+         '<p>Różnica to stosunek wartości porównawczej do wartości rekordu, pomniejszony o 1. Różnica nie oznacza błędu żadnej z wartości: wynika zwykle z innej technologii, innego obszaru albo innych założeń zbioru.</p>'
+         '<p>Źródło: ÖKOBAUDAT, baza danych Federalnego Ministerstwa Mieszkalnictwa, Rozwoju Miast i Budownictwa Niemiec (BMWSB). Dane udostępniono bezpłatnie z obowiązkiem podania źródła. Odczyt 7.12.2026.</p></section>')
 def build_cards():
  current = {r['id']: r for r in CAT['datasets']}
  for r in [*CAT['datasets'], *CAT['withdrawn_datasets']]:
@@ -183,7 +203,7 @@ def build_cards():
   if contexts:
    scope_fields.append(('Zakres u producenta', r['production_scope']))
    scope_fields.extend((context['label'], context['description']) for context in contexts.values())
-  fields=scope_fields+[('Rodzaj wskaźnika',r.get('indicator_label')),('Jednostka',r.get('unit')),('Rok',r.get('year')),('Znaczenie roku',{'reference':'Rok danych','publication':'Rok publikacji','application':'Rok zastosowania'}.get(r.get('year_type'),'')),('Obszar',r.get('geography')),('Zakres',None if contexts else r.get('boundary')),('Status',r.get('status_label')),('Identyfikator',r['id'])]
+  fields=scope_fields+[('Rodzaj wskaźnika',r.get('indicator_label')),('Jednostka',r.get('unit')),('Rok',r.get('year')),('Znaczenie roku',{'reference':'Rok danych','publication':'Rok publikacji','application':'Rok zastosowania'}.get(r.get('year_type'),'')),('Obszar',r.get('geography')),('Przeniesienie danych',r.get('data_transfer')),('Zakres',None if contexts else r.get('boundary')),('Status',r.get('status_label')),('Identyfikator',r['id'])]
   meta='<dl class="portal-metadata">'+''.join(f'<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k,v in fields if v is not None and v!='')+'</dl>'
   value=(f'<p class="portal-dataset-value"><strong>{e(record_value(r))}</strong> <span>{e(r.get("unit"))}</span></p><p>{e(r.get("indicator_label"))}</p>') if isinstance(r.get('value'),(int,float)) else '<p>Zestaw parametrów modelu. Szczegóły zawiera plik danych.</p>'
   if 'gwp_gross_kg_co2e' in r:
@@ -226,7 +246,7 @@ def build_cards():
    url = item['url']
    notes_html = re.sub(r'\[([^\[\]]+)\]\(' + re.escape(e(url)) + r'\)',
                        lambda m: a(h.unescape(m[1]), url), notes_html)
-  body=f'<div class="portal-detail-layout"><div><section class="portal-prose">{status(r)}{value}{meta}</section><section class="portal-prose"><h2>Źródło i interpretacja</h2>{source}'+notes_html+f'<p>{a("Dokumentacja metody",r["methodology_href"])}</p><p>{a("Jak dobrać dane do zastosowania","/zastosowanie-danych.html")}</p></section>'+ (f'<section class="portal-prose"><h2>Powiązane dane</h2>{more}</section>' if more!='<ul class="portal-list"></ul>' else '')+f'</div><aside class="portal-callout"><h2>Pliki do pobrania</h2>{downloads}<p>Jednostki, założenia oraz warunki wykorzystania sprawdź razem z danymi.</p><p>{a("Formaty i integracja","/o-polca/gotowosc-dpp.html")}</p></aside></div>'
+  body=f'<div class="portal-detail-layout"><div><section class="portal-prose">{status(r)}{value}{meta}</section><section class="portal-prose"><h2>Źródło i interpretacja</h2>{source}'+notes_html+f'<p>{a("Dokumentacja metody",r["methodology_href"])}</p><p>{a("Jak dobrać dane do zastosowania","/zastosowanie-danych.html")}</p></section>'+independent_comparison(r)+(f'<section class="portal-prose"><h2>Powiązane dane</h2>{more}</section>' if more!='<ul class="portal-list"></ul>' else '')+f'</div><aside class="portal-callout"><h2>Pliki do pobrania</h2>{downloads}<p>Jednostki, założenia oraz warunki wykorzystania sprawdź razem z danymi.</p><p>{a("Formaty i integracja","/o-polca/gotowosc-dpp.html")}</p></aside></div>'
   if 'unbound_base' in contexts:
    guidance = [
     {'label': 'Co należy do A1 betonu i jak ująć transport kruszywa?', 'href': '/wyroby/24.html#modul-a1'},

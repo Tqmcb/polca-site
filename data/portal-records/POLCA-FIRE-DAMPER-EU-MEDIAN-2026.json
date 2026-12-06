@@ -131,6 +131,7 @@
     "limitations": "Wartość wyznaczono na podstawie deklaracji zakładów spoza Polski. Przy zasilaniu zakładu energią elektryczną z polskiej sieci wynik modułu A3 może być wyższy. Wynik zależy od udziału napędu w masie klapy. Wartość nie dotyczy czujek, tryskaczy, hydrantów ani kurtyn dymowych.",
     "publication_year": 2026,
     "methodology_note": "W dniu opracowania nie były dostępne deklaracje środowiskowe klap przeciwpożarowych z zakładów w Polsce. Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze sześciu deklaracji. Wyniki deklarowane na sztukę przeliczono na 1 kg na podstawie masy klapy podanej w deklaracji.",
+    "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
     "value": 3.96,
     "cpr_family_ids": [
       10

@@ -132,6 +132,7 @@
     "limitations": "Wartość wyznaczono na podstawie deklaracji zakładów spoza Polski. Część z nich korzysta z energii ze źródeł odnawialnych, dlatego wartość może być niższa niż dla geowłóknin wytwarzanych w Polsce. Deklaracji EPD-IES-0009702 (Viganò Pavitex) nie uwzględniono, ponieważ wynik GWP-total różni się w niej od sumy GWP-fossil, GWP-biogenic i GWP-luluc o 3,8%. Wartość nie dotyczy geosiatek ani geomembran.",
     "publication_year": 2026,
     "methodology_note": "W dniu opracowania nie były dostępne ważne deklaracje środowiskowe geowłóknin z zakładów w Polsce. Wartość jest środkowym wynikiem w uporządkowanym zbiorze pięciu deklaracji. Wyniki podane na 1 m² przeliczono na 1 kg według gramatury podanej w deklaracji.",
+    "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
     "value": 2.43,
     "cpr_family_ids": [
       8

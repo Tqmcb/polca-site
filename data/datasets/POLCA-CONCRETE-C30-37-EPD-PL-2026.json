@@ -57,6 +57,34 @@
       "internal_report",
       "epd_preparation"
     ],
+    "independent_comparison": [
+      {
+        "source": "ÖKOBAUDAT",
+        "type": "association",
+        "dataset_name": "Beton C30/37",
+        "data_provider": "InformationsZentrum Beton, DE 2023",
+        "uuid": "b3fb0ba9-2376-49bf-b21a-7f7a5cd97233",
+        "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/b3fb0ba9-2376-49bf-b21a-7f7a5cd97233?format=html",
+        "declared_result": "1 m³: 196,0 kg CO₂e",
+        "gwp_total_kg_co2e": 196.0,
+        "difference_pct": -7,
+        "note": "",
+        "retrieved_at": "2026-12-07"
+      },
+      {
+        "source": "ÖKOBAUDAT",
+        "type": "generic",
+        "dataset_name": "Transportbeton C30/37",
+        "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+        "uuid": "d6f982e3-beda-49f0-a298-694fcbf3ba38",
+        "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/d6f982e3-beda-49f0-a298-694fcbf3ba38?format=html",
+        "declared_result": "1 m³: 257,69 kg CO₂e",
+        "gwp_total_kg_co2e": 257.7,
+        "difference_pct": 22,
+        "note": "",
+        "retrieved_at": "2026-12-07"
+      }
+    ],
     "source_trace": [
       {
         "name": "ITB-EPD 447/2023",

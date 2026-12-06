@@ -57,6 +57,21 @@
       "internal_report",
       "epd_preparation"
     ],
+    "independent_comparison": [
+      {
+        "source": "ÖKOBAUDAT",
+        "type": "generic",
+        "dataset_name": "Bewehrungsstahl (stal zbrojeniowa)",
+        "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+        "uuid": "f6861618-5a92-4c3a-94ba-9f7329b29662",
+        "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/f6861618-5a92-4c3a-94ba-9f7329b29662?format=html",
+        "declared_result": "1 kg: 0,642 kg CO₂e",
+        "gwp_total_kg_co2e": 642,
+        "difference_pct": -19,
+        "note": "",
+        "retrieved_at": "2026-12-07"
+      }
+    ],
     "source_trace": [
       {
         "name": "ITB-EPD nr 596/2024",

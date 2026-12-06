@@ -92,6 +92,21 @@
     "limitations": "Deklaracje pochodzą od jednego producenta. Wynik zależy głównie od udziału i pochodzenia miedzi. W deklaracjach NKT z 2026 r. dla kabli bezhalogenowych przyjęto dla miedzi wskaźnik z deklaracji dostawcy walcówki; wyniki wynoszą w nich od 2,0 do 2,4 kg CO₂e/kg kabla. Wartość 5,90 kg CO₂e/kg dotyczy kabli, dla których dostawca nie wykazał miedzi o obniżonym śladzie węglowym. Wartość nie dotyczy kabli z żyłami aluminiowymi ani kabli światłowodowych.",
     "publication_year": 2026,
     "methodology_note": "Wartość jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji. Deklaracje podają wynik na 1 m kabla; wyniki przeliczono na 1 kg na podstawie masy kabla podanej w deklaracji (0,70–0,74 kg/m). Dla kabla 5×10 mm² wyniki na 1 m wynoszą od 4,22 do 4,31 kg CO₂e/m.",
+    "independent_comparison": [
+      {
+        "source": "ÖKOBAUDAT",
+        "type": "generic",
+        "dataset_name": "Kabel, 3-adrig",
+        "data_provider": "Sphera dla BMWSB, DE 2024",
+        "uuid": "d917dbf2-7d19-4916-93de-769b87260098",
+        "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/d917dbf2-7d19-4916-93de-769b87260098?format=html",
+        "declared_result": "1 m (0,121 kg): 0,462 kg CO₂e",
+        "gwp_total_kg_co2e": 3.82,
+        "difference_pct": -35,
+        "note": "Wynik na 1 kg zależy głównie od udziału miedzi w masie przewodu.",
+        "retrieved_at": "2026-12-07"
+      }
+    ],
     "value": 5.9,
     "cpr_family_ids": [
       31

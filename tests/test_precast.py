@@ -181,7 +181,9 @@ class PrecastTests(unittest.TestCase):
         self.assertEqual(steel['cpr_family_ids'], [16])
         self.assertEqual([(r['family_id'], r['role']) for r in steel['cpr_related']], [(1, 'input_to_product')])
         card = html.parse(str(ROOT / steel['href'][1:]))
-        table, = card.xpath('//main//table')
+        table, = card.xpath('//main//section[h2="Źródło i interpretacja"]//table')
+        comparison, = card.xpath('//main//table[caption="Porównanie z danymi ÖKOBAUDAT"]')
+        self.assertEqual(comparison.xpath('string(tbody/tr/td[2])'), '−19%')
         self.assertIn('kg CO₂e/t', table.xpath('string(thead)'))
         for entry in sources:
             row, = table.xpath('tbody/tr[th/a[@href=$url]]', url=entry['url'])

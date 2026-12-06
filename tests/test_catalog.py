@@ -14,6 +14,7 @@ from decimal import Decimal
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
+from uuid import UUID
 
 ROOT = Path(__file__).resolve().parents[1]
 SPEC = importlib.util.spec_from_file_location('build_catalog', ROOT / 'scripts/build-catalog.py')
@@ -78,10 +79,10 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(expected, (ROOT / 'data/portal-catalog.json').read_text(encoding='utf-8'))
 
     def test_positions_not_files_or_indicators(self):
-        self.assertEqual(len(self.datasets), 67)
+        self.assertEqual(len(self.datasets), 69)
         self.assertEqual(set(self.datasets), set(self.legacy) | {ENERGY_ID, RESIDUAL_ID, 'PL2025_PHYSICAL_DELIVERED_v4'})
         self.assertEqual(self.catalog['counts']['data_positions'], len(self.catalog['datasets']))
-        self.assertEqual(self.catalog["counts"]["data_positions"], 55)
+        self.assertEqual(self.catalog["counts"]["data_positions"], 57)
         self.assertEqual(self.catalog['counts']['withdrawn_positions'], 12)
         self.assertEqual(self.catalog['counts']['parameter_sets'], 1)
         self.assertEqual(self.catalog['counts']['control_references'], 8)
@@ -137,6 +138,33 @@ class CatalogTests(unittest.TestCase):
                 self.assertEqual(item['value'], single[field])
                 self.assertEqual(item['reference_unit'], original['unit'])
                 self.assertEqual(item['year'], original['year'])
+
+    def test_independent_comparison_sources_and_differences(self):
+        required = {'source', 'type', 'dataset_name', 'data_provider', 'uuid', 'url',
+                    'declared_result', 'gwp_total_kg_co2e', 'difference_pct', 'note', 'retrieved_at'}
+        records = [r for r in self.legacy.values() if 'independent_comparison' in r]
+        self.assertIn('POLCA-STEEL-REBAR-PL-MEDIAN-2026', {r['code'] for r in records})
+        for record in records:
+            code = record['code']
+            items = record['independent_comparison']
+            with self.subTest(code=code):
+                self.assertIsInstance(items, list)
+                self.assertTrue(items)
+                self.assertEqual(items, read(f'data/datasets/{code}.json')['dataset']['independent_comparison'])
+                self.assertEqual(items, self.datasets[code]['independent_comparison'])
+                self.assertEqual(items, read(f'data/portal-records/{code}.json')['record']['independent_comparison'])
+            for item in items:
+                with self.subTest(code=code, dataset=item.get('dataset_name')):
+                    self.assertTrue(required.issubset(item), required.difference(item))
+                    self.assertEqual(item['source'], 'ÖKOBAUDAT')
+                    self.assertIn(item['type'], ('generic', 'association'))
+                    self.assertEqual(str(UUID(item['uuid'])), item['uuid'])
+                    self.assertEqual(item['url'], f'https://oekobaudat.de/OEKOBAU.DAT/resource/processes/{item["uuid"]}?format=html')
+                    value = item['gwp_total_kg_co2e']
+                    self.assertIn(type(value), (int, Decimal))
+                    self.assertIs(type(item['difference_pct']), int)
+                    expected = round((Decimal(value) / record['gwp_total_kg_co2e'] - 1) * 100)
+                    self.assertAlmostEqual(item['difference_pct'], expected, delta=1)
 
     def test_primary_download_preserves_indicator_and_source(self):
         for item in self.datasets.values():
@@ -239,7 +267,7 @@ class CatalogTests(unittest.TestCase):
                 self.assertNotIn('ready_to_use', json.dumps(item, default=str))
                 self.assertNotIn('ILCD-compatible', json.dumps(item, default=str))
                 self.assertNotIn('JSON-LD', item['formats'])
-                if item['id'] == 'POLCA-STEEL-REBAR-PL-MEDIAN-2026':
+                if item['id'] in ('POLCA-STEEL-REBAR-PL-MEDIAN-2026', 'POLCA-PRECAST-CONCRETE-WALL-DE-GENERIC-2026'):
                     self.assertEqual(item['description'], self.legacy[item['id']]['scope'])
                 else:
                     self.assertLessEqual(len(item['description']), 260)

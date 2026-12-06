@@ -101,6 +101,22 @@
     "limitations": "Dane zastępcze: trzy z czterech deklaracji dotyczą zakładów spoza Polski. Wynik deklaracji Purmo z zakładu w Rybniku (2,80 kg CO₂e/kg) różni się od mediany o mniej niż 1%. Deklaracje nie podają wyniku na sztukę ani na 1 kW mocy cieplnej.",
     "publication_year": 2026,
     "methodology_note": "Dla zakładów w Polsce dostępna jest jedna deklaracja stalowych grzejników płytowych, dlatego wartość wyznaczono jako medianę deklaracji czterech producentów, po jednej deklaracji na producenta. Stelrad opublikował siedem deklaracji dla różnych odmian grzejników; przyjęto deklarację, której wynik jest równy medianie tych siedmiu wyników. Wszystkie deklaracje podają wynik na 1 kg.",
+    "independent_comparison": [
+      {
+        "source": "ÖKOBAUDAT",
+        "type": "generic",
+        "dataset_name": "Heizkörper",
+        "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+        "uuid": "9b6db56a-bf13-4f56-a0aa-44c3119502e1",
+        "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/9b6db56a-bf13-4f56-a0aa-44c3119502e1?format=html",
+        "declared_result": "1 kg: 4,445 kg CO₂e",
+        "gwp_total_kg_co2e": 4.44,
+        "difference_pct": 58,
+        "note": "W zbiorze generycznym przyjęto stal wytapianą w wielkim piecu przy małym udziale złomu.",
+        "retrieved_at": "2026-12-07"
+      }
+    ],
+    "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
     "value": 2.82,
     "cpr_family_ids": [
       27
