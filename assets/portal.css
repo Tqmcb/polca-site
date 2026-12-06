@@ -305,6 +305,9 @@ body.portal-legacy .page-subtitle { font-family: var(--portal-font); color: var(
 body.portal-legacy .prose, body.portal-legacy .card-text { font-family: var(--portal-font); font-size: 1rem; line-height: 1.6; }
 body.portal-legacy .card-title, body.portal-legacy .calc-label { font-family: var(--portal-font); }
 body.portal-legacy .calc-note { color: var(--portal-muted); font-size: .85rem; line-height: 1.5; }
+body.portal-legacy .calc-sources { margin-top: 1rem; max-width: 72ch; }
+body.portal-legacy .calc-sources summary { cursor: pointer; font-weight: 600; color: var(--portal-link, inherit); }
+body.portal-legacy .calc-sources[open] summary { margin-bottom: .5rem; }
 body.portal-legacy .calc-input, body.portal-legacy .calc-select, body.portal-legacy .mma-input-sm, body.portal-legacy .agg-input-sm { min-height: 44px; font-size: 1rem; }
 body.portal-legacy .calc-export-btn, body.portal-legacy .calc-export-json, body.portal-legacy .tool-nav-pill { min-height: 44px; }
 body.portal-legacy input:disabled, body.portal-legacy select:disabled { opacity: .65; background: #edf0f4; }
