@@ -88,6 +88,8 @@ body.portal .ea-note p { margin: 0 0 3px; color: #345347; line-height: 1.35; fon
   .ea-legend { padding-inline: 8px; }
 }
 @container (max-width: 470px) {
+  /* Clear the Wrocław label at the smaller map scale. */
+  .home-intro .ea-sketch[href$="mapa-symbol-elektrownia.webp"] { transform: translateY(-5px); }
   .ea-city text, .ea-place text { font-size: 22px; }
   .ea-filters { display: grid; grid-template-columns: 1.16fr .88fr 1.03fr 1.06fr .92fr; padding-inline: 7px; }
   .ea-filters span { min-height: 44px; font-size: .86rem; padding-inline: 1px; }
