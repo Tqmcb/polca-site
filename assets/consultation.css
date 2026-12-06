@@ -22,7 +22,7 @@
 .consult-section-heading { max-width: 68ch; margin-bottom: 32px; }
 .consult-section-heading h2 { margin: 0 0 16px; }
 .consult-section-heading > p { color: var(--portal-muted); margin: 0; }
-.consult-model { margin: 0 0 26px; padding: 30px 36px 24px; background: #142c45; color: #fff; }
+.consult-model { margin: 0 0 26px; padding: 30px 36px 24px; background: var(--portal-ink); color: #fff; }
 .consult-model figcaption { color: #c9d7e9; font-size: .87rem; margin: 0 0 34px; }
 .consult-model-flow { display: grid; grid-template-columns: 1.05fr .32fr 1fr .32fr 1.4fr; align-items: center; }
 .consult-model-inputs { display: grid; gap: 18px; }
@@ -258,5 +258,5 @@ body.portal .consult-model :focus-visible { outline-color: #fff !important; }
   body.portal .consult-step[hidden] { display: list-item !important; }
   .consult-explainer.is-ready:not(.is-showing-all) .consult-step { min-height: 0; }
   .consult-section, .consult-method-section { break-inside: avoid; }
-  .consult-model { background: #fff; color: #142c45; border: 1px solid #8998aa; }
+  .consult-model { background: #fff; color: var(--portal-ink); border: 1px solid #8998aa; }
 }

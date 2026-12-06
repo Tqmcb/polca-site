@@ -13,7 +13,7 @@
   display: flex; align-items: center; gap: .65rem; margin: 0 0 .7rem; font-weight: 650;
   color: var(--portal-link);
 }
-.article-category::before { content: ""; width: 2rem; height: 2px; background: currentColor; }
+.article-category::before { content: ""; width: 2rem; height: 2px; background: var(--portal-brand-red); }
 .article-header h1 {
   max-width: 22ch; margin: 0; font: 620 clamp(2.1rem, 4.4vw, 3.5rem)/1.05 var(--portal-font);
   letter-spacing: -.038em; text-wrap: balance;

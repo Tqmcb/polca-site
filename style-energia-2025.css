@@ -54,8 +54,8 @@
 .en25-example { padding: 1.4rem; background: #f1f4fa; border-left: 3px solid #1e3a8a; margin: 1.5rem 0; }
 .en25 .en25-formula { font-family: 'Source Sans 3', Arial, sans-serif; font-variant-numeric: tabular-nums; font-size: 1rem; line-height: 1.8; overflow-wrap: anywhere; }
 .en25-example p:last-child { font-size: .8rem; margin: 0; }
-.en25-download { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.4rem 1.5rem; background: #1e3a8a; color: #fff !important; border-radius: 6px; text-decoration: none !important; margin: 1.5rem 0; }
-.en25-download:hover { background: #14295f; }
+.en25-download { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.4rem 1.5rem; background: var(--portal-action); color: #fff !important; border-radius: 6px; text-decoration: none !important; margin: 1.5rem 0; }
+.en25-download:hover { background: var(--portal-action-hover); }
 .en25-download strong { font-size: 1.1rem; }
 .en25-download span span { display: block; font-size: .78rem; margin-top: .4rem; color: #e1e7f4; }
 .en25-download > span:last-child { font-size: 1.8rem; }

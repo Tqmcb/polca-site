@@ -32,8 +32,17 @@ def build(api):
 <title id="map-title">{escape(topics['title'])}</title>
 <desc id="map-desc">Mapa orientacyjna: miasta i przykłady energii wiatru, fotowoltaiki, energetyki konwencjonalnej, kruszyw, cementu, transportu i budynków. Symbole pokazują temat, a nie wartość wskaźnika. Oznaczenia budynków i transportu są ilustracjami tematycznymi przy miastach.</desc>
 <metadata>{escape(json.dumps({'scope': topics['scope'], 'checked': topics['checked']}, ensure_ascii=False))}</metadata>
-<defs>{country}{''.join(icons.values())}</defs>
-<style>text{{font-family:Arial,sans-serif;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}}.city-label{{font-size:18px;font-weight:600;fill:#263e56}}.topic-label{{font-size:16px;font-weight:600;fill:#1355c4}}.place-label{{font-size:14px;font-weight:400;fill:#526173}}.callout{{fill:none;stroke:#9badbf;stroke-width:1}}.city-dot{{fill:#263e56;stroke:#fff;stroke-width:2}}</style>
+<defs>{country}{''.join(icons.values())}<path id="topic-diamond" class="topic-dot" d="M0 -5 5 0 0 5 -5 0Z"/></defs>
+<style>
+svg{{--map-ink:#11294a;--map-topic:#bd183d;color:var(--map-ink)}}
+text{{font-family:Arial,sans-serif;paint-order:stroke;stroke:white;stroke-width:4px;stroke-linejoin:round}}
+.city-label{{font-size:18px;font-weight:600;fill:var(--map-ink)}}
+.topic-label{{font-size:16px;font-weight:600;fill:var(--map-topic)}}
+.place-label,.legend-label{{font-size:14px;font-weight:400;fill:var(--map-ink)}}
+.callout{{fill:none;stroke:var(--map-topic);stroke-width:1}}
+.city-dot{{fill:var(--map-ink);stroke:white;stroke-width:2}}
+.topic-dot{{fill:var(--map-topic);stroke:white;stroke-width:1.5}}
+</style>
 <use href="#poland" fill="#f3f7fb" stroke="#748ca3" stroke-width="1.6"/>
 <g clip-path="url(#country-clip)" fill="none" stroke="#bfd8ef" stroke-width="2" stroke-linecap="round">''']
     rivers = []
@@ -51,17 +60,22 @@ def build(api):
 <path class="callout" d="M{x:.2f},{y:.2f} L{ix+size/2},{iy+size*.78}"/>
 <use href="#{item['icon']}" transform="translate({ix} {iy}) scale({size/100})"/>
 <text class="topic-label" x="{tx}" y="{ty}" text-anchor="middle">{label}</text>''')
-        if item['kind'] != 'topic':
-            svg.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="2.5" fill="#748ca3"/>')
+        svg.append(f'<use href="#topic-diamond" x="{x:.2f}" y="{y:.2f}"/>')
         svg.append('</g>')
     offsets = {'Warszawa': (-12, 14, 'end'), 'Łódź': (12, 19, 'start'),
                'Wrocław': (0, -35, 'middle'), 'Katowice': (20, -17, 'start'),
                'Lublin': (-12, -12, 'end')}
+    topic_locations = {(item['lon'], item['lat']) for item in topics['items']}
     for city in geography['cities']:
-        x, y = project(city['lon'], city['lat'])
+        lon, lat = city['lon'], city['lat']
+        x, y = project(lon, lat)
         dx, dy, anchor = offsets.get(city['name'], city['label'])
-        svg.append(f'<circle class="city-dot" cx="{x:.2f}" cy="{y:.2f}" r="3.2"/><text class="city-label" x="{x+dx:.2f}" y="{y+dy:.2f}" text-anchor="{anchor}">{escape(city["name"])}</text>')
-    svg.append('</svg>')
+        if (lon, lat) not in topic_locations:
+            svg.append(f'<circle class="city-dot" cx="{x:.2f}" cy="{y:.2f}" r="3.2"/>')
+        svg.append(f'<text class="city-label" x="{x+dx:.2f}" y="{y+dy:.2f}" text-anchor="{anchor}">{escape(city["name"])}</text>')
+    svg.append('<g class="legend-label" transform="translate(24 23)">'
+               '<circle class="city-dot" r="3.2"/><text x="10" y="5">Miasto</text>'
+               '<use href="#topic-diamond" x="76"/><text x="87" y="5">Przykład tematu</text></g></svg>')
     (root / 'images/polca-mapa-danych.svg').write_text('\n'.join(svg) + '\n')
 
     # The homepage links to the labelled map. At this scale sketches sit at
@@ -91,10 +105,11 @@ def build(api):
         coordinate = (f' Położenie: <a href="{escape(item["coordinate_source"])}">źródło punktu orientacyjnego</a>.'
                       if item.get('coordinate_source') else '')
         source_rows.append(f'<li><strong>{escape(item["name"])}</strong> — <a href="{escape(item["source"])}">opis źródłowy</a>.{coordinate}</li>')
+    map_url = '/images/polca-mapa-danych.svg?v=20261206e'
     body = f'''{atlas(root, full=True)}
 <h2 id="ilustracja" class="atlas-detail-title">Gdzie w Polsce wytwarza się energię i materiały budowlane?</h2>
 <p class="portal-map-hint">Na telefonie przesuń mapę w bok, aby zobaczyć całość.</p>
-<figure class="portal-map-large" tabindex="0" role="region" aria-label="Mapa tematów danych, przewijana na małym ekranie"><a href="/images/polca-mapa-danych.svg" aria-label="Otwórz ilustrację mapy w pełnym rozmiarze"><img src="/images/polca-mapa-danych.svg" width="800" height="650" alt="Mapa Polski: wiatr, fotowoltaika, elektrownia, kruszywa, cement, transport i budynki oraz nazwy 13 miast."></a></figure>
+<figure class="portal-map-large" tabindex="0" role="region" aria-label="Mapa tematów danych, przewijana na małym ekranie"><a href="{map_url}" aria-label="Otwórz ilustrację mapy w pełnym rozmiarze"><img src="{map_url}" width="800" height="650" alt="Mapa Polski: wiatr, fotowoltaika, elektrownia, kruszywa, cement, transport i budynki oraz nazwy 13 miast."></a></figure>
 <div class="portal-prose"><h2>Od energii i surowców do budynku</h2>
 <p>Rysunki przedstawiają przykłady technologii i zastosowań. Ich wielkość służy czytelności: nie określa produkcji, emisji ani wyniku środowiskowego. Obecność obiektu na mapie nie oznacza dostępności osobnego zbioru danych dla tego zakładu.</p>
 <p>Pracę z danymi można zacząć od <a href="/dane-wspolne.html">energii, paliw i transportu</a>, <a href="/wyroby.html">rodzaju wyrobu budowlanego</a> lub <a href="/zastosowanie-danych.html#budynek">zastosowania danych do budynku</a>.</p>

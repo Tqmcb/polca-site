@@ -12,7 +12,7 @@ from markdown.extensions.toc import slugify
 from article_guides import markdown_source
 from concrete_portal import worked_example
 
-ASSETS = '''<link rel="stylesheet" href="/assets/article.css?v=20261124c">
+ASSETS = '''<link rel="stylesheet" href="/assets/article.css?v=20261206e">
 <script src="/assets/article.js?v=20261124b" defer></script>'''
 AUTHOR = "Zespół poLCA"
 ROLE = "Multicert, operator programu EPD Polska"

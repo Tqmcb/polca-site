@@ -2,11 +2,15 @@
 name: poLCA
 description: Polski atlas danych środowiskowych, obliczeń i dokumentacji.
 colors:
-  ink: "#142c45"
-  link: "#1355c4"
-  muted: "#526173"
-  line: "#d4dce4"
-  soft: "#f3f6fa"
+  ink: "#11294a"
+  link: "#1846a8"
+  action: "#184ac6"
+  action-hover: "#123aa0"
+  header: "#15367e"
+  brand-red: "#bd183d"
+  muted: "#465872"
+  line: "#c6d1df"
+  soft: "#edf2fb"
   paper: "#ffffff"
   dark-surface-text: "#c9d7e9"
   consultation-wash: "#eff5fc"
@@ -43,12 +47,12 @@ spacing:
   section-gap: "64px"
 components:
   button-primary:
-    backgroundColor: "{colors.link}"
+    backgroundColor: "{colors.action}"
     textColor: "{colors.paper}"
     rounded: "{rounded.control}"
     padding: "10px 20px"
   button-primary-hover:
-    backgroundColor: "{colors.ink}"
+    backgroundColor: "{colors.action-hover}"
     textColor: "{colors.paper}"
   consultation-field:
     backgroundColor: "{colors.paper}"
@@ -69,7 +73,7 @@ Treści są po polsku. Rok danych, wersja modelu, jednostka, źródło i status 
 
 ## Colors
 
-Wspólna paleta portalu opiera się na bieli, granacie i kobalcie. Na stronie głównej biało-czerwony znak i czerwone słowo „Polskie” wskazują pochodzenie danych. Na mapie czerwone romby oznaczają przykłady tematyczne, a granatowe koła oznaczają miasta. Wartości kolorów określa część YAML; ich odpowiednikami w arkuszu wspólnym są zmienne `--portal-ink`, `--portal-link`, `--portal-muted`, `--portal-line` oraz `--portal-soft`.
+Wspólna paleta portalu opiera się na bieli, granacie i kobalcie. Na każdej stronie granatowy nagłówek zawiera biały logotyp i biało-czerwony znak. Na stronie głównej czerwień wyróżnia również słowo „Polskie”. Na mapie czerwone romby oznaczają przykłady tematyczne, a granatowe koła oznaczają miasta. Wartości kolorów określa część YAML; ich odpowiednikami w arkuszu wspólnym są zmienne `--portal-ink`, `--portal-link`, `--portal-muted`, `--portal-line` oraz `--portal-soft`.
 
 - **Granat (`ink`)**: podstawowy tekst, istotne linie podziału i ciemne powierzchnie diagramu oraz konsultacji.
 - **Kobalt (`link`)**: odnośniki, przyciski główne, aktywny krok i wynik wyróżniony w równaniu.

@@ -312,7 +312,7 @@
 
         benchBox.textContent = benchmark(r);
 
-        inputWarn.className = 'agg-warn ok';
+        inputWarn.className = r.mode === 'simple' || r.rcPct === 100 ? 'agg-warn info' : 'agg-warn ok';
         inputWarn.textContent = r.mode === 'simple'
             ? 'Tryb uproszczony — wartość dla wybranego kruszywa.'
             : (r.rcPct === 100 ? 'RC = 100% — stały wariant 2,50 kg CO₂e/t. Parametry frakcji pierwotnej są wyłączone.' : 'Parametry frakcji pierwotnej w zakresach kalkulatora.');

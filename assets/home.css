@@ -1,15 +1,8 @@
 /* A data atlas: direct access, a worked calculation, then the subject index. */
 body.portal-home {
-  --home-navy: #11294a;
-  --home-blue: #184ac6;
-  --home-red: #bd183d;
-  --portal-ink: var(--home-navy);
-  --portal-link: #1846a8;
-  --portal-action: var(--home-blue);
-  --portal-action-hover: #123aa0;
-  --portal-muted: #465872;
-  --portal-line: #c6d1df;
-  --portal-soft: #edf2fb;
+  --home-navy: var(--portal-ink);
+  --home-blue: var(--portal-action);
+  --home-red: var(--portal-brand-red);
   --text-sm: .875rem;
   --text-base: 1rem;
   --text-lg: 1.2rem;
@@ -24,37 +17,6 @@ body.portal-home {
 .home-main h2 { margin: 0; font-size: var(--text-h2); line-height: 1.12; letter-spacing: -.025em; text-wrap: balance; }
 .home-main p { margin-top: 0; }
 body.portal .home-main p a { font-weight: 600; }
-@media screen {
-  body.portal-home .portal-header {
-    --portal-ink: #fff;
-    --portal-link: #fff;
-    --portal-soft: #294d91;
-    --portal-line: #8fa5cd;
-    --atlas-mineral: #d3dfff;
-    background: #15367e;
-    border-color: #112e70;
-  }
-}
-.portal-header .portal-brand span::after {
-  content: "";
-  display: inline-block;
-  width: .74em;
-  height: .46em;
-  margin-left: .24em;
-  vertical-align: .12em;
-  background: linear-gradient(to bottom, white 50%, #ee3458 50%);
-}
-body.portal-home .portal-header :is(.portal-menu-toggle, .portal-search-link) {
-  color: var(--portal-ink);
-  background: transparent;
-  border-color: var(--portal-line);
-}
-body.portal-home .portal-header :is(.portal-menu-toggle, .portal-search-link):hover,
-body.portal-home .portal-nav a.is-active {
-  background: var(--portal-soft);
-  color: var(--portal-ink);
-}
-body.portal-home .portal-header :focus-visible { outline-color: #fff !important; }
 /* A reading column beside the geographic plate, followed by three applications. */
 .home-intro { display: grid; grid-template-rows: auto auto; }
 .home-atlas-band {
@@ -192,16 +154,6 @@ body.portal .home-guide-index a:hover strong { color: var(--portal-link); text-d
 .home-about { border-top: 1px solid var(--portal-line); padding-top: 24px; display: flex; justify-content: space-between; gap: 40px; }
 .home-about p { max-width: 780px; color: var(--portal-muted); margin: 0; font-size: var(--text-sm); }
 .home-about > a { flex-shrink: 0; font-size: var(--text-sm); align-self: start; }
-@media screen {
-  body.portal-home .portal-footer { background: var(--home-navy); color: #d7e2f0; }
-  body.portal-home .portal-footer::before { background: linear-gradient(102deg, transparent 58%, rgb(181 204 245 / .24)); }
-  body.portal-home .portal-footer .portal-brand { color: #fff; }
-  body.portal-home .portal-footer :is(h2, h3) { color: #fff !important; }
-  body.portal-home .portal-footer a:not(.portal-brand) { color: #e4ecfc; }
-  body.portal-home .portal-footer a:hover { color: #fff; text-decoration: underline; }
-  body.portal-home .portal-footer :focus-visible { outline-color: #b6d2ff !important; }
-  .portal-home .portal-footer .portal-footer-bottom { border-color: #536884; color: #d7e2f0; }
-}
 @media (max-width: 1000px) {
   .home-intro-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px; }
   .home-routes ul { gap: 20px; }
