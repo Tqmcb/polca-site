@@ -1024,6 +1024,66 @@
         "dane zastępcze"
       ],
       "include_source_trace": true
+    },
+    "POLCA-ALU-CURTAIN-WALL-PL-MEDIAN-2026": {
+      "title": "Aluminiowe systemy ścian osłonowych — mediana EPD zakładów w Polsce",
+      "category_id": "materialy",
+      "year_type": "publication",
+      "status_id": "reference",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "boundary": "A1–A3",
+      "description": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych aluminiowych systemów ścian osłonowych z zakładów w Polsce, na 1 kg profili z przekładkami i uszczelkami, bez szkła. Wyniki wynoszą od 3,00 do 12,5 kg CO₂e/kg.",
+      "methodology_href": "/wyroby/09.html",
+      "keywords": [
+        "POLCA-ALU-CURTAIN-WALL-PL-MEDIAN-2026",
+        "ściana osłonowa",
+        "fasada aluminiowa",
+        "profile aluminiowe",
+        "słupowo-ryglowa",
+        "EN 13830",
+        "mediana"
+      ],
+      "include_source_trace": true
+    },
+    "POLCA-STONE-WOOL-CEILING-PL-MEDIAN-2026": {
+      "title": "Płyty sufitowe z wełny kamiennej — mediana EPD zakładu w Polsce",
+      "category_id": "materialy",
+      "year_type": "publication",
+      "status_id": "reference",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "boundary": "A1–A3",
+      "description": "Mediana wyników A1–A3 z jedenastu ważnych deklaracji środowiskowych płyt sufitowych z wełny kamiennej z zakładu Rockfon w Cigacicach, na 1 kg płyty. Wyniki wynoszą od 0,631 do 1,02 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+      "methodology_href": "/wyroby/21.html",
+      "keywords": [
+        "POLCA-STONE-WOOL-CEILING-PL-MEDIAN-2026",
+        "płyty sufitowe",
+        "sufit podwieszany",
+        "sufit akustyczny",
+        "wełna kamienna",
+        "Rockfon",
+        "mediana"
+      ],
+      "include_source_trace": true
+    },
+    "POLCA-PP-GEOTEXTILE-EU-MEDIAN-2026": {
+      "title": "Geowłókniny igłowane z polipropylenu — mediana europejskich EPD (dane zastępcze)",
+      "category_id": "materialy",
+      "year_type": "publication",
+      "status_id": "reference",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "boundary": "A1–A3",
+      "description": "Mediana wyników A1–A3 z pięciu europejskich deklaracji środowiskowych igłowanych geowłóknin z polipropylenu, na 1 kg. Dla geowłókniny o gramaturze 200 g/m² wartość odpowiada 0,49 kg CO₂e/m². Moduł D nie jest uwzględniony.",
+      "methodology_href": "/wyroby/08.html",
+      "keywords": [
+        "POLCA-PP-GEOTEXTILE-EU-MEDIAN-2026",
+        "geowłóknina",
+        "geotekstylia",
+        "geosyntetyki",
+        "włóknina igłowana",
+        "polipropylen",
+        "dane zastępcze"
+      ],
+      "include_source_trace": true
     }
   },
   "residual_energy_2025": {

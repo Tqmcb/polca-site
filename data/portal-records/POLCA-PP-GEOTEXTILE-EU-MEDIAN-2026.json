@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "catalog_version": "2026-12-06.1",
+  "record": {
+    "id": "POLCA-PP-GEOTEXTILE-EU-MEDIAN-2026",
+    "title": "Geowłókniny igłowane z polipropylenu — mediana europejskich EPD (dane zastępcze)",
+    "kind": "dataset",
+    "category_id": "materialy",
+    "category_label": "Materiały",
+    "year": 2026,
+    "year_type": "publication",
+    "status_id": "reference",
+    "status_label": "Wartość referencyjna",
+    "description": "Mediana wyników A1–A3 z pięciu europejskich deklaracji środowiskowych igłowanych geowłóknin z polipropylenu, na 1 kg. Dla geowłókniny o gramaturze 200 g/m² wartość odpowiada 0,49 kg CO₂e/m². Moduł D nie jest uwzględniony.",
+    "href": "/dane/polca-pp-geotextile-eu-median-2026.html",
+    "unit": "kg CO₂e/kg",
+    "boundary": "A1–A3",
+    "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+    "source_name": "Mediana pięciu EPD: Don & Low, Thrace, Ecofibre, Dahl Sverige, Meltex",
+    "source_url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/f5760638-8322-42b3-a2ca-08dbc3ea2324/Documents#page=13",
+    "formats": [
+      "JSON"
+    ],
+    "downloads": [
+      {
+        "label": "Rekord z metryką — JSON",
+        "format": "JSON",
+        "href": "/data/portal-records/POLCA-PP-GEOTEXTILE-EU-MEDIAN-2026.json"
+      }
+    ],
+    "methodology_href": "/wyroby/08.html",
+    "related_ids": [],
+    "keywords": [
+      "POLCA-PP-GEOTEXTILE-EU-MEDIAN-2026",
+      "geowłóknina",
+      "geotekstylia",
+      "geosyntetyki",
+      "włóknina igłowana",
+      "polipropylen",
+      "dane zastępcze",
+      "ślad węglowy",
+      "wpływ na klimat",
+      "wyrób",
+      "produkt"
+    ],
+    "record_type": "indicator_value",
+    "geography": "EU",
+    "reference_unit": "kg",
+    "source_record_href": "/data/datasets/POLCA-PP-GEOTEXTILE-EU-MEDIAN-2026.json",
+    "source_trace": [
+      {
+        "name": "EPD-IES-0010980",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Don & Low, Forfar (Wielka Brytania)",
+        "product": "geowłóknina PP, 113 g/m²; wynik przeliczony z 0,275 kg CO₂e/m²",
+        "source_valid_until": "2028-12-12",
+        "gwp_total_kg_co2e": 2.43,
+        "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/f5760638-8322-42b3-a2ca-08dbc3ea2324/Documents#page=13"
+      },
+      {
+        "name": "EPD-IES-0002479",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Thrace, Magiko (Grecja)",
+        "product": "geowłóknina PP, 155,2 g/m²; wynik przeliczony z 271 kg CO₂e na 1000 m²",
+        "source_valid_until": "2031-06-30",
+        "gwp_total_kg_co2e": 1.75,
+        "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/0f177fc3-1d1b-4df3-6bca-08d8b755bdd3/Documents#page=18"
+      },
+      {
+        "name": "EPD-IES-0017971",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Ecofibre, Montale (Włochy)",
+        "product": "Ecofelt PP",
+        "source_valid_until": "2030-05-05",
+        "gwp_total_kg_co2e": 3.72,
+        "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/469c1403-fb6b-4c1c-9db4-08dd0ae661f6/Documents#page=9"
+      },
+      {
+        "name": "EPD-IES-0015715",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Dahl Sverige, zakład w Aalborgu (Dania)",
+        "product": "VOTEC Fiberduk, geowłóknina PP",
+        "source_valid_until": "2029-08-29",
+        "gwp_total_kg_co2e": 2.88,
+        "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/2ebae4a7-84e7-4245-4798-08dcb5408081/Documents#page=10"
+      },
+      {
+        "name": "HUB-1385",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Meltex, Jyväskylä (Finlandia)",
+        "product": "geowłókniny PP do filtracji i separacji",
+        "source_valid_until": "2029-05-13",
+        "gwp_total_kg_co2e": 1.81,
+        "url": "https://meltex.fi/wp-content/uploads/2025/03/EPD_Geotextiles-for-filtration-and-separation.pdf#page=8"
+      },
+      {
+        "name": "EPD-IES-0009702",
+        "type": "manufacturer_epd",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości. GWP-total różni się od sumy składowych.",
+        "manufacturer": "Viganò Pavitex, Curno (Włochy)",
+        "product": "geowłóknina PP, 502 g/m²",
+        "source_valid_until": "2028-12-26",
+        "gwp_total_kg_co2e": 3.51,
+        "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/368f964b-b11b-4c96-16e9-08dbaea2e679/Documents#page=7"
+      },
+      {
+        "name": "ITB-EPD nr 847/2025",
+        "type": "manufacturer_epd",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Geosiatka, inny wyrób.",
+        "manufacturer": "Pietrucha, Błaszki",
+        "product": "geosiatki PP POLGRID",
+        "source_valid_until": "2030-09-19",
+        "gwp_total_kg_co2e": 4.28,
+        "url": "https://www.itb.pl/wp-content/uploads/2025/12/ITB-EPD_847_Pietrucha-International-Sp.-z-o.o.-Geogrids-POLGRID-1.pdf#page=9"
+      },
+      {
+        "name": "ITB-EPD nr 658/2024",
+        "type": "manufacturer_epd",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Folia HDPE, inny wyrób.",
+        "manufacturer": "Warter Polymers, Płock",
+        "product": "folie HDPE, także geomembrany",
+        "source_valid_until": "2029-09-11",
+        "gwp_total_kg_co2e": 2.54,
+        "url": "https://itb.pl/wp-content/uploads/2024/10/ITB-EPD_658_WARTER-POLYMERS-Sp.-z-o.o.-HDPE-foils.pdf#page=8"
+      }
+    ],
+    "limitations": "Dane zastępcze spoza Polski: część zakładów korzysta z energii ze źródeł odnawialnych, dlatego wartość może być niższa niż dla produkcji w Polsce. Deklaracji EPD-IES-0009702 (Viganò Pavitex) nie uwzględniono, ponieważ wynik GWP-total różni się w niej od sumy składowych o 3,8%. Wartość nie dotyczy geosiatek ani geomembran.",
+    "publication_year": 2026,
+    "methodology_note": "Nie ma deklaracji środowiskowych geowłóknin z zakładów w Polsce. Wartość jest środkowym wynikiem w uporządkowanym zbiorze pięciu deklaracji. Wyniki podane na 1 m² przeliczono na 1 kg według gramatury podanej w deklaracji.",
+    "value": 2.43,
+    "cpr_family_ids": [
+      8
+    ],
+    "cpr_related": [],
+    "cpr_scope_note": null
+  },
+  "usage_note": "Rodzaj wskaźnika, jednostka, granice i status są opisane w rekordzie. Dobierz dane do metody oceny i zastosowania."
+}
