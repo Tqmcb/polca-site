@@ -2,7 +2,7 @@
   "meta": {
     "title": "poLCA — rejestr przeglądów i zmian bazy referencyjnej",
     "version": "2026.12",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-07",
     "operator": "Multicert Sp. z o.o. / EPD Polska",
     "purpose": "Publiczny zapis przeglądów okresowych, aktualizacji danych i zmian metodycznych w bazie poLCA. Rejestr realizuje zasadę audytowalności z polityki aktualizacji: każde wydanie ma numer wersji, datę przeglądu i opis zmian.",
     "policy_url": "data/update-policy.json",
@@ -54,6 +54,26 @@
     }
   ],
   "wpisy": [
+    {
+      "data": "2026-12-07",
+      "kategoria": "nowe_dane",
+      "status": "zakonczony",
+      "dotyczy": "Rodziny wyrobów 34 i 35",
+      "tytul": "Wartości dla prefabrykatów betonowych i płyt ogniochronnych",
+      "opis": "Dodaliśmy zbiory dla prefabrykowanych ścian betonowych (36,56 kg CO₂e/m²) i płyt gipsowo-kartonowych ogniochronnych (1,708 kg CO₂e/m²). Obie wartości pochodzą ze zbiorów generycznych ÖKOBAUDAT. Oznaczyliśmy je jako dane zastępcze.",
+      "podstawa": "ÖKOBAUDAT, zbiory generyczne w wersji 20.26.070, odczyt 7.12.2026.",
+      "link": "/wyroby/34.html"
+    },
+    {
+      "data": "2026-12-07",
+      "kategoria": "doprecyzowanie",
+      "status": "zakonczony",
+      "dotyczy": "19 zbiorów wyrobów oraz 11 zbiorów opartych na danych spoza Polski",
+      "tytul": "Porównanie z niezależnymi danymi i oznaczenie przeniesienia danych",
+      "opis": "Na kartach 19 zbiorów dodaliśmy porównanie z 27 zbiorami ÖKOBAUDAT wraz z różnicą w procentach. Wartości zbiorów poLCA nie zmieniły się. Na kartach 11 zbiorów opartych na danych spoza Polski dodaliśmy pole „Przeniesienie danych”.",
+      "podstawa": "Opisy zbiorów ÖKOBAUDAT odczytane 7.12.2026.",
+      "link": "/metodyka.html#sekcja-porownanie"
+    },
     {
       "data": "2026-12-06",
       "kategoria": "publikacja",
