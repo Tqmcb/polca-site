@@ -197,6 +197,29 @@
           "nav_label": "Materiały, paliwa i transport"
         },
         {
+          "title": "Jak porównujemy wartości z niezależnymi danymi?",
+          "paragraphs": [
+            "Wartości wyznaczone z deklaracji producentów porównujemy z danymi opracowanymi niezależnie od tych producentów: ze zbiorami generycznymi oraz z danymi średnimi stowarzyszeń branżowych z bazy ÖKOBAUDAT. Bazę prowadzi Federalne Ministerstwo Mieszkalnictwa, Rozwoju Miast i Budownictwa Niemiec (BMWSB) i udostępnia ją bezpłatnie pod warunkiem podania źródła.",
+            "Na karcie zbioru podajemy wartość porównawczą przeliczoną na jednostkę zbioru poLCA oraz różnicę w procentach. Przyczynę różnicy opisujemy tylko wtedy, gdy wynika ona z opisu zbioru porównawczego albo z deklaracji źródłowych. Porównanie nie zmienia wartości zbioru poLCA.",
+            "Jeżeli dla rodziny wyrobów nie ma deklaracji kilku producentów ani deklaracji branżowej, przyjmujemy zbiór generyczny z bazy publicznej i oznaczamy go jako dane zastępcze.",
+            "Pole „Przeniesienie danych” wskazuje, że wartość wyznaczono dla obszaru innego niż Polska i przyjęto ją bez przeliczenia na polski miks energii elektrycznej."
+          ],
+          "links": [
+            {
+              "label": "Przykład porównania",
+              "href": "/dane/polca-steel-rebar-pl-median-2026.html",
+              "note": "Stal zbrojeniowa: mediana deklaracji producentów i dane ÖKOBAUDAT."
+            },
+            {
+              "label": "ÖKOBAUDAT",
+              "href": "https://www.oekobaudat.de/",
+              "note": "Publiczna baza danych o wpływie wyrobów budowlanych na środowisko."
+            }
+          ],
+          "id": "sekcja-porownanie",
+          "nav_label": "Porównanie z niezależnymi danymi"
+        },
+        {
           "title": "Z jakich współczynników korzysta kalkulator?",
           "paragraphs": [
             "Kalkulatory energii, mieszanek asfaltowych i kruszyw służą do wstępnych oszacowań. Każdy korzysta z własnej, datowanej tabeli współczynników. Tabela jest widoczna przy wyniku i dostępna w pliku z wynikiem. Przy wyniku podajemy też rodzaj wskaźnika i zakres obliczenia."
