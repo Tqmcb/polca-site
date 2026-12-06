@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "catalog_version": "2026-12-06.1",
+  "record": {
+    "id": "POLCA-TILE-ADHESIVE-CEMENT-PL-MEDIAN-2026",
+    "title": "Kleje cementowe do płytek — mediana EPD zakładów w Polsce",
+    "kind": "dataset",
+    "category_id": "materialy",
+    "category_label": "Materiały",
+    "year": 2026,
+    "year_type": "publication",
+    "status_id": "reference",
+    "status_label": "Wartość referencyjna",
+    "description": "Mediana wyników A1–A3 z pięciu ważnych deklaracji środowiskowych klejów cementowych do płytek z zakładów w Polsce. Wartości przyjęte do mediany wynoszą od 301 do 476 kg CO₂e/t. Moduł D nie jest uwzględniony.",
+    "href": "/dane/polca-tile-adhesive-cement-pl-median-2026.html",
+    "unit": "kg CO₂e/t",
+    "boundary": "A1–A3",
+    "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+    "source_name": "Kerakoll Polska, Rzgów, EPD-IES-0025571",
+    "source_url": "https://media.kerakoll.com/Sito_Web/epds/EPD_Pragma%20Flex_KKPL.pdf#page=11",
+    "formats": [
+      "JSON"
+    ],
+    "downloads": [
+      {
+        "label": "Rekord z metryką — JSON",
+        "format": "JSON",
+        "href": "/data/portal-records/POLCA-TILE-ADHESIVE-CEMENT-PL-MEDIAN-2026.json"
+      }
+    ],
+    "methodology_href": "/wyroby/25.html",
+    "related_ids": [],
+    "keywords": [
+      "POLCA-TILE-ADHESIVE-CEMENT-PL-MEDIAN-2026",
+      "kleje do płytek",
+      "klej cementowy",
+      "EN 12004",
+      "C1",
+      "C2",
+      "zaprawy klejowe",
+      "mediana",
+      "ślad węglowy",
+      "wpływ na klimat",
+      "wyrób",
+      "produkt"
+    ],
+    "record_type": "indicator_value",
+    "geography": "PL",
+    "reference_unit": "t",
+    "source_record_href": "/data/datasets/POLCA-TILE-ADHESIVE-CEMENT-PL-MEDIAN-2026.json",
+    "source_trace": [
+      {
+        "name": "Łukasiewicz-ICiMB nr 01-08/2025",
+        "type": "manufacturer_epd",
+        "role": "Środkowy wynik A1–A3 z 11 wyrobów objętych deklaracją grupową uwzględniony w medianie (zakres 348–892 kg CO₂e/t).",
+        "manufacturer": "Greinplast, Krasne",
+        "product": "11 klejów do płytek klas C1 i C2 (mediana wyników)",
+        "source_valid_until": "2030-08-07",
+        "gwp_total_kg_co2e": 476,
+        "url": "https://lukasiewicz.gov.pl/wp-content/uploads/sites/46/2026/07/EPD_01-08-2025_Greinplast-Sp.-z-o.o._Kleje-do-plytek_07.08.2025.pdf#page=25"
+      },
+      {
+        "name": "EPD-IES-0025571 (EPD International)",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Kerakoll Polska, Rzgów",
+        "product": "Pragma Flex (C2TE)",
+        "source_valid_until": "2030-08-29",
+        "gwp_total_kg_co2e": 396,
+        "url": "https://media.kerakoll.com/Sito_Web/epds/EPD_Pragma%20Flex_KKPL.pdf#page=11"
+      },
+      {
+        "name": "EPD-IES-0013843 (EPD International)",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Mapei Polska, Gliwice i Barcin",
+        "product": "Adesilex P9",
+        "source_valid_until": "2029-12-11",
+        "gwp_total_kg_co2e": 302,
+        "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/d6caf7ef-479c-4d01-4560-08dc6fc9d4ca/Documents#page=9"
+      },
+      {
+        "name": "EPD-IES-0013842 (EPD International)",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Mapei Polska, Gliwice i Barcin",
+        "product": "Adesilex P9 Fiber Plus",
+        "source_valid_until": "2029-12-11",
+        "gwp_total_kg_co2e": 301,
+        "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/2a66eace-5f27-4bfb-455f-08dc6fc9d4ca/Documents#page=9"
+      },
+      {
+        "name": "EPD-IES-0019469 (EPD International)",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Mapei Polska, Gliwice i Barcin",
+        "product": "Adesilex P9 Fiber Lite",
+        "source_valid_until": "2031-04-14",
+        "gwp_total_kg_co2e": 402,
+        "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/a1e51469-0b30-4b38-585e-08dd3ee4642f/Documents#page=11"
+      }
+    ],
+    "limitations": "Trzy z pięciu deklaracji dotyczą wyrobów jednego producenta. Mediana nie uwzględnia wielkości produkcji ani klasy kleju według EN 12004.",
+    "publication_year": 2026,
+    "methodology_note": "Wskaźnik jest środkowym wynikiem w uporządkowanym zbiorze pięciu deklaracji. Deklarację grupową Greinplast, obejmującą 11 wyrobów, reprezentuje mediana wyników tych wyrobów (476 kg CO₂e/t). Mediana wyników 15 pojedynczych wyrobów również wynosi 396 kg CO₂e/t.",
+    "value": 396,
+    "cpr_family_ids": [
+      25
+    ],
+    "cpr_related": [],
+    "cpr_scope_note": null
+  },
+  "usage_note": "Rodzaj wskaźnika, jednostka, granice i status są opisane w rekordzie. Dobierz dane do metody oceny i zastosowania."
+}

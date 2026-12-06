@@ -1,0 +1,126 @@
+{
+  "registry": {
+    "id": "POLCA-REF-MMA-2026-MVP",
+    "name": "poLCA — katalog źródłowy wskaźników i parametrów modeli",
+    "version": "2026.11-cement-netto",
+    "status": "legacy_metadata",
+    "published_at": "2026-11-24",
+    "operator": "Multicert Sp. z o.o. / EPD Polska",
+    "methodology_basis": [
+      "EN 15804+A2",
+      "ISO 14040",
+      "ISO 14044",
+      "ISO 14025",
+      "CPR 2024/3110 — historyczne odniesienie"
+    ],
+    "use_rule": "Dobór danych wymaga oceny rodzaju wskaźnika, granicy systemu, reprezentatywności i zasad właściwego programu EPD. Sam wpis w katalogu nie rozstrzyga zastosowania.",
+    "default_value_rule": "Wartość referencyjną można rozważyć przy luce danych po uzasadnieniu jej doboru. Katalog nie ustanawia obowiązku użycia poLCA ani zakazu innych właściwych źródeł.",
+    "producer_data_rule": "Dane kluczowe dla wyniku, w szczególności lepiszcze, cement, energia, paliwa, główne surowce i transport, mają pochodzić od producenta, dostawcy, EPD albo zweryfikowanych dokumentów klienta, jeżeli są dostępne.",
+    "ready_dataset_rule": "Plik zachowano dla odczytu starszego schematu. Bieżące opisy, metryki i statusy są w current_catalog_url; zastosowanie w EPD wymaga oceny konkretnego przypadku.",
+    "dpp_readiness": {
+      "status": "not_implemented",
+      "format": "JSON",
+      "export_formats": [
+        "JSON"
+      ],
+      "note": "Własny schemat JSON; brak zwalidowanego eksportu ILCD+EPD i wdrożonego paszportu cyfrowego.",
+      "documentation_url": "/o-polca/gotowosc-dpp.html"
+    },
+    "methodology_basis_status": "references_not_conformity_assessment"
+  },
+  "dataset": {
+    "code": "POLCA-TILE-ADHESIVE-CEMENT-PL-MEDIAN-2026",
+    "name": "Kleje cementowe do płytek — mediana EPD zakładów w Polsce",
+    "category": "materiał",
+    "module_default": "A1-A3",
+    "unit": "t",
+    "gwp_total_kg_co2e": 396,
+    "year": 2026,
+    "publication_year": 2026,
+    "last_reviewed_at": "2026-12-06",
+    "next_review_due": "2027-12-06",
+    "review_cycle": "annual",
+    "geography": "PL",
+    "technology": "Wytwarzanie suchych zapraw klejowych przez mieszanie cementu, kruszywa kwarcowego, wypełniaczy i dodatków polimerowych.",
+    "data_quality": "manufacturer_epd_reference",
+    "status": "published_sector_dataset",
+    "source_name": "Kerakoll Polska, Rzgów, EPD-IES-0025571",
+    "source_url": "https://media.kerakoll.com/Sito_Web/epds/EPD_Pragma%20Flex_KKPL.pdf#page=11",
+    "scope": "Mediana wyników A1–A3 z pięciu ważnych deklaracji środowiskowych cementowych klejów do płytek z zakładów w Polsce. Wartości przyjęte do mediany dla pięciu deklaracji wynoszą od 301 do 476 kg CO₂e/t. Wyniki pojedynczych wyrobów objętych deklaracją grupową wynoszą od 348 do 892 kg CO₂e/t. Najwyższe wyniki mają kleje odkształcalne (S1) i szybkowiążące. Moduł D nie jest uwzględniony. W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy kleju.",
+    "methodology_note": "Wskaźnik jest środkowym wynikiem w uporządkowanym zbiorze pięciu deklaracji. Deklarację grupową Greinplast, obejmującą 11 wyrobów, reprezentuje mediana wyników tych wyrobów (476 kg CO₂e/t). Mediana wyników 15 pojedynczych wyrobów również wynosi 396 kg CO₂e/t.",
+    "limitations": "Trzy z pięciu deklaracji dotyczą wyrobów jednego producenta. Mediana nie uwzględnia wielkości produkcji ani klasy kleju według EN 12004.",
+    "preferred_replacement": "W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy kleju.",
+    "publication_status": "published_sector_dataset",
+    "review_required": false,
+    "use_allowed_for": [
+      "screening",
+      "internal_report",
+      "epd_preparation"
+    ],
+    "source_trace": [
+      {
+        "name": "Łukasiewicz-ICiMB nr 01-08/2025",
+        "type": "manufacturer_epd",
+        "role": "Środkowy wynik A1–A3 z 11 wyrobów objętych deklaracją grupową uwzględniony w medianie (zakres 348–892 kg CO₂e/t).",
+        "manufacturer": "Greinplast, Krasne",
+        "product": "11 klejów do płytek klas C1 i C2 (mediana wyników)",
+        "source_valid_until": "2030-08-07",
+        "gwp_total_kg_co2e": 476,
+        "url": "https://lukasiewicz.gov.pl/wp-content/uploads/sites/46/2026/07/EPD_01-08-2025_Greinplast-Sp.-z-o.o._Kleje-do-plytek_07.08.2025.pdf#page=25"
+      },
+      {
+        "name": "EPD-IES-0025571 (EPD International)",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Kerakoll Polska, Rzgów",
+        "product": "Pragma Flex (C2TE)",
+        "source_valid_until": "2030-08-29",
+        "gwp_total_kg_co2e": 396,
+        "url": "https://media.kerakoll.com/Sito_Web/epds/EPD_Pragma%20Flex_KKPL.pdf#page=11"
+      },
+      {
+        "name": "EPD-IES-0013843 (EPD International)",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Mapei Polska, Gliwice i Barcin",
+        "product": "Adesilex P9",
+        "source_valid_until": "2029-12-11",
+        "gwp_total_kg_co2e": 302,
+        "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/d6caf7ef-479c-4d01-4560-08dc6fc9d4ca/Documents#page=9"
+      },
+      {
+        "name": "EPD-IES-0013842 (EPD International)",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Mapei Polska, Gliwice i Barcin",
+        "product": "Adesilex P9 Fiber Plus",
+        "source_valid_until": "2029-12-11",
+        "gwp_total_kg_co2e": 301,
+        "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/2a66eace-5f27-4bfb-455f-08dc6fc9d4ca/Documents#page=9"
+      },
+      {
+        "name": "EPD-IES-0019469 (EPD International)",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Mapei Polska, Gliwice i Barcin",
+        "product": "Adesilex P9 Fiber Lite",
+        "source_valid_until": "2031-04-14",
+        "gwp_total_kg_co2e": 402,
+        "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/a1e51469-0b30-4b38-585e-08dd3ee4642f/Documents#page=11"
+      }
+    ],
+    "methodology_url": "/wyroby/25.html",
+    "evidence_level": "sector_proxy",
+    "selection_mode": "context_specific_assessment",
+    "product_groups": [
+      "zaprawy",
+      "ogolne-epd"
+    ],
+    "material_role": "klej do płytek",
+    "record_use_status": "reference_requires_assessment",
+    "epd_use_status": "requires_context_specific_assessment",
+    "data_level": "aggregated_indicators_and_parameters"
+  },
+  "metadata_revision": "2026-11-23",
+  "current_catalog_url": "/data/portal-catalog.json"
+}

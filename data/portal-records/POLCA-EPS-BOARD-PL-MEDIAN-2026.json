@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "catalog_version": "2026-12-06.1",
+  "record": {
+    "id": "POLCA-EPS-BOARD-PL-MEDIAN-2026",
+    "title": "Płyty styropianowe EPS — mediana EPD zakładów w Polsce",
+    "kind": "dataset",
+    "category_id": "materialy",
+    "category_label": "Materiały",
+    "year": 2026,
+    "year_type": "publication",
+    "status_id": "reference",
+    "status_label": "Wartość referencyjna",
+    "description": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych płyt styropianowych EPS z zakładów w Polsce. Wyniki wynoszą od 50,5 do 52,8 kg CO₂e/m³ przy gęstości 13–16 kg/m³. Moduł D nie jest uwzględniony.",
+    "href": "/dane/polca-eps-board-pl-median-2026.html",
+    "unit": "kg CO₂e/m³",
+    "boundary": "A1–A3",
+    "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+    "source_name": "Tyron, Kluczbork, ITB-EPD nr 600/2024",
+    "source_url": "https://www.itb.pl/wp-content/uploads/2024/02/ITB-EPD_600_Tyron-Sp.-z-o.o.-Polystyrene-boards-with-recycled-raw-content-min.-15.pdf#page=7",
+    "formats": [
+      "JSON"
+    ],
+    "downloads": [
+      {
+        "label": "Rekord z metryką — JSON",
+        "format": "JSON",
+        "href": "/data/portal-records/POLCA-EPS-BOARD-PL-MEDIAN-2026.json"
+      }
+    ],
+    "methodology_href": "/wyroby/04.html",
+    "related_ids": [],
+    "keywords": [
+      "POLCA-EPS-BOARD-PL-MEDIAN-2026",
+      "styropian",
+      "EPS",
+      "izolacja cieplna",
+      "płyty styropianowe",
+      "ocieplenie",
+      "mediana",
+      "ślad węglowy",
+      "wpływ na klimat",
+      "wyrób",
+      "produkt"
+    ],
+    "record_type": "indicator_value",
+    "geography": "PL",
+    "reference_unit": "m³",
+    "source_record_href": "/data/datasets/POLCA-EPS-BOARD-PL-MEDIAN-2026.json",
+    "source_trace": [
+      {
+        "name": "ITB-EPD nr 975/2026",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Polskie Stowarzyszenie Producentów Styropianu (deklaracja branżowa)",
+        "product": "płyty EPS fasadowe, 13 kg/m³",
+        "source_valid_until": "2031-06-10",
+        "gwp_total_kg_co2e": 50.5,
+        "url": "https://www.itb.pl/wp-content/uploads/2026/08/ITB-EPD_nr-975-26-_-Polskie_Stowarzyszenie-Producentow-Styropianu-EPS.pdf#page=12"
+      },
+      {
+        "name": "ITB-EPD nr 600/2024",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Tyron, Kluczbork",
+        "product": "płyty EPS, min. 15% surowca z recyklingu, 16 kg/m³",
+        "source_valid_until": "2029-02-13",
+        "gwp_total_kg_co2e": 51.7,
+        "url": "https://www.itb.pl/wp-content/uploads/2024/02/ITB-EPD_600_Tyron-Sp.-z-o.o.-Polystyrene-boards-with-recycled-raw-content-min.-15.pdf#page=7"
+      },
+      {
+        "name": "ITB-EPD nr 411/2023",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Tyron, Kluczbork",
+        "product": "płyty EPS, min. 10% surowca z recyklingu, 16 kg/m³",
+        "source_valid_until": "2028-02-10",
+        "gwp_total_kg_co2e": 52.8,
+        "url": "https://www.itb.pl/wp-content/uploads/2023/07/ITB-EPD_NR-411-EPS-Tyron-v2.pdf#page=7"
+      }
+    ],
+    "limitations": "Dwie z trzech deklaracji dotyczą jednego zakładu. Deklaracja Polskiego Stowarzyszenia Producentów Styropianu podaje średnią ważoną wyników wybranych członków stowarzyszenia. Wynik na 1 m³ zależy od gęstości płyty.",
+    "publication_year": 2026,
+    "methodology_note": "Wskaźnik jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji. Wszystkie deklaracje podają wynik na 1 m³, dlatego wyników nie przeliczano.",
+    "value": 51.7,
+    "cpr_family_ids": [
+      4
+    ],
+    "cpr_related": [],
+    "cpr_scope_note": null
+  },
+  "usage_note": "Rodzaj wskaźnika, jednostka, granice i status są opisane w rekordzie. Dobierz dane do metody oceny i zastosowania."
+}
