@@ -2990,7 +2990,7 @@
     },
     {
       "id": "POLCA-FLOAT-GLASS-PL-PLANTS-MEDIAN-2026",
-      "title": "Szkło float — mediana EPD producentów z hutami w Polsce",
+      "title": "Szkło float — mediana EPD producentów mających huty w Polsce",
       "kind": "dataset",
       "category_id": "materialy",
       "category_label": "Materiały",
@@ -2998,7 +2998,7 @@
       "year_type": "publication",
       "status_id": "reference",
       "status_label": "Wartość referencyjna",
-      "description": "Mediana wyników A1–A3 z czterech deklaracji środowiskowych szkła float producentów z hutami w Polsce. Każda deklaracja podaje średnią z kilku hut w Europie. Wartość 974 kg CO₂e/t odpowiada 9,74 kg CO₂e/m² szkła o grubości 4 mm.",
+      "description": "Mediana wyników A1–A3 z czterech ważnych deklaracji środowiskowych szkła float wydanych przez producentów mających huty w Polsce. Każda podaje średnią z kilku hut w Europie. 974 kg CO₂e/t to 9,74 kg CO₂e/m² szkła 4 mm. Moduł D nie jest uwzględniony.",
       "href": "/dane/polca-float-glass-pl-plants-median-2026.html",
       "unit": "kg CO₂e/t",
       "boundary": "A1–A3",
@@ -3058,7 +3058,7 @@
           "name": "EPD-IES-0032142",
           "type": "manufacturer_epd",
           "role": "Wynik A1–A3 uwzględniony w medianie.",
-          "manufacturer": "Saint-Gobain Glass, huty w siedmiu krajach, w tym w Dąbrowie Górniczej",
+          "manufacturer": "Saint-Gobain Glass, huty w siedmiu krajach, w tym huta w Dąbrowie Górniczej",
           "product": "PLANICLEAR 2–12 mm; wynik przeliczony z 9,10 kg CO₂e na 1 m² szkła o grubości 4 mm",
           "source_valid_until": "2031-05-21",
           "gwp_total_kg_co2e": 910,
@@ -3068,16 +3068,16 @@
           "name": "EPD-GLS-20230184-IBB1-EN",
           "type": "manufacturer_epd",
           "role": "Wynik A1–A3 uwzględniony w medianie.",
-          "manufacturer": "Glas Trösch, cztery huty, w tym w Ujeździe",
+          "manufacturer": "Glas Trösch, cztery huty, w tym huta w Ujeździe",
           "product": "EUROFLOAT 4 mm; wynik przeliczony z 9,83 kg CO₂e na 1 m² szkła o grubości 4 mm",
           "source_valid_until": "2029-02-04",
           "gwp_total_kg_co2e": 983,
           "url": "https://www.glastroesch.com/fileadmin/user_upload/Service/Nachweise_und_Zertifikate/Umwelt_und_Qualitaetszertifikate/Floatglas_im_Bauwesen_EUROFLOAT.pdf#page=7"
         }
       ],
-      "limitations": "Żadna z deklaracji nie podaje wyniku dla huty w Polsce; wszystkie podają średnie z hut w kilku krajach Europy. Wartość nie dotyczy szkła powlekanego, hartowanego ani klejonego.",
+      "limitations": "Żadna z deklaracji nie podaje wyniku dla huty w Polsce; wszystkie podają średnie z hut w kilku krajach Europy. Wartość nie dotyczy szkła powlekanego, hartowanego ani warstwowego.",
       "publication_year": 2026,
-      "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze czterech deklaracji, zaokrągloną do 1 kg CO₂e/t. Wyniki podane na 1 m² przeliczono na 1 t według masy z deklaracji: 10 kg na 1 m² szkła o grubości 4 mm, a w deklaracji Pilkington 2,5 kg na 1 m² szkła o grubości 1 mm.",
+      "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze czterech deklaracji, zaokrągloną do 1 kg CO₂e/t. Wyniki podane na 1 m² przeliczono na 1 t według masy podanej w deklaracjach: 10 kg/m² dla szkła o grubości 4 mm, a w deklaracji Pilkington 2,5 kg/m² dla szkła o grubości 1 mm.",
       "value": 974,
       "cpr_family_ids": [
         30
@@ -3087,7 +3087,7 @@
     },
     {
       "id": "POLCA-SBS-BITUMEN-MEMBRANE-PL-MEDIAN-2026",
-      "title": "Papy bitumiczne SBS wierzchniego krycia — mediana EPD zakładów w Polsce",
+      "title": "Papy asfaltowe modyfikowane SBS wierzchniego krycia — mediana EPD zakładów w Polsce",
       "kind": "dataset",
       "category_id": "materialy",
       "category_label": "Materiały",
@@ -3095,12 +3095,12 @@
       "year_type": "publication",
       "status_id": "reference",
       "status_label": "Wartość referencyjna",
-      "description": "Mediana wyników A1–A3 z czterech ważnych deklaracji środowiskowych pap bitumicznych SBS wierzchniego krycia z zakładów w Polsce. Wyniki wynoszą od 2,86 do 3,9 kg CO₂e/m² przy masie 5,3–5,8 kg/m². Moduł D nie jest uwzględniony.",
+      "description": "Mediana wyników A1–A3 z czterech ważnych deklaracji środowiskowych pap asfaltowych wierzchniego krycia modyfikowanych SBS z zakładów w Polsce. Wyniki wynoszą od 2,86 do 3,9 kg CO₂e/m² przy masie 5,3–5,8 kg/m². Moduł D nie jest uwzględniony.",
       "href": "/dane/polca-sbs-bitumen-membrane-pl-median-2026.html",
       "unit": "kg CO₂e/m²",
       "boundary": "A1–A3",
       "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
-      "source_name": "Mediana czterech EPD: Soprema Polska (Błonie), Izobud (Krasowa)",
+      "source_name": "Mediana czterech EPD: Soprema Polska (Błonie, trzy deklaracje), Izobud (Krasowa)",
       "source_url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/732fef1c-8f31-4187-1c39-08dcc1f4dc4c/Documents#page=10",
       "formats": [
         "JSON"
@@ -3178,13 +3178,13 @@
           "type": "manufacturer_epd",
           "role": "Do porównania; nie użyto jej do wyznaczenia wartości. GWP-total różni się od sumy składowych.",
           "manufacturer": "Nexler, Gdańsk i Jasło",
-          "product": "system 8: papa jednowarstwowa zgrzewalna, 6,5 kg/m²",
+          "product": "system 8: papa jednowarstwowa termozgrzewalna, 6,5 kg/m²",
           "source_valid_until": "2029-03-08",
           "gwp_total_kg_co2e": 3.87,
           "url": "https://itb.pl/wp-content/uploads/2024/09/ITB-EPD_602_NEXLER-Sp.-z-o.o-Underlay-and-top-cover-membranes.pdf#page=22"
         }
       ],
-      "limitations": "Deklaracje pochodzą od dwóch producentów; trzy z nich dotyczą zakładu w Błoniu. Deklaracja Izobud podaje średnią dla grupy 26 pap. Deklaracji Nexler ITB nr 602/2024 nie użyto do wyznaczenia wartości, ponieważ wynik GWP-total nie jest w niej równy sumie składowych. Wartość nie dotyczy pap podkładowych.",
+      "limitations": "Deklaracje pochodzą od dwóch producentów. Trzy deklaracje dotyczą zakładu w Błoniu. Deklaracja Izobud podaje średnią dla grupy 26 pap. Deklaracji ITB-EPD nr 602/2024 (Nexler) nie uwzględniono w medianie, ponieważ wynik GWP-total nie jest w niej równy sumie składowych. Wartość nie dotyczy pap podkładowych.",
       "publication_year": 2026,
       "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze czterech deklaracji. Wszystkie deklaracje podają wynik na 1 m², dlatego wyników nie przeliczano.",
       "value": 3.34,
@@ -3209,7 +3209,7 @@
       "unit": "kg CO₂e/m²",
       "boundary": "A1–A3",
       "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
-      "source_name": "Mediana czterech EPD: Saint-Gobain Rigips (Szarbków), Siniat (Gacki), Knauf (Rogowiec)",
+      "source_name": "Mediana czterech EPD: Saint-Gobain Rigips (Szarbków), Siniat (Gacki, dwie deklaracje), Knauf (Rogowiec)",
       "source_url": "https://media.siniat.pl/cert_915861_pl/original/1353178841/epd_hub-2932_siniat-smart-a.pdf#page=7",
       "formats": [
         "JSON"
@@ -3276,15 +3276,15 @@
           "type": "manufacturer_epd",
           "role": "Wynik A1–A3 uwzględniony w medianie.",
           "manufacturer": "Knauf, Rogowiec",
-          "product": "płyty standard A10, A13 i A15; wynik wspólny dla grupy",
+          "product": "płyty standard A10, A13 i A15; wynik wspólny dla trzech grubości",
           "source_valid_until": "2028-12-11",
           "gwp_total_kg_co2e": 1.93,
           "url": "https://icimb.lukasiewicz.gov.pl/wp-content/uploads/sites/46/2025/12/pdf49.pdf#page=15"
         }
       ],
-      "limitations": "Rozrzut wyników wynika głównie z ujęcia węgla biogenicznego w kartonie i opakowaniach; GWP-fossil wynosi od 1,64 do 2,19 kg CO₂e/m². Deklaracja Knauf podaje jeden wynik dla płyt o grubości 9,5, 12,5 i 15 mm. Dwie deklaracje dotyczą zakładu Siniat w Gackach.",
+      "limitations": "Rozrzut wyników wynika głównie z różnego ujęcia węgla biogenicznego w kartonie i opakowaniach; pochłonięty węgiel biogeniczny obniża GWP-total. Wyniki GWP-fossil, bez węgla biogenicznego, wynoszą od 1,64 do 2,19 kg CO₂e/m². Deklaracja Knauf podaje jeden wynik dla płyt o grubości 9,5, 12,5 i 15 mm. Dwie deklaracje dotyczą zakładu Siniat w Gackach.",
       "publication_year": 2026,
-      "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze czterech deklaracji. Wszystkie deklaracje podają wynik na 1 m², dlatego wyników nie przeliczano. Dla deklaracji Knauf wynik obliczono jako sumę modułów A1, A2 i A3.",
+      "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze czterech deklaracji. Wszystkie deklaracje podają wynik na 1 m², dlatego wyników nie przeliczano. Dla deklaracji Knauf wynik obliczono jako sumę wyników modułów A1, A2 i A3.",
       "value": 1.14,
       "cpr_family_ids": [
         7

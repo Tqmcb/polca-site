@@ -3,7 +3,7 @@
   "catalog_version": "2026-12-06.1",
   "record": {
     "id": "POLCA-FLOAT-GLASS-PL-PLANTS-MEDIAN-2026",
-    "title": "Szkło float — mediana EPD producentów z hutami w Polsce",
+    "title": "Szkło float — mediana EPD producentów mających huty w Polsce",
     "kind": "dataset",
     "category_id": "materialy",
     "category_label": "Materiały",
@@ -11,7 +11,7 @@
     "year_type": "publication",
     "status_id": "reference",
     "status_label": "Wartość referencyjna",
-    "description": "Mediana wyników A1–A3 z czterech deklaracji środowiskowych szkła float producentów z hutami w Polsce. Każda deklaracja podaje średnią z kilku hut w Europie. Wartość 974 kg CO₂e/t odpowiada 9,74 kg CO₂e/m² szkła o grubości 4 mm.",
+    "description": "Mediana wyników A1–A3 z czterech ważnych deklaracji środowiskowych szkła float wydanych przez producentów mających huty w Polsce. Każda podaje średnią z kilku hut w Europie. 974 kg CO₂e/t to 9,74 kg CO₂e/m² szkła 4 mm. Moduł D nie jest uwzględniony.",
     "href": "/dane/polca-float-glass-pl-plants-median-2026.html",
     "unit": "kg CO₂e/t",
     "boundary": "A1–A3",
@@ -71,7 +71,7 @@
         "name": "EPD-IES-0032142",
         "type": "manufacturer_epd",
         "role": "Wynik A1–A3 uwzględniony w medianie.",
-        "manufacturer": "Saint-Gobain Glass, huty w siedmiu krajach, w tym w Dąbrowie Górniczej",
+        "manufacturer": "Saint-Gobain Glass, huty w siedmiu krajach, w tym huta w Dąbrowie Górniczej",
         "product": "PLANICLEAR 2–12 mm; wynik przeliczony z 9,10 kg CO₂e na 1 m² szkła o grubości 4 mm",
         "source_valid_until": "2031-05-21",
         "gwp_total_kg_co2e": 910,
@@ -81,16 +81,16 @@
         "name": "EPD-GLS-20230184-IBB1-EN",
         "type": "manufacturer_epd",
         "role": "Wynik A1–A3 uwzględniony w medianie.",
-        "manufacturer": "Glas Trösch, cztery huty, w tym w Ujeździe",
+        "manufacturer": "Glas Trösch, cztery huty, w tym huta w Ujeździe",
         "product": "EUROFLOAT 4 mm; wynik przeliczony z 9,83 kg CO₂e na 1 m² szkła o grubości 4 mm",
         "source_valid_until": "2029-02-04",
         "gwp_total_kg_co2e": 983,
         "url": "https://www.glastroesch.com/fileadmin/user_upload/Service/Nachweise_und_Zertifikate/Umwelt_und_Qualitaetszertifikate/Floatglas_im_Bauwesen_EUROFLOAT.pdf#page=7"
       }
     ],
-    "limitations": "Żadna z deklaracji nie podaje wyniku dla huty w Polsce; wszystkie podają średnie z hut w kilku krajach Europy. Wartość nie dotyczy szkła powlekanego, hartowanego ani klejonego.",
+    "limitations": "Żadna z deklaracji nie podaje wyniku dla huty w Polsce; wszystkie podają średnie z hut w kilku krajach Europy. Wartość nie dotyczy szkła powlekanego, hartowanego ani warstwowego.",
     "publication_year": 2026,
-    "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze czterech deklaracji, zaokrągloną do 1 kg CO₂e/t. Wyniki podane na 1 m² przeliczono na 1 t według masy z deklaracji: 10 kg na 1 m² szkła o grubości 4 mm, a w deklaracji Pilkington 2,5 kg na 1 m² szkła o grubości 1 mm.",
+    "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze czterech deklaracji, zaokrągloną do 1 kg CO₂e/t. Wyniki podane na 1 m² przeliczono na 1 t według masy podanej w deklaracjach: 10 kg/m² dla szkła o grubości 4 mm, a w deklaracji Pilkington 2,5 kg/m² dla szkła o grubości 1 mm.",
     "value": 974,
     "cpr_family_ids": [
       30
