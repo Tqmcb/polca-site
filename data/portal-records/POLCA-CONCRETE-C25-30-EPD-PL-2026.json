@@ -109,6 +109,34 @@
     "methodology_note": "Medianę obliczono z wyników w wariancie brutto. Każda deklaracja ma jednakową wagę. Dla klasy C25/30 obliczono średnią arytmetyczną wyników w każdej deklaracji, a następnie medianę z 3 deklaracji. W deklaracjach ITB-EPD 447, 558, 565 i 566 wynik modułu A2 uśredniony dla wyrobów objętych deklaracją wynosi po zaokrągleniu od 44 do 55 kg CO₂e/m³. W deklaracji Kruszbet podano łączny wynik A1–A3.",
     "cement_basis": "brutto",
     "basis_note": "Deklaracja Kruszbet nie określa wariantu dla A1–A3; zgodnie z regułą poLCA zaliczono ją do wariantu brutto.",
+    "independent_comparison": [
+      {
+        "source": "ÖKOBAUDAT",
+        "type": "association",
+        "dataset_name": "Beton C25/30",
+        "data_provider": "InformationsZentrum Beton, DE 2023",
+        "uuid": "8347f9a7-f4ec-4a36-a266-a0281f5fd16d",
+        "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/8347f9a7-f4ec-4a36-a266-a0281f5fd16d?format=html",
+        "declared_result": "1 m³: 181,0 kg CO₂e",
+        "gwp_total_kg_co2e": 181.0,
+        "difference_pct": -16,
+        "note": "",
+        "retrieved_at": "2026-12-07"
+      },
+      {
+        "source": "ÖKOBAUDAT",
+        "type": "generic",
+        "dataset_name": "Transportbeton C25/30",
+        "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+        "uuid": "a71e60a5-b64b-4715-ae8a-c8c8819149d2",
+        "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/a71e60a5-b64b-4715-ae8a-c8c8819149d2?format=html",
+        "declared_result": "1 m³: 221,66 kg CO₂e",
+        "gwp_total_kg_co2e": 221.7,
+        "difference_pct": 2,
+        "note": "",
+        "retrieved_at": "2026-12-07"
+      }
+    ],
     "value": 216.5,
     "cpr_family_ids": [
       26

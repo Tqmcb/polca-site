@@ -92,6 +92,7 @@
     "limitations": "Dane zastępcze spoza Polski: energia i transport odpowiadają średniej europejskiej. Trzech deklaracji polskich producentów nie użyto do wyznaczenia wartości. W deklaracjach ITB nr 589/2024 i 621/2024 wynik GWP-total nie jest równy sumie składowych, a deklaracja EPD-IES-0027429 podaje sprzeczne informacje o zakładzie.",
     "publication_year": 2026,
     "methodology_note": "Nie ma trzech spójnych deklaracji okien z PVC z zakładów w Polsce. Wartość pochodzi z europejskiej deklaracji branżowej zweryfikowanej w programie IBU. Deklaracje polskich producentów podano do porównania.",
+    "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
     "value": 96.3,
     "cpr_family_ids": [
       2

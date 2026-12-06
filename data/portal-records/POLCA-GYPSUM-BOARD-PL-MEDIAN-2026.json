@@ -92,6 +92,21 @@
     "limitations": "Rozrzut wyników wynika głównie z różnego ujęcia węgla biogenicznego w kartonie i opakowaniach; pochłonięty węgiel biogeniczny obniża GWP-total. Wyniki GWP-fossil, bez węgla biogenicznego, wynoszą od 1,64 do 2,19 kg CO₂e/m². Deklaracja Knauf podaje jeden wynik dla płyt o grubości 9,5, 12,5 i 15 mm. Dwie deklaracje dotyczą zakładu Siniat w Gackach.",
     "publication_year": 2026,
     "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze czterech deklaracji. Wszystkie deklaracje podają wynik na 1 m², dlatego wyników nie przeliczano. Dla deklaracji Knauf wynik obliczono jako sumę wyników modułów A1, A2 i A3.",
+    "independent_comparison": [
+      {
+        "source": "ÖKOBAUDAT",
+        "type": "association",
+        "dataset_name": "Gipsplatte nach DIN EN 520",
+        "data_provider": "Bundesverband der Gipsindustrie, DE 2022",
+        "uuid": "0773f90c-78ef-4727-a966-3b005c1a1469",
+        "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/0773f90c-78ef-4727-a966-3b005c1a1469?format=html",
+        "declared_result": "1 m² (12,5 mm, 680 kg/m³): 1,014 kg CO₂e",
+        "gwp_total_kg_co2e": 1.01,
+        "difference_pct": -11,
+        "note": "Porównanie dotyczy płyty o grubości 12,5 mm.",
+        "retrieved_at": "2026-12-07"
+      }
+    ],
     "value": 1.14,
     "cpr_family_ids": [
       7

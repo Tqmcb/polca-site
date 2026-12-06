@@ -1,0 +1,82 @@
+{
+  "registry": {
+    "id": "POLCA-REF-MMA-2026-MVP",
+    "name": "poLCA — katalog źródłowy wskaźników i parametrów modeli",
+    "version": "2026.11-cement-netto",
+    "status": "legacy_metadata",
+    "published_at": "2026-11-24",
+    "operator": "Multicert Sp. z o.o. / EPD Polska",
+    "methodology_basis": [
+      "EN 15804+A2",
+      "ISO 14040",
+      "ISO 14044",
+      "ISO 14025",
+      "CPR 2024/3110 — historyczne odniesienie"
+    ],
+    "use_rule": "Dobór danych wymaga oceny rodzaju wskaźnika, granicy systemu, reprezentatywności i zasad właściwego programu EPD. Sam wpis w katalogu nie rozstrzyga zastosowania.",
+    "default_value_rule": "Wartość referencyjną można rozważyć przy luce danych po uzasadnieniu jej doboru. Katalog nie ustanawia obowiązku użycia poLCA ani zakazu innych właściwych źródeł.",
+    "producer_data_rule": "Dane kluczowe dla wyniku, w szczególności lepiszcze, cement, energia, paliwa, główne surowce i transport, mają pochodzić od producenta, dostawcy, EPD albo zweryfikowanych dokumentów klienta, jeżeli są dostępne.",
+    "ready_dataset_rule": "Plik zachowano dla odczytu starszego schematu. Bieżące opisy, metryki i statusy są w current_catalog_url; zastosowanie w EPD wymaga oceny konkretnego przypadku.",
+    "dpp_readiness": {
+      "status": "not_implemented",
+      "format": "JSON",
+      "export_formats": [
+        "JSON"
+      ],
+      "note": "Własny schemat JSON; brak zwalidowanego eksportu ILCD+EPD i wdrożonego paszportu cyfrowego.",
+      "documentation_url": "/o-polca/gotowosc-dpp.html"
+    },
+    "methodology_basis_status": "references_not_conformity_assessment"
+  },
+  "dataset": {
+    "code": "POLCA-FIRE-GYPSUM-BOARD-DE-GENERIC-2026",
+    "name": "Płyty gipsowo-kartonowe ogniochronne — zbiór generyczny ÖKOBAUDAT (dane zastępcze)",
+    "category": "materiał",
+    "module_default": "A1-A3",
+    "unit": "m²",
+    "gwp_total_kg_co2e": 1.708,
+    "year": 2026,
+    "publication_year": 2026,
+    "last_reviewed_at": "2026-12-07",
+    "next_review_due": "2027-12-07",
+    "review_cycle": "annual",
+    "geography": "DE",
+    "technology": "Płyta gipsowo-kartonowa ogniochronna o grubości 12,5 mm.",
+    "data_quality": "public_generic_database",
+    "status": "published_sector_dataset",
+    "source_name": "ÖKOBAUDAT, zbiór generyczny „Gipsbauplatte (Feuerschutz; 12,5mm)”, wersja 20.26.070 (Sphera dla BMWSB)",
+    "source_url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/46c055f0-84a2-423b-ae82-5264886e51ad?format=html",
+    "scope": "Wynik A1–A3 zbioru generycznego dla 1 m² płyty gipsowo-kartonowej ogniochronnej o grubości 12,5 mm, wyznaczony według EN 15804+A2 dla warunków produkcji w Niemczech. Moduł D nie jest uwzględniony.",
+    "methodology_note": "Dla płyt krzemianowo-wapniowych, farb pęczniejących i mas uszczelniających są dostępne wyłącznie deklaracje pojedynczych producentów. Wartość rodziny podano tylko dla płyt gipsowo-kartonowych ogniochronnych, dla których istnieje zbiór generyczny w publicznej bazie niemieckiego ministerstwa budownictwa.",
+    "limitations": "Wartość nie dotyczy płyt krzemianowo-wapniowych, farb pęczniejących, mas i kołnierzy ogniochronnych ani klap przeciwpożarowych.",
+    "preferred_replacement": "W deklaracji wyrobu należy stosować wskaźnik z deklaracji producenta płyty.",
+    "publication_status": "published_sector_dataset",
+    "review_required": false,
+    "use_allowed_for": [
+      "screening",
+      "internal_report",
+      "epd_preparation"
+    ],
+    "source_trace": [
+      {
+        "name": "ÖKOBAUDAT 46c055f0-84a2-423b-ae82-5264886e51ad",
+        "type": "public_database",
+        "role": "Źródło wartości rekordu.",
+        "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/46c055f0-84a2-423b-ae82-5264886e51ad?format=html"
+      }
+    ],
+    "methodology_url": "/wyroby/35.html",
+    "evidence_level": "official_public",
+    "selection_mode": "context_specific_assessment",
+    "product_groups": [
+      "ogolne-epd"
+    ],
+    "material_role": "płyta ogniochronna",
+    "record_use_status": "reference_requires_assessment",
+    "epd_use_status": "requires_context_specific_assessment",
+    "data_level": "aggregated_indicators_and_parameters",
+    "data_transfer": "Zbiór generyczny opracowany dla warunków produkcji w Niemczech i przyjęty dla Polski bez przeliczenia na polski miks energii elektrycznej."
+  },
+  "metadata_revision": "2026-11-23",
+  "current_catalog_url": "/data/portal-catalog.json"
+}

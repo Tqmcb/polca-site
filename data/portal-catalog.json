@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "catalog_version": "2026-12-06.1",
   "counts": {
-    "data_positions": 55,
+    "data_positions": 57,
     "withdrawn_positions": 12,
     "parameter_sets": 1,
     "control_references": 8,
@@ -2313,6 +2313,21 @@
       "limitations": "Mediana czterech deklaracji producentów nie uwzględnia wielkości produkcji hut.",
       "publication_year": 2026,
       "methodology_note": "Wskaźnik jest średnią arytmetyczną dwóch środkowych wyników w uporządkowanym zbiorze czterech deklaracji. Każdą hutę uwzględniono raz.",
+      "independent_comparison": [
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "generic",
+          "dataset_name": "Bewehrungsstahl (stal zbrojeniowa)",
+          "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+          "uuid": "f6861618-5a92-4c3a-94ba-9f7329b29662",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/f6861618-5a92-4c3a-94ba-9f7329b29662?format=html",
+          "declared_result": "1 kg: 0,642 kg CO₂e",
+          "gwp_total_kg_co2e": 642,
+          "difference_pct": -19,
+          "note": "",
+          "retrieved_at": "2026-12-07"
+        }
+      ],
       "value": 790,
       "cpr_family_ids": [
         16
@@ -2434,6 +2449,34 @@
       "methodology_note": "Medianę obliczono z wyników w wariancie brutto. Każda deklaracja ma jednakową wagę. Dla klasy C25/30 obliczono średnią arytmetyczną wyników w każdej deklaracji, a następnie medianę z 3 deklaracji. W deklaracjach ITB-EPD 447, 558, 565 i 566 wynik modułu A2 uśredniony dla wyrobów objętych deklaracją wynosi po zaokrągleniu od 44 do 55 kg CO₂e/m³. W deklaracji Kruszbet podano łączny wynik A1–A3.",
       "cement_basis": "brutto",
       "basis_note": "Deklaracja Kruszbet nie określa wariantu dla A1–A3; zgodnie z regułą poLCA zaliczono ją do wariantu brutto.",
+      "independent_comparison": [
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "association",
+          "dataset_name": "Beton C25/30",
+          "data_provider": "InformationsZentrum Beton, DE 2023",
+          "uuid": "8347f9a7-f4ec-4a36-a266-a0281f5fd16d",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/8347f9a7-f4ec-4a36-a266-a0281f5fd16d?format=html",
+          "declared_result": "1 m³: 181,0 kg CO₂e",
+          "gwp_total_kg_co2e": 181.0,
+          "difference_pct": -16,
+          "note": "",
+          "retrieved_at": "2026-12-07"
+        },
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "generic",
+          "dataset_name": "Transportbeton C25/30",
+          "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+          "uuid": "a71e60a5-b64b-4715-ae8a-c8c8819149d2",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/a71e60a5-b64b-4715-ae8a-c8c8819149d2?format=html",
+          "declared_result": "1 m³: 221,66 kg CO₂e",
+          "gwp_total_kg_co2e": 221.7,
+          "difference_pct": 2,
+          "note": "",
+          "retrieved_at": "2026-12-07"
+        }
+      ],
       "value": 216.5,
       "cpr_family_ids": [
         26
@@ -2578,6 +2621,34 @@
       "methodology_note": "Medianę obliczono z wyników w wariancie brutto. Każda deklaracja ma jednakową wagę. Dla klasy C30/37 obliczono średnią arytmetyczną wyników w każdej deklaracji, a następnie medianę z 4 deklaracji. W deklaracjach ITB-EPD 447, 558, 565 i 566 wynik modułu A2 uśredniony dla wyrobów objętych deklaracją wynosi po zaokrągleniu od 44 do 55 kg CO₂e/m³. W deklaracji Kruszbet podano łączny wynik A1–A3.",
       "cement_basis": "brutto",
       "basis_note": "Deklaracja Kruszbet nie określa wariantu dla A1–A3; zgodnie z regułą poLCA zaliczono ją do wariantu brutto.",
+      "independent_comparison": [
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "association",
+          "dataset_name": "Beton C30/37",
+          "data_provider": "InformationsZentrum Beton, DE 2023",
+          "uuid": "b3fb0ba9-2376-49bf-b21a-7f7a5cd97233",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/b3fb0ba9-2376-49bf-b21a-7f7a5cd97233?format=html",
+          "declared_result": "1 m³: 196,0 kg CO₂e",
+          "gwp_total_kg_co2e": 196.0,
+          "difference_pct": -7,
+          "note": "",
+          "retrieved_at": "2026-12-07"
+        },
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "generic",
+          "dataset_name": "Transportbeton C30/37",
+          "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+          "uuid": "d6f982e3-beda-49f0-a298-694fcbf3ba38",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/d6f982e3-beda-49f0-a298-694fcbf3ba38?format=html",
+          "declared_result": "1 m³: 257,69 kg CO₂e",
+          "gwp_total_kg_co2e": 257.7,
+          "difference_pct": 22,
+          "note": "",
+          "retrieved_at": "2026-12-07"
+        }
+      ],
       "value": 210.875,
       "cpr_family_ids": [
         26
@@ -2687,6 +2758,21 @@
       "limitations": "Trzy z pięciu deklaracji dotyczą wyrobów jednego producenta. Mediana nie uwzględnia wielkości produkcji ani klasy kleju według EN 12004.",
       "publication_year": 2026,
       "methodology_note": "Wskaźnik jest środkowym wynikiem w uporządkowanym zbiorze pięciu deklaracji. Deklarację grupową Greinplast, obejmującą 11 wyrobów, reprezentuje mediana wyników tych wyrobów (476 kg CO₂e/t). Mediana wyników 15 pojedynczych wyrobów również wynosi 396 kg CO₂e/t.",
+      "independent_comparison": [
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "generic",
+          "dataset_name": "Fliesenkleber (klej do płytek)",
+          "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+          "uuid": "8a115164-6717-4aec-84b1-f79b0b1a947b",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/8a115164-6717-4aec-84b1-f79b0b1a947b?format=html",
+          "declared_result": "1 kg: 0,358 kg CO₂e",
+          "gwp_total_kg_co2e": 358,
+          "difference_pct": -10,
+          "note": "",
+          "retrieved_at": "2026-12-07"
+        }
+      ],
       "value": 396,
       "cpr_family_ids": [
         25
@@ -2775,6 +2861,34 @@
       "limitations": "Dwie z trzech deklaracji dotyczą jednego zakładu. Deklaracja Polskiego Stowarzyszenia Producentów Styropianu podaje średnią ważoną wyników wybranych członków stowarzyszenia. Wynik na 1 m³ zależy od gęstości płyty.",
       "publication_year": 2026,
       "methodology_note": "Wskaźnik jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji. Wszystkie deklaracje podają wynik na 1 m³, dlatego wyników nie przeliczano.",
+      "independent_comparison": [
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "association",
+          "dataset_name": "EPS-Hartschaum, 15 kg/m³",
+          "data_provider": "IVH (niemieckie stowarzyszenie producentów EPS), DE 2022",
+          "uuid": "205b761d-e344-49c3-a3a9-bb1bfd59b916",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/205b761d-e344-49c3-a3a9-bb1bfd59b916?format=html",
+          "declared_result": "1 m³: 46,99 kg CO₂e",
+          "gwp_total_kg_co2e": 47.0,
+          "difference_pct": -9,
+          "note": "",
+          "retrieved_at": "2026-12-07"
+        },
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "association",
+          "dataset_name": "EPS-Hartschaum, 20 kg/m³",
+          "data_provider": "IVH, DE 2022",
+          "uuid": "757297f1-9325-4df4-af51-96510be76bf3",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/757297f1-9325-4df4-af51-96510be76bf3?format=html",
+          "declared_result": "1 m³: 59,81 kg CO₂e",
+          "gwp_total_kg_co2e": 59.8,
+          "difference_pct": 16,
+          "note": "Wynik na 1 m³ zależy głównie od gęstości płyty.",
+          "retrieved_at": "2026-12-07"
+        }
+      ],
       "value": 51.7,
       "cpr_family_ids": [
         4
@@ -2873,6 +2987,7 @@
       "limitations": "Dane zastępcze spoza Polski: energia i transport odpowiadają średniej europejskiej. Trzech deklaracji polskich producentów nie użyto do wyznaczenia wartości. W deklaracjach ITB nr 589/2024 i 621/2024 wynik GWP-total nie jest równy sumie składowych, a deklaracja EPD-IES-0027429 podaje sprzeczne informacje o zakładzie.",
       "publication_year": 2026,
       "methodology_note": "Nie ma trzech spójnych deklaracji okien z PVC z zakładów w Polsce. Wartość pochodzi z europejskiej deklaracji branżowej zweryfikowanej w programie IBU. Deklaracje polskich producentów podano do porównania.",
+      "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
       "value": 96.3,
       "cpr_family_ids": [
         2
@@ -2981,6 +3096,22 @@
       "limitations": "Dane zastępcze z zakładów w Niemczech. Wyniki polskich deklaracji w przeliczeniu na 1 kg różnią się ponad trzykrotnie; zależą od rodzaju wełny, technologii topienia i źródła energii elektrycznej. W deklaracji Holcim tabela wyników nie podaje sumy A1–A3; wartość obliczono jako sumę modułów A1, A2 i A3.",
       "publication_year": 2026,
       "methodology_note": "Wynik na 1 m³ podzielono przez deklarowaną gęstość. Wyniki deklaracji polskich zakładów przeliczono w ten sam sposób: wynik na 1 m² podzielono przez masę 1 m² podaną w deklaracji, a wynik na 1 m³ przez gęstość.",
+      "independent_comparison": [
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "generic",
+          "dataset_name": "Mineralwolle (Fassaden-Dämmung)",
+          "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+          "uuid": "50d421e2-3a7b-4659-92a4-f20d6a52fcf0",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/50d421e2-3a7b-4659-92a4-f20d6a52fcf0?format=html",
+          "declared_result": "1 m³ (46,25 kg): 66,97 kg CO₂e",
+          "gwp_total_kg_co2e": 1.448,
+          "difference_pct": 20,
+          "note": "Przeliczenie na 1 kg na podstawie gęstości podanej w zbiorze.",
+          "retrieved_at": "2026-12-07"
+        }
+      ],
+      "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
       "value": 1.21,
       "cpr_family_ids": [
         4
@@ -3078,6 +3209,22 @@
       "limitations": "Żadna z deklaracji nie podaje wyniku dla huty w Polsce; wszystkie podają średnie z hut w kilku krajach Europy. Wartość nie dotyczy szkła powlekanego, hartowanego ani warstwowego.",
       "publication_year": 2026,
       "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze czterech deklaracji, zaokrągloną do 1 kg CO₂e/t. Wyniki podane na 1 m² przeliczono na 1 t według masy podanej w deklaracjach: 10 kg/m² dla szkła o grubości 4 mm, a w deklaracji Pilkington 2,5 kg/m² dla szkła o grubości 1 mm.",
+      "independent_comparison": [
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "association",
+          "dataset_name": "Floatglas",
+          "data_provider": "Bundesverband Flachglas, Europa 2024 (EF 3.0)",
+          "uuid": "e94dbfcc-56f2-4e55-8e0e-c2e8a2b576ae",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/e94dbfcc-56f2-4e55-8e0e-c2e8a2b576ae?format=html",
+          "declared_result": "1 m² o grubości 1 mm (2,5 kg): 3,06 kg CO₂e",
+          "gwp_total_kg_co2e": 1224,
+          "difference_pct": 26,
+          "note": "Przeliczenie na 1 t na podstawie masy podanej w zbiorze.",
+          "retrieved_at": "2026-12-07"
+        }
+      ],
+      "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
       "value": 974,
       "cpr_family_ids": [
         30
@@ -3187,6 +3334,21 @@
       "limitations": "Deklaracje pochodzą od dwóch producentów. Trzy deklaracje dotyczą zakładu w Błoniu. Deklaracja Izobud podaje średnią dla grupy 26 pap. Deklaracji ITB-EPD nr 602/2024 (Nexler) nie uwzględniono w medianie, ponieważ wynik GWP-total nie jest w niej równy sumie składowych. Wartość nie dotyczy pap podkładowych.",
       "publication_year": 2026,
       "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze czterech deklaracji. Wszystkie deklaracje podają wynik na 1 m², dlatego wyników nie przeliczano.",
+      "independent_comparison": [
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "generic",
+          "dataset_name": "Bitumenbahnen PYE PV 200 S5",
+          "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+          "uuid": "c984526a-18b5-45c1-a2eb-7b95466e8426",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/c984526a-18b5-45c1-a2eb-7b95466e8426?format=html",
+          "declared_result": "1 m² (5,21 kg): 5,80 kg CO₂e",
+          "gwp_total_kg_co2e": 5.8,
+          "difference_pct": 74,
+          "note": "Masa papy w zbiorze generycznym jest zbliżona do masy pap uwzględnionych w medianie (5,3–5,8 kg/m²). Różnica wynika z ostrożnych założeń przyjętych w zbiorze generycznym.",
+          "retrieved_at": "2026-12-07"
+        }
+      ],
       "value": 3.34,
       "cpr_family_ids": [
         3
@@ -3285,6 +3447,21 @@
       "limitations": "Rozrzut wyników wynika głównie z różnego ujęcia węgla biogenicznego w kartonie i opakowaniach; pochłonięty węgiel biogeniczny obniża GWP-total. Wyniki GWP-fossil, bez węgla biogenicznego, wynoszą od 1,64 do 2,19 kg CO₂e/m². Deklaracja Knauf podaje jeden wynik dla płyt o grubości 9,5, 12,5 i 15 mm. Dwie deklaracje dotyczą zakładu Siniat w Gackach.",
       "publication_year": 2026,
       "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze czterech deklaracji. Wszystkie deklaracje podają wynik na 1 m², dlatego wyników nie przeliczano. Dla deklaracji Knauf wynik obliczono jako sumę wyników modułów A1, A2 i A3.",
+      "independent_comparison": [
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "association",
+          "dataset_name": "Gipsplatte nach DIN EN 520",
+          "data_provider": "Bundesverband der Gipsindustrie, DE 2022",
+          "uuid": "0773f90c-78ef-4727-a966-3b005c1a1469",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/0773f90c-78ef-4727-a966-3b005c1a1469?format=html",
+          "declared_result": "1 m² (12,5 mm, 680 kg/m³): 1,014 kg CO₂e",
+          "gwp_total_kg_co2e": 1.01,
+          "difference_pct": -11,
+          "note": "Porównanie dotyczy płyty o grubości 12,5 mm.",
+          "retrieved_at": "2026-12-07"
+        }
+      ],
       "value": 1.14,
       "cpr_family_ids": [
         7
@@ -3383,6 +3560,34 @@
       "limitations": "Deklaracje Ceramiki Paradyż i Cersanit podają średnie dla kilku grup płytek, w tym płytek ściennych. Deklaracje Tubądzin dotyczą wyłącznie gresu. Wynik na 1 m² zależy od masy powierzchniowej płytki, która rośnie wraz z jej grubością.",
       "publication_year": 2026,
       "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze czterech deklaracji, zaokrągloną do 1 kg CO₂e/t. Wyniki podane na 1 m² przeliczono na 1 t według masy powierzchniowej podanej w deklaracji.",
+      "independent_comparison": [
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "association",
+          "dataset_name": "Keramische Fliesen und Platten",
+          "data_provider": "Bundesverband Keramische Fliesen, DE 2022",
+          "uuid": "3f07b058-0e84-48ca-bffe-9672b0affc71",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/3f07b058-0e84-48ca-bffe-9672b0affc71?format=html",
+          "declared_result": "1 m² (17,97 kg): 9,47 kg CO₂e",
+          "gwp_total_kg_co2e": 527,
+          "difference_pct": -7,
+          "note": "",
+          "retrieved_at": "2026-12-07"
+        },
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "generic",
+          "dataset_name": "Steinzeugfliesen glasiert",
+          "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+          "uuid": "5618689c-57a8-4860-85d3-7403ad5ba201",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/5618689c-57a8-4860-85d3-7403ad5ba201?format=html",
+          "declared_result": "1 m² (20 kg): 19,55 kg CO₂e",
+          "gwp_total_kg_co2e": 977,
+          "difference_pct": 72,
+          "note": "W zbiorze generycznym przyjęto ostrożne założenia dotyczące zużycia energii przy wypalaniu.",
+          "retrieved_at": "2026-12-07"
+        }
+      ],
       "value": 567,
       "cpr_family_ids": [
         19
@@ -3471,6 +3676,22 @@
       "limitations": "Dane zastępcze: deklaracja podaje średnią z zakładów w kilku krajach i nie podaje, jaki udział w tej średniej mają zakłady w Polsce. Deklaracji ITB-EPD nr 460/2023 (Cersanit) nie uwzględniono, ponieważ wynik GWP-total nie jest w niej równy sumie składowych.",
       "publication_year": 2026,
       "methodology_note": "Nie ma trzech spójnych deklaracji ceramiki sanitarnej z zakładów w Polsce. Spośród ważnych deklaracji dotyczących zakładów w Polsce przyjęto deklarację Geberit, ponieważ obejmuje dwa zakłady w Polsce. Wynik na sztukę obliczono jako iloczyn wyniku na 1 kg i masy wyrobu.",
+      "independent_comparison": [
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "generic",
+          "dataset_name": "Sanitärkeramik",
+          "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+          "uuid": "f1974493-0668-4b34-880b-21c3f27345bc",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/f1974493-0668-4b34-880b-21c3f27345bc?format=html",
+          "declared_result": "1 kg: 2,865 kg CO₂e",
+          "gwp_total_kg_co2e": 2.87,
+          "difference_pct": 129,
+          "note": "W zbiorze generycznym przyjęto ostrożne założenia dotyczące zużycia energii przy wypalaniu. Wartość rekordu pochodzi z deklaracji jednego producenta.",
+          "retrieved_at": "2026-12-07"
+        }
+      ],
+      "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
       "value": 1.25,
       "cpr_family_ids": [
         11
@@ -3559,6 +3780,35 @@
       "limitations": "Dane zastępcze: deklaracje wzorcowe podają wynik najmniej korzystnego wyrobu w grupie, dlatego dla typowego wyrobu wartość jest zawyżona. Masy akrylowe mają wyraźnie niższy wynik, a masy hybrydowe wynik zbliżony. Wartości nie należy jednak stosować do mas innych niż silikonowe. Deklaracje są ważne do 30 sierpnia 2027 r.",
       "publication_year": 2026,
       "methodology_note": "Nie ma deklaracji środowiskowych mas uszczelniających z zakładów w Polsce. Wartość jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji wzorcowych dla grup 1, 2 i 3 mas silikonowych. Wszystkie deklaracje podają wynik na 1 kg.",
+      "independent_comparison": [
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "association",
+          "dataset_name": "Silikon-Dichtstoffe, grupa 1",
+          "data_provider": "FEICA (europejskie stowarzyszenie producentów klejów i uszczelniaczy), Europa 2022",
+          "uuid": "ebacaeb0-8fa2-48c9-bba4-bd290f1a681d",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/ebacaeb0-8fa2-48c9-bba4-bd290f1a681d?format=html",
+          "declared_result": "1 kg: 5,305 kg CO₂e",
+          "gwp_total_kg_co2e": 5.31,
+          "difference_pct": -22,
+          "note": "",
+          "retrieved_at": "2026-12-07"
+        },
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "generic",
+          "dataset_name": "Silikon-Dichtmasse",
+          "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+          "uuid": "c5a154b1-c5af-4c43-a1a8-51113f608131",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/c5a154b1-c5af-4c43-a1a8-51113f608131?format=html",
+          "declared_result": "1 kg: 9,548 kg CO₂e",
+          "gwp_total_kg_co2e": 9.55,
+          "difference_pct": 40,
+          "note": "W zbiorze generycznym przyjęto większy udział polimeru niż w uszczelniaczach grupy 1 według FEICA.",
+          "retrieved_at": "2026-12-07"
+        }
+      ],
+      "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
       "value": 6.82,
       "cpr_family_ids": [
         32
@@ -3657,6 +3907,34 @@
       "limitations": "Wyniki różnią się ponad czterokrotnie, głównie z powodu różnego udziału aluminium z recyklingu: w deklaracji Aluprof 78%, w deklaracji Aluron 20%. Deklaracji ITB-EPD nr 605/2024 (Yawal) nie uwzględniono, ponieważ wynik GWP-total różni się w niej od sumy GWP-fossil, GWP-biogenic i GWP-luluc o 16%. Do wyniku ściany z wypełnieniem należy doliczyć wynik szkła.",
       "publication_year": 2026,
       "methodology_note": "Wartość jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji. Wszystkie deklaracje podają wynik na 1 kg systemu bez szkła, dlatego wyników nie przeliczano. Deklaracje nie podają masy profili na 1 m² ściany, więc wartości na 1 m² nie wyznaczono.",
+      "independent_comparison": [
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "generic",
+          "dataset_name": "Pfosten-Riegel-Konstruktion aus Aluminium",
+          "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+          "uuid": "f18ac191-cfcc-4068-a6c5-38ba25442d9b",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/f18ac191-cfcc-4068-a6c5-38ba25442d9b?format=html",
+          "declared_result": "1 m (5,7 kg): 56,11 kg CO₂e",
+          "gwp_total_kg_co2e": 9.84,
+          "difference_pct": 28,
+          "note": "Zbiór obejmuje sam profil aluminiowy.",
+          "retrieved_at": "2026-12-07"
+        },
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "association",
+          "dataset_name": "Vorhangfassade Aluminium",
+          "data_provider": "VFF (niemieckie stowarzyszenie producentów okien i fasad), Europa 2025",
+          "uuid": "740f5a3b-614d-42a3-a44e-ee9601ed6592",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/740f5a3b-614d-42a3-a44e-ee9601ed6592?format=html",
+          "declared_result": "1 m² (71,04 kg): 235,93 kg CO₂e",
+          "gwp_total_kg_co2e": 3.32,
+          "difference_pct": -57,
+          "note": "Zbiór obejmuje 1 m² ściany razem ze szkłem, którego wskaźnik na kilogram jest niższy niż wskaźnik aluminium.",
+          "retrieved_at": "2026-12-07"
+        }
+      ],
       "value": 7.66,
       "cpr_family_ids": [
         9
@@ -3835,6 +4113,21 @@
       "limitations": "Wszystkie deklaracje pochodzą od jednego producenta i z jednego zakładu. Wyniki tworzą dwie grupy: płyty Krios+ i płyty dB41 mają 0,63–0,70 kg CO₂e/kg, a pozostałe płyty Tropic 360 – 0,94–1,02 kg CO₂e/kg. Mediana jest najwyższym wynikiem niższej grupy. Ujemny GWP-biogenic w A1–A3 wynika głównie z węgla biogenicznego w drewnianych i tekturowych opakowaniach. Wynik płyty z wełny mineralnej z zakładu Knauf we Francji jest w przeliczeniu na 1 kg ponad trzykrotnie wyższy od mediany.",
       "publication_year": 2026,
       "methodology_note": "Wartość jest środkowym wynikiem w uporządkowanym zbiorze jedenastu deklaracji. Wyniki podane na 1 m² przeliczono na 1 kg według masy powierzchniowej podanej w deklaracji.",
+      "independent_comparison": [
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "generic",
+          "dataset_name": "Mineralfaser-Deckenplatten, 15 mm",
+          "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+          "uuid": "4160dc95-17a6-49c0-9a56-66d062c5c632",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/4160dc95-17a6-49c0-9a56-66d062c5c632?format=html",
+          "declared_result": "1 m² (2,4 kg): 3,636 kg CO₂e",
+          "gwp_total_kg_co2e": 1.52,
+          "difference_pct": 117,
+          "note": "Zbiór dotyczy płyt z włókien mineralnych formowanych na mokro ze spoiwem, a więc wyrobów wytwarzanych inną technologią niż płyty z wełny kamiennej.",
+          "retrieved_at": "2026-12-07"
+        }
+      ],
       "value": 0.697,
       "cpr_family_ids": [
         21
@@ -3973,6 +4266,7 @@
       "limitations": "Wartość wyznaczono na podstawie deklaracji zakładów spoza Polski. Część z nich korzysta z energii ze źródeł odnawialnych, dlatego wartość może być niższa niż dla geowłóknin wytwarzanych w Polsce. Deklaracji EPD-IES-0009702 (Viganò Pavitex) nie uwzględniono, ponieważ wynik GWP-total różni się w niej od sumy GWP-fossil, GWP-biogenic i GWP-luluc o 3,8%. Wartość nie dotyczy geosiatek ani geomembran.",
       "publication_year": 2026,
       "methodology_note": "W dniu opracowania nie były dostępne ważne deklaracje środowiskowe geowłóknin z zakładów w Polsce. Wartość jest środkowym wynikiem w uporządkowanym zbiorze pięciu deklaracji. Wyniki podane na 1 m² przeliczono na 1 kg według gramatury podanej w deklaracji.",
+      "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
       "value": 2.43,
       "cpr_family_ids": [
         8
@@ -4091,6 +4385,34 @@
       "limitations": "Deklaracje pochodzą od dwóch producentów. Mediana czterech deklaracji rur z PP również wynosi 2,41 kg CO₂e/kg. Deklaracje nie podają masy 1 m rury, dlatego wartości na 1 m nie wyznaczono. Wartość nie dotyczy studzienek ani komór. Deklaracje ITB-EPD nr 803/2025 i 805/2025 obejmują łącznie rury i kształtki.",
       "publication_year": 2026,
       "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze sześciu deklaracji. Wszystkie deklaracje podają wynik na 1 kg. Dla deklaracji wydanych przez Łukasiewicz-ICiMB wynik A1–A3 obliczono jako sumę wyników modułów A1, A2 i A3.",
+      "independent_comparison": [
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "generic",
+          "dataset_name": "Abwasserrohr PP",
+          "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+          "uuid": "8f523337-8c99-4532-af0e-a1a9d3037a57",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/8f523337-8c99-4532-af0e-a1a9d3037a57?format=html",
+          "declared_result": "1 kg: 2,799 kg CO₂e",
+          "gwp_total_kg_co2e": 2.8,
+          "difference_pct": 16,
+          "note": "",
+          "retrieved_at": "2026-12-07"
+        },
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "generic",
+          "dataset_name": "Abwasserrohr PVC",
+          "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+          "uuid": "d3f0a22a-a93b-471b-ae73-67e8646d2f7d",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/d3f0a22a-a93b-471b-ae73-67e8646d2f7d?format=html",
+          "declared_result": "1 kg: 2,760 kg CO₂e",
+          "gwp_total_kg_co2e": 2.76,
+          "difference_pct": 15,
+          "note": "",
+          "retrieved_at": "2026-12-07"
+        }
+      ],
       "value": 2.41,
       "cpr_family_ids": [
         18
@@ -4198,6 +4520,22 @@
       "limitations": "Dane zastępcze: trzy z czterech deklaracji dotyczą zakładów spoza Polski. Wynik deklaracji Purmo z zakładu w Rybniku (2,80 kg CO₂e/kg) różni się od mediany o mniej niż 1%. Deklaracje nie podają wyniku na sztukę ani na 1 kW mocy cieplnej.",
       "publication_year": 2026,
       "methodology_note": "Dla zakładów w Polsce dostępna jest jedna deklaracja stalowych grzejników płytowych, dlatego wartość wyznaczono jako medianę deklaracji czterech producentów, po jednej deklaracji na producenta. Stelrad opublikował siedem deklaracji dla różnych odmian grzejników; przyjęto deklarację, której wynik jest równy medianie tych siedmiu wyników. Wszystkie deklaracje podają wynik na 1 kg.",
+      "independent_comparison": [
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "generic",
+          "dataset_name": "Heizkörper",
+          "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+          "uuid": "9b6db56a-bf13-4f56-a0aa-44c3119502e1",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/9b6db56a-bf13-4f56-a0aa-44c3119502e1?format=html",
+          "declared_result": "1 kg: 4,445 kg CO₂e",
+          "gwp_total_kg_co2e": 4.44,
+          "difference_pct": 58,
+          "note": "W zbiorze generycznym przyjęto stal wytapianą w wielkim piecu przy małym udziale złomu.",
+          "retrieved_at": "2026-12-07"
+        }
+      ],
+      "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
       "value": 2.82,
       "cpr_family_ids": [
         27
@@ -4335,6 +4673,7 @@
       "limitations": "Wartość wyznaczono na podstawie deklaracji zakładów spoza Polski. Przy zasilaniu zakładu energią elektryczną z polskiej sieci wynik modułu A3 może być wyższy. Wynik zależy od udziału napędu w masie klapy. Wartość nie dotyczy czujek, tryskaczy, hydrantów ani kurtyn dymowych.",
       "publication_year": 2026,
       "methodology_note": "W dniu opracowania nie były dostępne deklaracje środowiskowe klap przeciwpożarowych z zakładów w Polsce. Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze sześciu deklaracji. Wyniki deklarowane na sztukę przeliczono na 1 kg na podstawie masy klapy podanej w deklaracji.",
+      "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
       "value": 3.96,
       "cpr_family_ids": [
         10
@@ -4433,6 +4772,21 @@
       "limitations": "Deklaracje pochodzą od jednego producenta. Wynik zależy głównie od udziału i pochodzenia miedzi. W deklaracjach NKT z 2026 r. dla kabli bezhalogenowych przyjęto dla miedzi wskaźnik z deklaracji dostawcy walcówki; wyniki wynoszą w nich od 2,0 do 2,4 kg CO₂e/kg kabla. Wartość 5,90 kg CO₂e/kg dotyczy kabli, dla których dostawca nie wykazał miedzi o obniżonym śladzie węglowym. Wartość nie dotyczy kabli z żyłami aluminiowymi ani kabli światłowodowych.",
       "publication_year": 2026,
       "methodology_note": "Wartość jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji. Deklaracje podają wynik na 1 m kabla; wyniki przeliczono na 1 kg na podstawie masy kabla podanej w deklaracji (0,70–0,74 kg/m). Dla kabla 5×10 mm² wyniki na 1 m wynoszą od 4,22 do 4,31 kg CO₂e/m.",
+      "independent_comparison": [
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "generic",
+          "dataset_name": "Kabel, 3-adrig",
+          "data_provider": "Sphera dla BMWSB, DE 2024",
+          "uuid": "d917dbf2-7d19-4916-93de-769b87260098",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/d917dbf2-7d19-4916-93de-769b87260098?format=html",
+          "declared_result": "1 m (0,121 kg): 0,462 kg CO₂e",
+          "gwp_total_kg_co2e": 3.82,
+          "difference_pct": -35,
+          "note": "Wynik na 1 kg zależy głównie od udziału miedzi w masie przewodu.",
+          "retrieved_at": "2026-12-07"
+        }
+      ],
       "value": 5.9,
       "cpr_family_ids": [
         31
@@ -4541,6 +4895,21 @@
       "limitations": "Deklaracje pochodzą od dwóch producentów. Wartość nie dotyczy łączników ze stali nierdzewnej, łączników z elementami z tworzywa sztucznego ani kotew chemicznych. Wyniki deklaracji tych wyrobów są wyższe (3,0–5,4 kg CO₂e/kg). Deklaracji ITB-EPD nr 661/2024 (zestawy śrub HV) i ITB-EPD nr 651/2024 (gwoździe) nie uwzględniono, ponieważ wynik GWP-total różni się w nich od sumy GWP-fossil, GWP-biogenic i GWP-luluc o ponad 2,5%.",
       "publication_year": 2026,
       "methodology_note": "Wartość jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji. Wszystkie deklaracje podają wynik na 1 kg. Dla deklaracji wydanych przez Łukasiewicz-ICiMB wynik A1–A3 obliczono jako sumę wyników modułów A1, A2 i A3.",
+      "independent_comparison": [
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "generic",
+          "dataset_name": "Befestigungsmittel, Schrauben verzinkt",
+          "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+          "uuid": "889e2819-01be-4aa4-b7d3-d19e01e75c02",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/889e2819-01be-4aa4-b7d3-d19e01e75c02?format=html",
+          "declared_result": "1 kg: 3,461 kg CO₂e",
+          "gwp_total_kg_co2e": 3.46,
+          "difference_pct": 42,
+          "note": "W zbiorze generycznym przyjęto stal wytapianą w wielkim piecu przy małym udziale złomu.",
+          "retrieved_at": "2026-12-07"
+        }
+      ],
       "value": 2.43,
       "cpr_family_ids": [
         33
@@ -4628,6 +4997,7 @@
       "limitations": "Dane zastępcze: deklaracje dotyczą zakładów spoza Polski. Deklaracja Eltel dotyczy wyłącznie drabin. Deklaracje Piristeel i CW Lundberg podają średni wynik dla grupy wyrobów bezpieczeństwa dachowego o zbliżonym składzie materiałowym, w tym drabin, ław kominiarskich i płotków przeciwśniegowych. Wartość nie dotyczy drabin aluminiowych ani schodów strychowych.",
       "publication_year": 2026,
       "methodology_note": "W dniu opracowania nie były dostępne deklaracje środowiskowe drabin mocowanych na stałe z zakładów w Polsce. Przyjęto jedną deklarację na producenta. Wynik deklaracji Eltel, podany na sztukę, przeliczono na 1 kg na podstawie średniej masy drabiny 21,1 kg.",
+      "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
       "value": 2.89,
       "cpr_family_ids": [
         36
@@ -4716,9 +5086,165 @@
       "limitations": "Deklaracje pochodzą od dwóch producentów. Masa 1 m barier wynosi, zależnie od systemu, od ok. 11 do 110 kg, dlatego wynik na 1 m należy wyznaczać na podstawie masy 1 m stosowanego systemu. Do wyznaczenia wartości nie użyto wyniku, który deklaracja Stalprodukt podaje dla wariantu ze stalą o obniżonym śladzie węglowym (1,10 kg CO₂e/kg). Wartość nie dotyczy ekranów akustycznych ani oznakowania dróg.",
       "publication_year": 2026,
       "methodology_note": "Wartość jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji. Wszystkie deklaracje podają wynik na 1 kg. Przy średniej masie systemu 29 kg/m, podanej w deklaracjach Saferoad, wartość odpowiada 63 kg CO₂e/m bariery; masa 1 m barier pozostałego producenta może być inna.",
+      "independent_comparison": [
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "generic",
+          "dataset_name": "Stahlprofil verzinkt (wielki piec)",
+          "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+          "uuid": "755a481d-a74b-4ba0-b417-cc26767b2d50",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/755a481d-a74b-4ba0-b417-cc26767b2d50?format=html",
+          "declared_result": "1 kg: 2,922 kg CO₂e",
+          "gwp_total_kg_co2e": 2.92,
+          "difference_pct": 34,
+          "note": "Zbiór dotyczy stali wytapianej w wielkim piecu.",
+          "retrieved_at": "2026-12-07"
+        },
+        {
+          "source": "ÖKOBAUDAT",
+          "type": "association",
+          "dataset_name": "Feuerverzinkte Baustahlprofile",
+          "data_provider": "Institut Feuerverzinken, Europa 2024",
+          "uuid": "0f0618af-76f4-4f79-bb83-bd4577b5c17b",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/0f0618af-76f4-4f79-bb83-bd4577b5c17b?format=html",
+          "declared_result": "1 t: 788,8 kg CO₂e",
+          "gwp_total_kg_co2e": 0.789,
+          "difference_pct": -64,
+          "note": "Średnia europejska z dużym udziałem stali wytapianej ze złomu w piecu elektrycznym.",
+          "retrieved_at": "2026-12-07"
+        }
+      ],
       "value": 2.18,
       "cpr_family_ids": [
         12
+      ],
+      "cpr_related": [],
+      "cpr_scope_note": null
+    },
+    {
+      "id": "POLCA-PRECAST-CONCRETE-WALL-DE-GENERIC-2026",
+      "title": "Prefabrykowane ściany betonowe — zbiór generyczny ÖKOBAUDAT (dane zastępcze)",
+      "kind": "dataset",
+      "category_id": "materialy",
+      "category_label": "Materiały",
+      "year": 2026,
+      "year_type": "publication",
+      "status_id": "reference",
+      "status_label": "Wartość referencyjna",
+      "description": "Wynik A1–A3 zbioru generycznego dla 1 m² prefabrykowanej ściany betonowej o grubości 12 cm, wyznaczony według EN 15804+A2 dla warunków produkcji w Niemczech. Moduł D nie jest uwzględniony. W tej samej bazie wynik dla stropu prefabrykowanego o grubości 20 cm wynosi 85,07 kg CO₂e/m², a dla biegu schodów prefabrykowanych 260,6 kg CO₂e/szt.",
+      "href": "/dane/polca-precast-concrete-wall-de-generic-2026.html",
+      "unit": "kg CO₂e/m²",
+      "boundary": "A1–A3",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "source_name": "ÖKOBAUDAT, zbiór generyczny „Betonfertigteil Wand, Dicke 12cm”, wersja 20.26.070 (Sphera dla BMWSB)",
+      "source_url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/97b971c7-8d43-4650-bfd6-75fdcf9a2101?format=html",
+      "formats": [
+        "JSON"
+      ],
+      "downloads": [
+        {
+          "label": "Rekord z metryką — JSON",
+          "format": "JSON",
+          "href": "/data/portal-records/POLCA-PRECAST-CONCRETE-WALL-DE-GENERIC-2026.json"
+        }
+      ],
+      "methodology_href": "/wyroby/34.html",
+      "related_ids": [],
+      "keywords": [
+        "POLCA-PRECAST-CONCRETE-WALL-DE-GENERIC-2026",
+        "prefabrykaty betonowe",
+        "ściana prefabrykowana",
+        "elementy prefabrykowane",
+        "ÖKOBAUDAT",
+        "dane zastępcze",
+        "ślad węglowy",
+        "wpływ na klimat",
+        "wyrób",
+        "produkt"
+      ],
+      "record_type": "indicator_value",
+      "geography": "DE",
+      "reference_unit": "m²",
+      "source_record_href": "/data/datasets/POLCA-PRECAST-CONCRETE-WALL-DE-GENERIC-2026.json",
+      "source_trace": [
+        {
+          "name": "ÖKOBAUDAT 97b971c7-8d43-4650-bfd6-75fdcf9a2101",
+          "type": "public_database",
+          "role": "Źródło wartości rekordu.",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/97b971c7-8d43-4650-bfd6-75fdcf9a2101?format=html"
+        }
+      ],
+      "limitations": "Wartość dotyczy wyłącznie prefabrykatów betonowych. Nie dotyczy drewnianych elementów szkieletowych, modułów przestrzennych ani zestawów budowlanych. Wynik zależy głównie od klasy betonu, rodzaju cementu i ilości stali zbrojeniowej.",
+      "publication_year": 2026,
+      "methodology_note": "W dniu opracowania nie znaleziono deklaracji środowiskowych prefabrykatów betonowych opracowanych przez stowarzyszenia branżowe ani zestawu deklaracji kilku niezależnych producentów. Przyjęto zbiór generyczny z publicznej bazy niemieckiego ministerstwa budownictwa.",
+      "data_transfer": "Zbiór generyczny opracowany dla warunków produkcji w Niemczech i przyjęty dla Polski bez przeliczenia na polski miks energii elektrycznej.",
+      "value": 36.56,
+      "cpr_family_ids": [
+        34
+      ],
+      "cpr_related": [],
+      "cpr_scope_note": null
+    },
+    {
+      "id": "POLCA-FIRE-GYPSUM-BOARD-DE-GENERIC-2026",
+      "title": "Płyty gipsowo-kartonowe ogniochronne — zbiór generyczny ÖKOBAUDAT (dane zastępcze)",
+      "kind": "dataset",
+      "category_id": "materialy",
+      "category_label": "Materiały",
+      "year": 2026,
+      "year_type": "publication",
+      "status_id": "reference",
+      "status_label": "Wartość referencyjna",
+      "description": "Wynik A1–A3 zbioru generycznego dla 1 m² płyty gipsowo-kartonowej ogniochronnej o grubości 12,5 mm, wyznaczony według EN 15804+A2 dla warunków produkcji w Niemczech. Moduł D nie jest uwzględniony.",
+      "href": "/dane/polca-fire-gypsum-board-de-generic-2026.html",
+      "unit": "kg CO₂e/m²",
+      "boundary": "A1–A3",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "source_name": "ÖKOBAUDAT, zbiór generyczny „Gipsbauplatte (Feuerschutz; 12,5mm)”, wersja 20.26.070 (Sphera dla BMWSB)",
+      "source_url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/46c055f0-84a2-423b-ae82-5264886e51ad?format=html",
+      "formats": [
+        "JSON"
+      ],
+      "downloads": [
+        {
+          "label": "Rekord z metryką — JSON",
+          "format": "JSON",
+          "href": "/data/portal-records/POLCA-FIRE-GYPSUM-BOARD-DE-GENERIC-2026.json"
+        }
+      ],
+      "methodology_href": "/wyroby/35.html",
+      "related_ids": [],
+      "keywords": [
+        "POLCA-FIRE-GYPSUM-BOARD-DE-GENERIC-2026",
+        "płyta ogniochronna",
+        "płyta gipsowo-kartonowa ogniochronna",
+        "ochrona przeciwpożarowa",
+        "ÖKOBAUDAT",
+        "dane zastępcze",
+        "ślad węglowy",
+        "wpływ na klimat",
+        "wyrób",
+        "produkt"
+      ],
+      "record_type": "indicator_value",
+      "geography": "DE",
+      "reference_unit": "m²",
+      "source_record_href": "/data/datasets/POLCA-FIRE-GYPSUM-BOARD-DE-GENERIC-2026.json",
+      "source_trace": [
+        {
+          "name": "ÖKOBAUDAT 46c055f0-84a2-423b-ae82-5264886e51ad",
+          "type": "public_database",
+          "role": "Źródło wartości rekordu.",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/46c055f0-84a2-423b-ae82-5264886e51ad?format=html"
+        }
+      ],
+      "limitations": "Wartość nie dotyczy płyt krzemianowo-wapniowych, farb pęczniejących, mas i kołnierzy ogniochronnych ani klap przeciwpożarowych.",
+      "publication_year": 2026,
+      "methodology_note": "Dla płyt krzemianowo-wapniowych, farb pęczniejących i mas uszczelniających są dostępne wyłącznie deklaracje pojedynczych producentów. Wartość rodziny podano tylko dla płyt gipsowo-kartonowych ogniochronnych, dla których istnieje zbiór generyczny w publicznej bazie niemieckiego ministerstwa budownictwa.",
+      "data_transfer": "Zbiór generyczny opracowany dla warunków produkcji w Niemczech i przyjęty dla Polski bez przeliczenia na polski miks energii elektrycznej.",
+      "value": 1.708,
+      "cpr_family_ids": [
+        35
       ],
       "cpr_related": [],
       "cpr_scope_note": null

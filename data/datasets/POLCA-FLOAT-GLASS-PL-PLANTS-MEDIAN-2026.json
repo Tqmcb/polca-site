@@ -57,6 +57,22 @@
       "internal_report",
       "epd_preparation"
     ],
+    "independent_comparison": [
+      {
+        "source": "ÖKOBAUDAT",
+        "type": "association",
+        "dataset_name": "Floatglas",
+        "data_provider": "Bundesverband Flachglas, Europa 2024 (EF 3.0)",
+        "uuid": "e94dbfcc-56f2-4e55-8e0e-c2e8a2b576ae",
+        "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/e94dbfcc-56f2-4e55-8e0e-c2e8a2b576ae?format=html",
+        "declared_result": "1 m² o grubości 1 mm (2,5 kg): 3,06 kg CO₂e",
+        "gwp_total_kg_co2e": 1224,
+        "difference_pct": 26,
+        "note": "Przeliczenie na 1 t na podstawie masy podanej w zbiorze.",
+        "retrieved_at": "2026-12-07"
+      }
+    ],
+    "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
     "source_trace": [
       {
         "name": "S-P-08816",

@@ -81,6 +81,7 @@
     "limitations": "Dane zastępcze: deklaracje dotyczą zakładów spoza Polski. Deklaracja Eltel dotyczy wyłącznie drabin. Deklaracje Piristeel i CW Lundberg podają średni wynik dla grupy wyrobów bezpieczeństwa dachowego o zbliżonym składzie materiałowym, w tym drabin, ław kominiarskich i płotków przeciwśniegowych. Wartość nie dotyczy drabin aluminiowych ani schodów strychowych.",
     "publication_year": 2026,
     "methodology_note": "W dniu opracowania nie były dostępne deklaracje środowiskowe drabin mocowanych na stałe z zakładów w Polsce. Przyjęto jedną deklarację na producenta. Wynik deklaracji Eltel, podany na sztukę, przeliczono na 1 kg na podstawie średniej masy drabiny 21,1 kg.",
+    "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
     "value": 2.89,
     "cpr_family_ids": [
       36

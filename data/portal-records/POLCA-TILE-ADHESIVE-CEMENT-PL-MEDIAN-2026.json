@@ -103,6 +103,21 @@
     "limitations": "Trzy z pięciu deklaracji dotyczą wyrobów jednego producenta. Mediana nie uwzględnia wielkości produkcji ani klasy kleju według EN 12004.",
     "publication_year": 2026,
     "methodology_note": "Wskaźnik jest środkowym wynikiem w uporządkowanym zbiorze pięciu deklaracji. Deklarację grupową Greinplast, obejmującą 11 wyrobów, reprezentuje mediana wyników tych wyrobów (476 kg CO₂e/t). Mediana wyników 15 pojedynczych wyrobów również wynosi 396 kg CO₂e/t.",
+    "independent_comparison": [
+      {
+        "source": "ÖKOBAUDAT",
+        "type": "generic",
+        "dataset_name": "Fliesenkleber (klej do płytek)",
+        "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+        "uuid": "8a115164-6717-4aec-84b1-f79b0b1a947b",
+        "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/8a115164-6717-4aec-84b1-f79b0b1a947b?format=html",
+        "declared_result": "1 kg: 0,358 kg CO₂e",
+        "gwp_total_kg_co2e": 358,
+        "difference_pct": -10,
+        "note": "",
+        "retrieved_at": "2026-12-07"
+      }
+    ],
     "value": 396,
     "cpr_family_ids": [
       25

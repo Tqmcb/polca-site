@@ -57,6 +57,22 @@
       "internal_report",
       "epd_preparation"
     ],
+    "independent_comparison": [
+      {
+        "source": "ÖKOBAUDAT",
+        "type": "generic",
+        "dataset_name": "Heizkörper",
+        "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+        "uuid": "9b6db56a-bf13-4f56-a0aa-44c3119502e1",
+        "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/9b6db56a-bf13-4f56-a0aa-44c3119502e1?format=html",
+        "declared_result": "1 kg: 4,445 kg CO₂e",
+        "gwp_total_kg_co2e": 4.44,
+        "difference_pct": 58,
+        "note": "W zbiorze generycznym przyjęto stal wytapianą w wielkim piecu przy małym udziale złomu.",
+        "retrieved_at": "2026-12-07"
+      }
+    ],
+    "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
     "source_trace": [
       {
         "name": "HUB-1251",

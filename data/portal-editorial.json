@@ -1221,6 +1221,44 @@
         "mediana"
       ],
       "include_source_trace": true
+    },
+    "POLCA-PRECAST-CONCRETE-WALL-DE-GENERIC-2026": {
+      "title": "Prefabrykowane ściany betonowe — zbiór generyczny ÖKOBAUDAT (dane zastępcze)",
+      "category_id": "materialy",
+      "year_type": "publication",
+      "status_id": "reference",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "boundary": "A1–A3",
+      "description": "Wynik A1–A3 zbioru generycznego dla 1 m² prefabrykowanej ściany betonowej o grubości 12 cm, wyznaczony według EN 15804+A2 dla warunków produkcji w Niemczech. Moduł D nie jest uwzględniony. W tej samej bazie wynik dla stropu prefabrykowanego o grubości 20 cm wynosi 85,07 kg CO₂e/m², a dla biegu schodów prefabrykowanych 260,6 kg CO₂e/szt.",
+      "methodology_href": "/wyroby/34.html",
+      "keywords": [
+        "POLCA-PRECAST-CONCRETE-WALL-DE-GENERIC-2026",
+        "prefabrykaty betonowe",
+        "ściana prefabrykowana",
+        "elementy prefabrykowane",
+        "ÖKOBAUDAT",
+        "dane zastępcze"
+      ],
+      "include_source_trace": true
+    },
+    "POLCA-FIRE-GYPSUM-BOARD-DE-GENERIC-2026": {
+      "title": "Płyty gipsowo-kartonowe ogniochronne — zbiór generyczny ÖKOBAUDAT (dane zastępcze)",
+      "category_id": "materialy",
+      "year_type": "publication",
+      "status_id": "reference",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "boundary": "A1–A3",
+      "description": "Wynik A1–A3 zbioru generycznego dla 1 m² płyty gipsowo-kartonowej ogniochronnej o grubości 12,5 mm, wyznaczony według EN 15804+A2 dla warunków produkcji w Niemczech. Moduł D nie jest uwzględniony.",
+      "methodology_href": "/wyroby/35.html",
+      "keywords": [
+        "POLCA-FIRE-GYPSUM-BOARD-DE-GENERIC-2026",
+        "płyta ogniochronna",
+        "płyta gipsowo-kartonowa ogniochronna",
+        "ochrona przeciwpożarowa",
+        "ÖKOBAUDAT",
+        "dane zastępcze"
+      ],
+      "include_source_trace": true
     }
   },
   "residual_energy_2025": {

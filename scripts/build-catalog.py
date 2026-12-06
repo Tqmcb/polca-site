@@ -86,7 +86,8 @@ def build_legacy_record(raw: dict, editorial: dict) -> dict:
         for field in ('publication_year', 'source_valid_until', 'methodology_note',
                       'gwp_fossil_kg_co2e', 'gwp_fossil_basis', 'gwp_net_kg_co2e', 'gwp_gross_kg_co2e',
                       'cement_basis', 'basis_note',
-                      'binder_content_pct_m_m', 'gwp_modules_kg_co2e_per_t'):
+                      'binder_content_pct_m_m', 'gwp_modules_kg_co2e_per_t',
+                      'independent_comparison', 'data_transfer'):
             if field in raw:
                 result[field] = raw[field]
     if is_parameters:

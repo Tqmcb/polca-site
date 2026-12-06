@@ -102,6 +102,21 @@
     "limitations": "Deklaracje pochodzą od dwóch producentów. Wartość nie dotyczy łączników ze stali nierdzewnej, łączników z elementami z tworzywa sztucznego ani kotew chemicznych. Wyniki deklaracji tych wyrobów są wyższe (3,0–5,4 kg CO₂e/kg). Deklaracji ITB-EPD nr 661/2024 (zestawy śrub HV) i ITB-EPD nr 651/2024 (gwoździe) nie uwzględniono, ponieważ wynik GWP-total różni się w nich od sumy GWP-fossil, GWP-biogenic i GWP-luluc o ponad 2,5%.",
     "publication_year": 2026,
     "methodology_note": "Wartość jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji. Wszystkie deklaracje podają wynik na 1 kg. Dla deklaracji wydanych przez Łukasiewicz-ICiMB wynik A1–A3 obliczono jako sumę wyników modułów A1, A2 i A3.",
+    "independent_comparison": [
+      {
+        "source": "ÖKOBAUDAT",
+        "type": "generic",
+        "dataset_name": "Befestigungsmittel, Schrauben verzinkt",
+        "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+        "uuid": "889e2819-01be-4aa4-b7d3-d19e01e75c02",
+        "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/889e2819-01be-4aa4-b7d3-d19e01e75c02?format=html",
+        "declared_result": "1 kg: 3,461 kg CO₂e",
+        "gwp_total_kg_co2e": 3.46,
+        "difference_pct": 42,
+        "note": "W zbiorze generycznym przyjęto stal wytapianą w wielkim piecu przy małym udziale złomu.",
+        "retrieved_at": "2026-12-07"
+      }
+    ],
     "value": 2.43,
     "cpr_family_ids": [
       33

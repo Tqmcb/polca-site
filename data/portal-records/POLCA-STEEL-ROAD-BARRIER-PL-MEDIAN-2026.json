@@ -82,6 +82,34 @@
     "limitations": "Deklaracje pochodzą od dwóch producentów. Masa 1 m barier wynosi, zależnie od systemu, od ok. 11 do 110 kg, dlatego wynik na 1 m należy wyznaczać na podstawie masy 1 m stosowanego systemu. Do wyznaczenia wartości nie użyto wyniku, który deklaracja Stalprodukt podaje dla wariantu ze stalą o obniżonym śladzie węglowym (1,10 kg CO₂e/kg). Wartość nie dotyczy ekranów akustycznych ani oznakowania dróg.",
     "publication_year": 2026,
     "methodology_note": "Wartość jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji. Wszystkie deklaracje podają wynik na 1 kg. Przy średniej masie systemu 29 kg/m, podanej w deklaracjach Saferoad, wartość odpowiada 63 kg CO₂e/m bariery; masa 1 m barier pozostałego producenta może być inna.",
+    "independent_comparison": [
+      {
+        "source": "ÖKOBAUDAT",
+        "type": "generic",
+        "dataset_name": "Stahlprofil verzinkt (wielki piec)",
+        "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+        "uuid": "755a481d-a74b-4ba0-b417-cc26767b2d50",
+        "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/755a481d-a74b-4ba0-b417-cc26767b2d50?format=html",
+        "declared_result": "1 kg: 2,922 kg CO₂e",
+        "gwp_total_kg_co2e": 2.92,
+        "difference_pct": 34,
+        "note": "Zbiór dotyczy stali wytapianej w wielkim piecu.",
+        "retrieved_at": "2026-12-07"
+      },
+      {
+        "source": "ÖKOBAUDAT",
+        "type": "association",
+        "dataset_name": "Feuerverzinkte Baustahlprofile",
+        "data_provider": "Institut Feuerverzinken, Europa 2024",
+        "uuid": "0f0618af-76f4-4f79-bb83-bd4577b5c17b",
+        "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/0f0618af-76f4-4f79-bb83-bd4577b5c17b?format=html",
+        "declared_result": "1 t: 788,8 kg CO₂e",
+        "gwp_total_kg_co2e": 0.789,
+        "difference_pct": -64,
+        "note": "Średnia europejska z dużym udziałem stali wytapianej ze złomu w piecu elektrycznym.",
+        "retrieved_at": "2026-12-07"
+      }
+    ],
     "value": 2.18,
     "cpr_family_ids": [
       12

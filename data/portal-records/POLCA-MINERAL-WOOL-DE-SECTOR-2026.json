@@ -102,6 +102,22 @@
     "limitations": "Dane zastępcze z zakładów w Niemczech. Wyniki polskich deklaracji w przeliczeniu na 1 kg różnią się ponad trzykrotnie; zależą od rodzaju wełny, technologii topienia i źródła energii elektrycznej. W deklaracji Holcim tabela wyników nie podaje sumy A1–A3; wartość obliczono jako sumę modułów A1, A2 i A3.",
     "publication_year": 2026,
     "methodology_note": "Wynik na 1 m³ podzielono przez deklarowaną gęstość. Wyniki deklaracji polskich zakładów przeliczono w ten sam sposób: wynik na 1 m² podzielono przez masę 1 m² podaną w deklaracji, a wynik na 1 m³ przez gęstość.",
+    "independent_comparison": [
+      {
+        "source": "ÖKOBAUDAT",
+        "type": "generic",
+        "dataset_name": "Mineralwolle (Fassaden-Dämmung)",
+        "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+        "uuid": "50d421e2-3a7b-4659-92a4-f20d6a52fcf0",
+        "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/50d421e2-3a7b-4659-92a4-f20d6a52fcf0?format=html",
+        "declared_result": "1 m³ (46,25 kg): 66,97 kg CO₂e",
+        "gwp_total_kg_co2e": 1.448,
+        "difference_pct": 20,
+        "note": "Przeliczenie na 1 kg na podstawie gęstości podanej w zbiorze.",
+        "retrieved_at": "2026-12-07"
+      }
+    ],
+    "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
     "value": 1.21,
     "cpr_family_ids": [
       4

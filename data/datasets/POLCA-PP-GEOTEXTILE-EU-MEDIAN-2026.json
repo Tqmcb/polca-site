@@ -57,6 +57,7 @@
       "internal_report",
       "epd_preparation"
     ],
+    "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
     "source_trace": [
       {
         "name": "EPD-IES-0010980",
