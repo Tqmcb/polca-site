@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "catalog_version": "2026-12-06.1",
   "counts": {
-    "data_positions": 42,
+    "data_positions": 45,
     "withdrawn_positions": 12,
     "parameter_sets": 1,
     "control_references": 8,
@@ -3288,6 +3288,280 @@
       "value": 1.14,
       "cpr_family_ids": [
         7
+      ],
+      "cpr_related": [],
+      "cpr_scope_note": null
+    },
+    {
+      "id": "POLCA-CERAMIC-TILE-PL-MEDIAN-2026",
+      "title": "Płytki ceramiczne — mediana EPD zakładów w Polsce",
+      "kind": "dataset",
+      "category_id": "materialy",
+      "category_label": "Materiały",
+      "year": 2026,
+      "year_type": "publication",
+      "status_id": "reference",
+      "status_label": "Wartość referencyjna",
+      "description": "Mediana wyników A1–A3 z czterech ważnych deklaracji środowiskowych płytek ceramicznych z zakładów w Polsce. Wyniki wynoszą od 528 do 624 kg CO₂e/t; dla gresu o masie 19,1 kg/m² mediana odpowiada 10,8 kg CO₂e/m². Moduł D nie jest uwzględniony.",
+      "href": "/dane/polca-ceramic-tile-pl-median-2026.html",
+      "unit": "kg CO₂e/t",
+      "boundary": "A1–A3",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "source_name": "Mediana czterech EPD: Ceramika Paradyż, Cersanit, Tubądzin (dwa zakłady)",
+      "source_url": "https://www.itb.pl/wp-content/uploads/2023/12/ITB-EPD_560_Tubadzin-Management-Group-Sp.-z-o.o.-Ceramic-tiles.pdf#page=6",
+      "formats": [
+        "JSON"
+      ],
+      "downloads": [
+        {
+          "label": "Rekord z metryką — JSON",
+          "format": "JSON",
+          "href": "/data/portal-records/POLCA-CERAMIC-TILE-PL-MEDIAN-2026.json"
+        }
+      ],
+      "methodology_href": "/wyroby/19.html",
+      "related_ids": [],
+      "keywords": [
+        "POLCA-CERAMIC-TILE-PL-MEDIAN-2026",
+        "płytki ceramiczne",
+        "gres",
+        "gres porcelanowy",
+        "płytki podłogowe",
+        "posadzka",
+        "mediana",
+        "ślad węglowy",
+        "wpływ na klimat",
+        "wyrób",
+        "produkt"
+      ],
+      "record_type": "indicator_value",
+      "geography": "PL",
+      "reference_unit": "t",
+      "source_record_href": "/data/datasets/POLCA-CERAMIC-TILE-PL-MEDIAN-2026.json",
+      "source_trace": [
+        {
+          "name": "ITB-EPD nr 299/2022",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Ceramika Paradyż, zakłady w Tomaszowie Mazowieckim, Wielkiej Woli i Opocznie",
+          "product": "średnia dla płytek grup BIa, BIb i BIII",
+          "source_valid_until": "2027-03-17",
+          "gwp_total_kg_co2e": 528,
+          "url": "https://www.itb.pl/files/shares/epd/ITB-EPD_CERAMIKA_PARADY%C5%BB_299-2022_ENG.pdf#page=6"
+        },
+        {
+          "name": "ITB-EPD nr 459/2023",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Cersanit, zakłady w Wałbrzychu i Opocznie",
+          "product": "średnia dla płytek grup BIa i BIII o grubości 6–20 mm",
+          "source_valid_until": "2028-06-12",
+          "gwp_total_kg_co2e": 578,
+          "url": "https://lm.cersanit.com.pl/download/gfx/opoczno/pl/cersanitdeklaracjecertyfikaty/52/101/itb-epd_459_cersanit_tiles_eng_v5.pdf#page=7"
+        },
+        {
+          "name": "ITB-EPD nr 560/2023",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Ceramika Tubądzin III, Sieradz",
+          "product": "gres BIa, 19,1 kg/m²; wynik przeliczony z 10,6 kg CO₂e/m²",
+          "source_valid_until": "2028-11-24",
+          "gwp_total_kg_co2e": 555,
+          "url": "https://www.itb.pl/wp-content/uploads/2023/12/ITB-EPD_560_Tubadzin-Management-Group-Sp.-z-o.o.-Ceramic-tiles.pdf#page=6"
+        },
+        {
+          "name": "ITB-EPD nr 577/2023",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Ceramika Tubądzin II, Ozorków",
+          "product": "gres BIa o grubości 8–18 mm, 21,3 kg/m²; wynik przeliczony z 13,3 kg CO₂e/m²",
+          "source_valid_until": "2028-12-18",
+          "gwp_total_kg_co2e": 624,
+          "url": "https://www.itb.pl/wp-content/uploads/2024/02/ITB-EPD_577_CERAMIKA-TUBA%E2%80%9EDZIN-II-Sp.-z-o.o.-CERAMIC-TILES-group-Bla.pdf#page=7"
+        }
+      ],
+      "limitations": "Deklaracje Ceramiki Paradyż i Cersanit podają średnie dla kilku grup płytek, w tym płytek ściennych. Deklaracje Tubądzin dotyczą wyłącznie gresu. Wynik na 1 m² zależy od masy powierzchniowej płytki, która rośnie wraz z jej grubością.",
+      "publication_year": 2026,
+      "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze czterech deklaracji, zaokrągloną do 1 kg CO₂e/t. Wyniki podane na 1 m² przeliczono na 1 t według masy powierzchniowej podanej w deklaracji.",
+      "value": 567,
+      "cpr_family_ids": [
+        19
+      ],
+      "cpr_related": [],
+      "cpr_scope_note": null
+    },
+    {
+      "id": "POLCA-SANITARY-CERAMIC-GEBERIT-PROXY-2026",
+      "title": "Ceramika sanitarna — deklaracja wielozakładowa z udziałem zakładów w Polsce (dane zastępcze)",
+      "kind": "dataset",
+      "category_id": "materialy",
+      "category_label": "Materiały",
+      "year": 2026,
+      "year_type": "publication",
+      "status_id": "reference",
+      "status_label": "Wartość referencyjna",
+      "description": "Wynik A1–A3 deklaracji środowiskowej Geberit dla 1 kg ceramiki sanitarnej: średnia z dziesięciu zakładów, w tym w Kole i we Włocławku. Dla miski ustępowej wiszącej o masie 19 kg wartość odpowiada 23,8 kg CO₂e. Moduł D nie jest uwzględniony.",
+      "href": "/dane/polca-sanitary-ceramic-geberit-proxy-2026.html",
+      "unit": "kg CO₂e/kg",
+      "boundary": "A1–A3",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "source_name": "Geberit, HUB-627",
+      "source_url": "https://media.hornbach.se/hb/document/as.83094967.pdf#page=9",
+      "formats": [
+        "JSON"
+      ],
+      "downloads": [
+        {
+          "label": "Rekord z metryką — JSON",
+          "format": "JSON",
+          "href": "/data/portal-records/POLCA-SANITARY-CERAMIC-GEBERIT-PROXY-2026.json"
+        }
+      ],
+      "methodology_href": "/wyroby/11.html",
+      "related_ids": [],
+      "keywords": [
+        "POLCA-SANITARY-CERAMIC-GEBERIT-PROXY-2026",
+        "ceramika sanitarna",
+        "miska ustępowa",
+        "umywalka",
+        "WC",
+        "porcelana sanitarna",
+        "dane zastępcze",
+        "ślad węglowy",
+        "wpływ na klimat",
+        "wyrób",
+        "produkt"
+      ],
+      "record_type": "indicator_value",
+      "geography": "EU",
+      "reference_unit": "kg",
+      "source_record_href": "/data/datasets/POLCA-SANITARY-CERAMIC-GEBERIT-PROXY-2026.json",
+      "source_trace": [
+        {
+          "name": "HUB-627",
+          "type": "manufacturer_epd",
+          "role": "Wartość przyjęta jako dane zastępcze.",
+          "manufacturer": "Geberit, dziesięć zakładów, w tym w Kole i we Włocławku",
+          "product": "ceramika sanitarna, średnia",
+          "source_valid_until": "2028-08-10",
+          "gwp_total_kg_co2e": 1.25,
+          "url": "https://media.hornbach.se/hb/document/as.83094967.pdf#page=9"
+        },
+        {
+          "name": "HUB-2109",
+          "type": "manufacturer_epd",
+          "role": "Do porównania; nie użyto jej do wyznaczenia wartości.",
+          "manufacturer": "Laufen, sześć zakładów, w tym w Gliwicach",
+          "product": "ceramika sanitarna, średnia",
+          "source_valid_until": "2031-11-12",
+          "gwp_total_kg_co2e": 1.13,
+          "url": "https://cdn.byggtjeneste.no/nobb/06e86f42-f841-4fe1-8637-0504ffdd4743#page=11"
+        },
+        {
+          "name": "ITB-EPD nr 460/2023",
+          "type": "manufacturer_epd",
+          "role": "Do porównania; nie użyto jej do wyznaczenia wartości. GWP-total różni się od sumy składowych.",
+          "manufacturer": "Cersanit, Krasnystaw",
+          "product": "ceramika sanitarna, średnia",
+          "source_valid_until": "2028-06-12",
+          "gwp_total_kg_co2e": 1.49,
+          "url": "https://lm.cersanit.com.pl/download/gfx/opoczno/pl/cersanitdeklaracjecertyfikaty/52/101/itb-epd_460_cersanit_sanitary_eng_v5.pdf#page=8"
+        }
+      ],
+      "limitations": "Dane zastępcze: deklaracja podaje średnią z zakładów w kilku krajach i nie podaje, jaki udział w tej średniej mają zakłady w Polsce. Deklaracji ITB-EPD nr 460/2023 (Cersanit) nie uwzględniono, ponieważ wynik GWP-total nie jest w niej równy sumie składowych.",
+      "publication_year": 2026,
+      "methodology_note": "Nie ma trzech spójnych deklaracji ceramiki sanitarnej z zakładów w Polsce. Spośród ważnych deklaracji dotyczących zakładów w Polsce przyjęto deklarację Geberit, ponieważ obejmuje dwa zakłady w Polsce. Wynik na sztukę obliczono jako iloczyn wyniku na 1 kg i masy wyrobu.",
+      "value": 1.25,
+      "cpr_family_ids": [
+        11
+      ],
+      "cpr_related": [],
+      "cpr_scope_note": null
+    },
+    {
+      "id": "POLCA-SILICONE-SEALANT-EU-MODEL-2026",
+      "title": "Silikonowe masy uszczelniające — europejskie deklaracje wzorcowe (dane zastępcze)",
+      "kind": "dataset",
+      "category_id": "materialy",
+      "category_label": "Materiały",
+      "year": 2026,
+      "year_type": "publication",
+      "status_id": "reference",
+      "status_label": "Wartość referencyjna",
+      "description": "Mediana wyników A1–A3 z trzech europejskich deklaracji wzorcowych dla silikonowych mas uszczelniających do złączy. Deklaracje podają wynik najmniej korzystnego wyrobu w grupie. Wyniki wynoszą od 5,31 do 7,48 kg CO₂e/kg.",
+      "href": "/dane/polca-silicone-sealant-eu-model-2026.html",
+      "unit": "kg CO₂e/kg",
+      "boundary": "A1–A3",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "source_name": "DBC, EFCC, FEICA, IVK, EPD-DBC-20220180-IBF1-EN",
+      "source_url": "https://epd-online.com/Epd/PdfDownload?id=15721&stat=true#page=7",
+      "formats": [
+        "JSON"
+      ],
+      "downloads": [
+        {
+          "label": "Rekord z metryką — JSON",
+          "format": "JSON",
+          "href": "/data/portal-records/POLCA-SILICONE-SEALANT-EU-MODEL-2026.json"
+        }
+      ],
+      "methodology_href": "/wyroby/32.html",
+      "related_ids": [],
+      "keywords": [
+        "POLCA-SILICONE-SEALANT-EU-MODEL-2026",
+        "masa uszczelniająca",
+        "silikon",
+        "uszczelniacz",
+        "fuga",
+        "EN 15651",
+        "dane zastępcze",
+        "ślad węglowy",
+        "wpływ na klimat",
+        "wyrób",
+        "produkt"
+      ],
+      "record_type": "indicator_value",
+      "geography": "EU",
+      "reference_unit": "kg",
+      "source_record_href": "/data/datasets/POLCA-SILICONE-SEALANT-EU-MODEL-2026.json",
+      "source_trace": [
+        {
+          "name": "EPD-DBC-20220179-IBF1-EN",
+          "type": "sector_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "DBC, EFCC, FEICA, IVK (deklaracja wzorcowa)",
+          "product": "masy silikonowe, grupa 1, LZO do 2%",
+          "source_valid_until": "2027-08-30",
+          "gwp_total_kg_co2e": 5.31,
+          "url": "https://epd-online.com/Epd/PdfDownload?id=14697&stat=true#page=9"
+        },
+        {
+          "name": "EPD-DBC-20220180-IBF1-EN",
+          "type": "sector_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "DBC, EFCC, FEICA, IVK (deklaracja wzorcowa)",
+          "product": "masy silikonowe, grupa 2, LZO do 2%",
+          "source_valid_until": "2027-08-30",
+          "gwp_total_kg_co2e": 6.82,
+          "url": "https://epd-online.com/Epd/PdfDownload?id=15721&stat=true#page=7"
+        },
+        {
+          "name": "EPD-DBC-20220181-IBF1-EN",
+          "type": "sector_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "DBC, EFCC, FEICA, IVK (deklaracja wzorcowa)",
+          "product": "masy silikonowe, grupa 3, LZO do 30%",
+          "source_valid_until": "2027-08-30",
+          "gwp_total_kg_co2e": 7.48,
+          "url": "https://epd-online.com/Epd/PdfDownload?id=15722&stat=true#page=7"
+        }
+      ],
+      "limitations": "Dane zastępcze: deklaracje wzorcowe podają wynik najmniej korzystnego wyrobu w grupie, dlatego dla typowego wyrobu wartość jest zawyżona. Masy akrylowe mają wyraźnie niższy wynik, a masy hybrydowe wynik zbliżony. Wartości nie należy jednak stosować do mas innych niż silikonowe. Deklaracje są ważne do 30 sierpnia 2027 r.",
+      "publication_year": 2026,
+      "methodology_note": "Nie ma deklaracji środowiskowych mas uszczelniających z zakładów w Polsce. Wartość jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji wzorcowych dla grup 1, 2 i 3 mas silikonowych. Wszystkie deklaracje podają wynik na 1 kg.",
+      "value": 6.82,
+      "cpr_family_ids": [
+        32
       ],
       "cpr_related": [],
       "cpr_scope_note": null

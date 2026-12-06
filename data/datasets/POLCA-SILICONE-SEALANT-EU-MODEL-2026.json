@@ -1,0 +1,105 @@
+{
+  "registry": {
+    "id": "POLCA-REF-MMA-2026-MVP",
+    "name": "poLCA — katalog źródłowy wskaźników i parametrów modeli",
+    "version": "2026.11-cement-netto",
+    "status": "legacy_metadata",
+    "published_at": "2026-11-24",
+    "operator": "Multicert Sp. z o.o. / EPD Polska",
+    "methodology_basis": [
+      "EN 15804+A2",
+      "ISO 14040",
+      "ISO 14044",
+      "ISO 14025",
+      "CPR 2024/3110 — historyczne odniesienie"
+    ],
+    "use_rule": "Dobór danych wymaga oceny rodzaju wskaźnika, granicy systemu, reprezentatywności i zasad właściwego programu EPD. Sam wpis w katalogu nie rozstrzyga zastosowania.",
+    "default_value_rule": "Wartość referencyjną można rozważyć przy luce danych po uzasadnieniu jej doboru. Katalog nie ustanawia obowiązku użycia poLCA ani zakazu innych właściwych źródeł.",
+    "producer_data_rule": "Dane kluczowe dla wyniku, w szczególności lepiszcze, cement, energia, paliwa, główne surowce i transport, mają pochodzić od producenta, dostawcy, EPD albo zweryfikowanych dokumentów klienta, jeżeli są dostępne.",
+    "ready_dataset_rule": "Plik zachowano dla odczytu starszego schematu. Bieżące opisy, metryki i statusy są w current_catalog_url; zastosowanie w EPD wymaga oceny konkretnego przypadku.",
+    "dpp_readiness": {
+      "status": "not_implemented",
+      "format": "JSON",
+      "export_formats": [
+        "JSON"
+      ],
+      "note": "Własny schemat JSON; brak zwalidowanego eksportu ILCD+EPD i wdrożonego paszportu cyfrowego.",
+      "documentation_url": "/o-polca/gotowosc-dpp.html"
+    },
+    "methodology_basis_status": "references_not_conformity_assessment"
+  },
+  "dataset": {
+    "code": "POLCA-SILICONE-SEALANT-EU-MODEL-2026",
+    "name": "Silikonowe masy uszczelniające — europejskie deklaracje wzorcowe (dane zastępcze)",
+    "category": "materiał",
+    "module_default": "A1-A3",
+    "unit": "kg",
+    "gwp_total_kg_co2e": 6.82,
+    "year": 2026,
+    "publication_year": 2026,
+    "last_reviewed_at": "2026-12-06",
+    "next_review_due": "2027-12-06",
+    "review_cycle": "annual",
+    "geography": "EU",
+    "technology": "Mieszanie polimerów silikonowych z wypełniaczami i środkami sieciującymi oraz napełnianie kartuszy. Kity do złączy według EN 15651.",
+    "data_quality": "verified_sector_epd_reference",
+    "status": "published_sector_dataset",
+    "source_name": "DBC, EFCC, FEICA, IVK, EPD-DBC-20220180-IBF1-EN",
+    "source_url": "https://epd-online.com/Epd/PdfDownload?id=15721&stat=true#page=7",
+    "scope": "Mediana wyników A1–A3 z trzech europejskich deklaracji wzorcowych dla silikonowych mas uszczelniających. Deklaracje opracowały stowarzyszenia DBC, EFCC, FEICA i IVK; opublikowano je w programie IBU. Wyniki wynoszą od 5,31 do 7,48 kg CO₂e/kg. Moduł D nie jest uwzględniony. W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy masy.",
+    "methodology_note": "Nie ma deklaracji środowiskowych mas uszczelniających z zakładów w Polsce. Wartość jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji wzorcowych dla grup 1, 2 i 3 mas silikonowych. Wszystkie deklaracje podają wynik na 1 kg.",
+    "limitations": "Dane zastępcze: deklaracje wzorcowe podają wynik najmniej korzystnego wyrobu w grupie, dlatego dla typowego wyrobu wartość jest zawyżona. Masy akrylowe mają wyraźnie niższy wynik, a masy hybrydowe wynik zbliżony. Wartości nie należy jednak stosować do mas innych niż silikonowe. Deklaracje są ważne do 30 sierpnia 2027 r.",
+    "preferred_replacement": "W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy masy.",
+    "publication_status": "published_sector_dataset",
+    "review_required": false,
+    "use_allowed_for": [
+      "screening",
+      "internal_report",
+      "epd_preparation"
+    ],
+    "source_trace": [
+      {
+        "name": "EPD-DBC-20220179-IBF1-EN",
+        "type": "sector_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "DBC, EFCC, FEICA, IVK (deklaracja wzorcowa)",
+        "product": "masy silikonowe, grupa 1, LZO do 2%",
+        "source_valid_until": "2027-08-30",
+        "gwp_total_kg_co2e": 5.31,
+        "url": "https://epd-online.com/Epd/PdfDownload?id=14697&stat=true#page=9"
+      },
+      {
+        "name": "EPD-DBC-20220180-IBF1-EN",
+        "type": "sector_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "DBC, EFCC, FEICA, IVK (deklaracja wzorcowa)",
+        "product": "masy silikonowe, grupa 2, LZO do 2%",
+        "source_valid_until": "2027-08-30",
+        "gwp_total_kg_co2e": 6.82,
+        "url": "https://epd-online.com/Epd/PdfDownload?id=15721&stat=true#page=7"
+      },
+      {
+        "name": "EPD-DBC-20220181-IBF1-EN",
+        "type": "sector_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "DBC, EFCC, FEICA, IVK (deklaracja wzorcowa)",
+        "product": "masy silikonowe, grupa 3, LZO do 30%",
+        "source_valid_until": "2027-08-30",
+        "gwp_total_kg_co2e": 7.48,
+        "url": "https://epd-online.com/Epd/PdfDownload?id=15722&stat=true#page=7"
+      }
+    ],
+    "methodology_url": "/wyroby/32.html",
+    "evidence_level": "sector_proxy",
+    "selection_mode": "context_specific_assessment",
+    "product_groups": [
+      "ogolne-epd"
+    ],
+    "material_role": "uszczelnianie złączy, masa silikonowa",
+    "record_use_status": "reference_requires_assessment",
+    "epd_use_status": "requires_context_specific_assessment",
+    "data_level": "aggregated_indicators_and_parameters"
+  },
+  "metadata_revision": "2026-11-23",
+  "current_catalog_url": "/data/portal-catalog.json"
+}
