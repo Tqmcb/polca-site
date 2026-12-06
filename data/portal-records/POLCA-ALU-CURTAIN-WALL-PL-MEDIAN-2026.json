@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "catalog_version": "2026-12-06.1",
+  "record": {
+    "id": "POLCA-ALU-CURTAIN-WALL-PL-MEDIAN-2026",
+    "title": "Aluminiowe systemy ścian osłonowych — mediana EPD zakładów w Polsce",
+    "kind": "dataset",
+    "category_id": "materialy",
+    "category_label": "Materiały",
+    "year": 2026,
+    "year_type": "publication",
+    "status_id": "reference",
+    "status_label": "Wartość referencyjna",
+    "description": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych aluminiowych systemów ścian osłonowych z zakładów w Polsce. Wartość dotyczy 1 kg profili z przekładkami i uszczelkami, bez szkła. Wyniki wynoszą od 3,00 do 12,5 kg CO₂e/kg.",
+    "href": "/dane/polca-alu-curtain-wall-pl-median-2026.html",
+    "unit": "kg CO₂e/kg",
+    "boundary": "A1–A3",
+    "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+    "source_name": "Mediana trzech EPD: Aluprof (Bielsko-Biała), Procural (Cekanowo), Aluron (Zawiercie)",
+    "source_url": "https://www.itb.pl/wp-content/uploads/2025/12/ITB-EPD_871_PROCURAL-sp.-z-o.o.-Facade-systems-winter-gardens-rooflights-shading-systems-and-facade-elements-1.pdf#page=10",
+    "formats": [
+      "JSON"
+    ],
+    "downloads": [
+      {
+        "label": "Rekord z metryką — JSON",
+        "format": "JSON",
+        "href": "/data/portal-records/POLCA-ALU-CURTAIN-WALL-PL-MEDIAN-2026.json"
+      }
+    ],
+    "methodology_href": "/wyroby/09.html",
+    "related_ids": [],
+    "keywords": [
+      "POLCA-ALU-CURTAIN-WALL-PL-MEDIAN-2026",
+      "ściana osłonowa",
+      "fasada aluminiowa",
+      "profile aluminiowe",
+      "słupowo-ryglowa",
+      "EN 13830",
+      "mediana",
+      "ślad węglowy",
+      "wpływ na klimat",
+      "wyrób",
+      "produkt"
+    ],
+    "record_type": "indicator_value",
+    "geography": "PL",
+    "reference_unit": "kg",
+    "source_record_href": "/data/datasets/POLCA-ALU-CURTAIN-WALL-PL-MEDIAN-2026.json",
+    "source_trace": [
+      {
+        "name": "ITB-EPD nr 690/2025",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Aluprof, Bielsko-Biała",
+        "product": "systemy fasadowe MB-SR50N, MB-SR60N i inne; profile o udziale 78% aluminium z recyklingu",
+        "source_valid_until": "2030-02-28",
+        "gwp_total_kg_co2e": 3.0,
+        "url": "https://www.itb.pl/wp-content/uploads/2026/09/ITB-EPD_690_ALUPROF-S.A.-FACADE-SYSTEMS_v1.pdf#page=7"
+      },
+      {
+        "name": "ITB-EPD nr 871/2025",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Procural, Cekanowo",
+        "product": "systemy fasadowe PF152 i inne",
+        "source_valid_until": "2030-11-11",
+        "gwp_total_kg_co2e": 7.66,
+        "url": "https://www.itb.pl/wp-content/uploads/2025/12/ITB-EPD_871_PROCURAL-sp.-z-o.o.-Facade-systems-winter-gardens-rooflights-shading-systems-and-facade-elements-1.pdf#page=10"
+      },
+      {
+        "name": "ITB-EPD nr 526/2023",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Aluron, Zawiercie",
+        "product": "systemy fasadowe AF 50, ATF 50 i inne; w deklaracji przyjęto udział 20% aluminium z recyklingu",
+        "source_valid_until": "2028-10-04",
+        "gwp_total_kg_co2e": 12.5,
+        "url": "https://www.itb.pl/wp-content/uploads/2024/03/ITB-EPD_526_Aluron-K.-Baran-and-Partners-S.K.A.-ALURON-aluminium-facade-systems.pdf#page=11"
+      },
+      {
+        "name": "ITB-EPD nr 605/2024",
+        "type": "manufacturer_epd",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości. GWP-total różni się od sumy składowych o 16%.",
+        "manufacturer": "Yawal, Herby",
+        "product": "systemy fasadowe FA 50N, UFA 75 i inne",
+        "source_valid_until": "2029-06-07",
+        "gwp_total_kg_co2e": 9.32,
+        "url": "https://itb.pl/wp-content/uploads/2024/09/ITB-EPD_605_Yawal-Spolka-Akcyjna-Facade-and-elevation-systems.pdf#page=7"
+      }
+    ],
+    "limitations": "Wyniki różnią się ponad czterokrotnie, głównie z powodu różnego udziału aluminium z recyklingu: w deklaracji Aluprof 78%, w deklaracji Aluron 20%. Deklaracji ITB-EPD nr 605/2024 (Yawal) nie uwzględniono, ponieważ wynik GWP-total różni się w niej od sumy GWP-fossil, GWP-biogenic i GWP-luluc o 16%. Do wyniku ściany z wypełnieniem należy doliczyć wynik szkła.",
+    "publication_year": 2026,
+    "methodology_note": "Wartość jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji. Wszystkie deklaracje podają wynik na 1 kg systemu bez szkła, dlatego wyników nie przeliczano. Deklaracje nie podają masy profili na 1 m² ściany, więc wartości na 1 m² nie wyznaczono.",
+    "value": 7.66,
+    "cpr_family_ids": [
+      9
+    ],
+    "cpr_related": [],
+    "cpr_scope_note": null
+  },
+  "usage_note": "Rodzaj wskaźnika, jednostka, granice i status są opisane w rekordzie. Dobierz dane do metody oceny i zastosowania."
+}

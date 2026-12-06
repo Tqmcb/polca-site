@@ -1,0 +1,195 @@
+{
+  "registry": {
+    "id": "POLCA-REF-MMA-2026-MVP",
+    "name": "poLCA — katalog źródłowy wskaźników i parametrów modeli",
+    "version": "2026.11-cement-netto",
+    "status": "legacy_metadata",
+    "published_at": "2026-11-24",
+    "operator": "Multicert Sp. z o.o. / EPD Polska",
+    "methodology_basis": [
+      "EN 15804+A2",
+      "ISO 14040",
+      "ISO 14044",
+      "ISO 14025",
+      "CPR 2024/3110 — historyczne odniesienie"
+    ],
+    "use_rule": "Dobór danych wymaga oceny rodzaju wskaźnika, granicy systemu, reprezentatywności i zasad właściwego programu EPD. Sam wpis w katalogu nie rozstrzyga zastosowania.",
+    "default_value_rule": "Wartość referencyjną można rozważyć przy luce danych po uzasadnieniu jej doboru. Katalog nie ustanawia obowiązku użycia poLCA ani zakazu innych właściwych źródeł.",
+    "producer_data_rule": "Dane kluczowe dla wyniku, w szczególności lepiszcze, cement, energia, paliwa, główne surowce i transport, mają pochodzić od producenta, dostawcy, EPD albo zweryfikowanych dokumentów klienta, jeżeli są dostępne.",
+    "ready_dataset_rule": "Plik zachowano dla odczytu starszego schematu. Bieżące opisy, metryki i statusy są w current_catalog_url; zastosowanie w EPD wymaga oceny konkretnego przypadku.",
+    "dpp_readiness": {
+      "status": "not_implemented",
+      "format": "JSON",
+      "export_formats": [
+        "JSON"
+      ],
+      "note": "Własny schemat JSON; brak zwalidowanego eksportu ILCD+EPD i wdrożonego paszportu cyfrowego.",
+      "documentation_url": "/o-polca/gotowosc-dpp.html"
+    },
+    "methodology_basis_status": "references_not_conformity_assessment"
+  },
+  "dataset": {
+    "code": "POLCA-STONE-WOOL-CEILING-PL-MEDIAN-2026",
+    "name": "Płyty sufitowe z wełny kamiennej — mediana EPD zakładu w Polsce",
+    "category": "materiał",
+    "module_default": "A1-A3",
+    "unit": "kg",
+    "gwp_total_kg_co2e": 0.697,
+    "year": 2026,
+    "publication_year": 2026,
+    "last_reviewed_at": "2026-12-06",
+    "next_review_due": "2027-12-06",
+    "review_cycle": "annual",
+    "geography": "PL",
+    "technology": "Topienie skał, rozwłóknianie, formowanie płyt z wełny kamiennej, malowanie lica i cięcie. Płyty do sufitów podwieszanych.",
+    "data_quality": "manufacturer_epd_reference",
+    "status": "published_sector_dataset",
+    "source_name": "Mediana jedenastu EPD: Rockfon (Rockwool Polska), Cigacice",
+    "source_url": "https://www.epd-global.com/getfile.php/13254266-1778593378/EPDer/Byggevarer/Isolasjon/NEPD-15637-19519_Rockfon-Krios--E-20mm.pdf#page=7",
+    "scope": "Mediana wyników A1–A3 z jedenastu ważnych deklaracji środowiskowych płyt sufitowych z wełny kamiennej o grubości 15–40 mm z zakładu w Cigacicach. Wyniki wynoszą od 0,631 do 1,02 kg CO₂e/kg, a w przeliczeniu na 1 m² od 1,86 do 4,68 kg CO₂e/m² przy masie 2,07–5,55 kg/m². Moduł D nie jest uwzględniony. W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy płyt.",
+    "methodology_note": "Wartość jest środkowym wynikiem w uporządkowanym zbiorze jedenastu deklaracji. Wyniki podane na 1 m² przeliczono na 1 kg według masy powierzchniowej podanej w deklaracji.",
+    "limitations": "Wszystkie deklaracje pochodzą od jednego producenta i z jednego zakładu. Wyniki tworzą dwie grupy: płyty Krios+ i płyty dB41 mają 0,63–0,70 kg CO₂e/kg, a pozostałe płyty Tropic 360 – 0,94–1,02 kg CO₂e/kg. Mediana jest najwyższym wynikiem niższej grupy. Ujemny GWP-biogenic w A1–A3 wynika głównie z węgla biogenicznego w drewnianych i tekturowych opakowaniach. Wynik płyty z wełny mineralnej z zakładu Knauf we Francji jest w przeliczeniu na 1 kg ponad trzykrotnie wyższy od mediany.",
+    "preferred_replacement": "W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy płyt.",
+    "publication_status": "published_sector_dataset",
+    "review_required": false,
+    "use_allowed_for": [
+      "screening",
+      "internal_report",
+      "epd_preparation"
+    ],
+    "source_trace": [
+      {
+        "name": "NEPD-15373-18886",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Rockfon (Rockwool Polska), Cigacice",
+        "product": "Tropic 360 E 15 mm, 2,07 kg/m²; wynik przeliczony z 2,12 kg CO₂e/m²",
+        "source_valid_until": "2031-04-01",
+        "gwp_total_kg_co2e": 1.024,
+        "url": "https://www.epd-global.com/getfile.php/13251176-1775052903/EPDer/Byggevarer/Isolasjon/NEPD-15373-18886_Rockfon-Tropic-360-E-15mm.pdf#page=7"
+      },
+      {
+        "name": "NEPD-15369-18890",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Rockfon (Rockwool Polska), Cigacice",
+        "product": "Tropic 360 D 20 mm, 3,27 kg/m²; wynik przeliczony z 3,18 kg CO₂e/m²",
+        "source_valid_until": "2031-04-01",
+        "gwp_total_kg_co2e": 0.972,
+        "url": "https://www.epd-global.com/getfile.php/13251188-1775053532/EPDer/Byggevarer/Isolasjon/NEPD-15369-18890_Rockfon-Tropic-360-D-20mm.pdf#page=7"
+      },
+      {
+        "name": "NEPD-15397-18962",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Rockfon (Rockwool Polska), Cigacice",
+        "product": "Tropic 360 E 20 mm, 2,67 kg/m²; wynik przeliczony z 2,65 kg CO₂e/m²",
+        "source_valid_until": "2031-04-07",
+        "gwp_total_kg_co2e": 0.993,
+        "url": "https://www.epd-global.com/getfile.php/13251317-1775575619/EPDer/Byggevarer/Isolasjon/NEPD-15397-18962_Rockfon-Tropic-360-E-20mm.pdf#page=7"
+      },
+      {
+        "name": "NEPD-15368-18891",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Rockfon (Rockwool Polska), Cigacice",
+        "product": "Tropic 360 D 25 mm, 4,02 kg/m²; wynik przeliczony z 3,84 kg CO₂e/m²",
+        "source_valid_until": "2031-04-01",
+        "gwp_total_kg_co2e": 0.955,
+        "url": "https://www.epd-global.com/getfile.php/13251191-1775053678/EPDer/Byggevarer/Isolasjon/NEPD-15368-18891_Rockfon-Tropic-360-D-25mm.pdf#page=7"
+      },
+      {
+        "name": "NEPD-15635-19521",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Rockfon (Rockwool Polska), Cigacice",
+        "product": "Tropic 360 A 40 mm, 4,97 kg/m²; wynik przeliczony z 4,68 kg CO₂e/m²",
+        "source_valid_until": "2031-05-12",
+        "gwp_total_kg_co2e": 0.942,
+        "url": "https://www.epd-global.com/getfile.php/13254272-1778593734/EPDer/Byggevarer/Isolasjon/NEPD-15635-19521_Rockfon-Tropic-360-A-40mm.pdf#page=7"
+      },
+      {
+        "name": "NEPD-15371-18888",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Rockfon (Rockwool Polska), Cigacice",
+        "product": "Krios+ D 20 mm, 3,27 kg/m²; wynik przeliczony z 2,2 kg CO₂e/m²",
+        "source_valid_until": "2031-04-01",
+        "gwp_total_kg_co2e": 0.673,
+        "url": "https://www.epd-global.com/getfile.php/13251182-1775053113/EPDer/Byggevarer/Isolasjon/NEPD-15371-18888_Rockfon-Krios--D-20mm.pdf#page=7"
+      },
+      {
+        "name": "NEPD-15637-19519",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Rockfon (Rockwool Polska), Cigacice",
+        "product": "Krios+ E 20 mm, 2,67 kg/m²; wynik przeliczony z 1,86 kg CO₂e/m²",
+        "source_valid_until": "2031-05-12",
+        "gwp_total_kg_co2e": 0.697,
+        "url": "https://www.epd-global.com/getfile.php/13254266-1778593378/EPDer/Byggevarer/Isolasjon/NEPD-15637-19519_Rockfon-Krios--E-20mm.pdf#page=7"
+      },
+      {
+        "name": "NEPD-15363-18901",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Rockfon (Rockwool Polska), Cigacice",
+        "product": "Krios+ X 22 mm, 3,57 kg/m²; wynik przeliczony z 2,37 kg CO₂e/m²",
+        "source_valid_until": "2031-04-01",
+        "gwp_total_kg_co2e": 0.664,
+        "url": "https://www.epd-global.com/getfile.php/13251194-1775053789/EPDer/Byggevarer/Isolasjon/NEPD-15363-18901_Rockfon-Krios--X-22mm.pdf#page=7"
+      },
+      {
+        "name": "NEPD-15370-18889",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Rockfon (Rockwool Polska), Cigacice",
+        "product": "Krios+ D 25 mm i X 25 mm, 4,02 kg/m²; wynik przeliczony z 2,62 kg CO₂e/m²",
+        "source_valid_until": "2031-04-01",
+        "gwp_total_kg_co2e": 0.652,
+        "url": "https://www.epd-global.com/getfile.php/13251185-1775053206/EPDer/Byggevarer/Isolasjon/NEPD-15370-18889_Rockfon-Krios--D-25mm---X-25mm.pdf#page=7"
+      },
+      {
+        "name": "NEPD-15633-19523",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Rockfon (Rockwool Polska), Cigacice",
+        "product": "Krios+ dB41 35 mm i Tropic 360 dB41 35 mm, 5,55 kg/m²; wynik przeliczony z 3,51 kg CO₂e/m²",
+        "source_valid_until": "2031-05-12",
+        "gwp_total_kg_co2e": 0.632,
+        "url": "https://www.epd-global.com/getfile.php/13254275-1778593791/EPDer/Byggevarer/Isolasjon/NEPD-15633-19523_Rockfon-Krios--dB41-35mm---Rockfon-Tropic-360-dB41-35mm.pdf#page=7"
+      },
+      {
+        "name": "NEPD-16980-21094",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Rockfon (Rockwool Polska), Cigacice",
+        "product": "Krios+ E 40 mm, 5,07 kg/m²; wynik przeliczony z 3,2 kg CO₂e/m²",
+        "source_valid_until": "2031-07-10",
+        "gwp_total_kg_co2e": 0.631,
+        "url": "https://www.epd-global.com/getfile.php/13262400-1783681301/EPDer/Byggevarer/Isolasjon/NEPD-16980-21094_Rockfon-Krios--E-40mm.pdf#page=7"
+      },
+      {
+        "name": "EPD-KNA-20250446-IBA2-EN",
+        "type": "manufacturer_epd",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Zakład we Francji.",
+        "manufacturer": "Knauf Insulation, Illange (Francja)",
+        "product": "ECOMIN Alpha 15, płyta z wełny mineralnej, 1,88 kg/m²; wynik przeliczony z 4,24 kg CO₂e/m²",
+        "source_valid_until": "2030-08-12",
+        "gwp_total_kg_co2e": 2.26,
+        "url": "https://ibudata.lca-data.com/resource/sources/f7aa9a18-f2ce-4ea1-bbd5-3d5a1fbb7316/ECOMIN_Alpha_15_Board__24405.pdf?version=00.02.000#page=6"
+      }
+    ],
+    "methodology_url": "/wyroby/21.html",
+    "evidence_level": "sector_proxy",
+    "selection_mode": "context_specific_assessment",
+    "product_groups": [
+      "ogolne-epd"
+    ],
+    "material_role": "sufit podwieszany, płyta z wełny kamiennej",
+    "record_use_status": "reference_requires_assessment",
+    "epd_use_status": "requires_context_specific_assessment",
+    "data_level": "aggregated_indicators_and_parameters"
+  },
+  "metadata_revision": "2026-11-23",
+  "current_catalog_url": "/data/portal-catalog.json"
+}
