@@ -823,6 +823,47 @@
         "EPD"
       ],
       "include_source_trace": true
+    },
+    "POLCA-TILE-ADHESIVE-CEMENT-PL-MEDIAN-2026": {
+      "title": "Kleje cementowe do płytek — mediana EPD zakładów w Polsce",
+      "category_id": "materialy",
+      "year_type": "publication",
+      "status_id": "reference",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "boundary": "A1–A3",
+      "description": "Mediana wyników A1–A3 z pięciu ważnych deklaracji środowiskowych klejów cementowych do płytek z zakładów w Polsce. Wartości przyjęte do mediany wynoszą od 301 do 476 kg CO₂e/t. Moduł D nie jest uwzględniony.",
+      "methodology_href": "/wyroby/25.html",
+      "keywords": [
+        "POLCA-TILE-ADHESIVE-CEMENT-PL-MEDIAN-2026",
+        "kleje do płytek",
+        "klej cementowy",
+        "EN 12004",
+        "C1",
+        "C2",
+        "zaprawy klejowe",
+        "mediana"
+      ],
+      "include_source_trace": true
+    },
+    "POLCA-EPS-BOARD-PL-MEDIAN-2026": {
+      "title": "Płyty styropianowe EPS — mediana EPD zakładów w Polsce",
+      "category_id": "materialy",
+      "year_type": "publication",
+      "status_id": "reference",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "boundary": "A1–A3",
+      "description": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych płyt styropianowych EPS z zakładów w Polsce. Wyniki wynoszą od 50,5 do 52,8 kg CO₂e/m³ przy gęstości 13–16 kg/m³. Moduł D nie jest uwzględniony.",
+      "methodology_href": "/wyroby/04.html",
+      "keywords": [
+        "POLCA-EPS-BOARD-PL-MEDIAN-2026",
+        "styropian",
+        "EPS",
+        "izolacja cieplna",
+        "płyty styropianowe",
+        "ocieplenie",
+        "mediana"
+      ],
+      "include_source_trace": true
     }
   },
   "residual_energy_2025": {

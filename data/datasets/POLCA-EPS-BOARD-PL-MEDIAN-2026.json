@@ -1,0 +1,105 @@
+{
+  "registry": {
+    "id": "POLCA-REF-MMA-2026-MVP",
+    "name": "poLCA — katalog źródłowy wskaźników i parametrów modeli",
+    "version": "2026.11-cement-netto",
+    "status": "legacy_metadata",
+    "published_at": "2026-11-24",
+    "operator": "Multicert Sp. z o.o. / EPD Polska",
+    "methodology_basis": [
+      "EN 15804+A2",
+      "ISO 14040",
+      "ISO 14044",
+      "ISO 14025",
+      "CPR 2024/3110 — historyczne odniesienie"
+    ],
+    "use_rule": "Dobór danych wymaga oceny rodzaju wskaźnika, granicy systemu, reprezentatywności i zasad właściwego programu EPD. Sam wpis w katalogu nie rozstrzyga zastosowania.",
+    "default_value_rule": "Wartość referencyjną można rozważyć przy luce danych po uzasadnieniu jej doboru. Katalog nie ustanawia obowiązku użycia poLCA ani zakazu innych właściwych źródeł.",
+    "producer_data_rule": "Dane kluczowe dla wyniku, w szczególności lepiszcze, cement, energia, paliwa, główne surowce i transport, mają pochodzić od producenta, dostawcy, EPD albo zweryfikowanych dokumentów klienta, jeżeli są dostępne.",
+    "ready_dataset_rule": "Plik zachowano dla odczytu starszego schematu. Bieżące opisy, metryki i statusy są w current_catalog_url; zastosowanie w EPD wymaga oceny konkretnego przypadku.",
+    "dpp_readiness": {
+      "status": "not_implemented",
+      "format": "JSON",
+      "export_formats": [
+        "JSON"
+      ],
+      "note": "Własny schemat JSON; brak zwalidowanego eksportu ILCD+EPD i wdrożonego paszportu cyfrowego.",
+      "documentation_url": "/o-polca/gotowosc-dpp.html"
+    },
+    "methodology_basis_status": "references_not_conformity_assessment"
+  },
+  "dataset": {
+    "code": "POLCA-EPS-BOARD-PL-MEDIAN-2026",
+    "name": "Płyty styropianowe EPS — mediana EPD zakładów w Polsce",
+    "category": "materiał",
+    "module_default": "A1-A3",
+    "unit": "m³",
+    "gwp_total_kg_co2e": 51.7,
+    "year": 2026,
+    "publication_year": 2026,
+    "last_reviewed_at": "2026-12-06",
+    "next_review_due": "2027-12-06",
+    "review_cycle": "annual",
+    "geography": "PL",
+    "technology": "Spienianie granulatu polistyrenu do spieniania, formowanie bloków i cięcie ich na płyty.",
+    "data_quality": "manufacturer_epd_reference",
+    "status": "published_sector_dataset",
+    "source_name": "Tyron, Kluczbork, ITB-EPD nr 600/2024",
+    "source_url": "https://www.itb.pl/wp-content/uploads/2024/02/ITB-EPD_600_Tyron-Sp.-z-o.o.-Polystyrene-boards-with-recycled-raw-content-min.-15.pdf#page=7",
+    "scope": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych płyt styropianowych EPS z zakładów w Polsce. Wyniki wynoszą od 50,5 do 52,8 kg CO₂e/m³ przy gęstości 13–16 kg/m³. Różnice wynikają głównie z gęstości płyt i udziału surowca z recyklingu. Moduł D nie jest uwzględniony. W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy płyt.",
+    "methodology_note": "Wskaźnik jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji. Wszystkie deklaracje podają wynik na 1 m³, dlatego wyników nie przeliczano.",
+    "limitations": "Dwie z trzech deklaracji dotyczą jednego zakładu. Deklaracja Polskiego Stowarzyszenia Producentów Styropianu podaje średnią ważoną wyników wybranych członków stowarzyszenia. Wynik na 1 m³ zależy od gęstości płyty.",
+    "preferred_replacement": "W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy płyt.",
+    "publication_status": "published_sector_dataset",
+    "review_required": false,
+    "use_allowed_for": [
+      "screening",
+      "internal_report",
+      "epd_preparation"
+    ],
+    "source_trace": [
+      {
+        "name": "ITB-EPD nr 975/2026",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Polskie Stowarzyszenie Producentów Styropianu (deklaracja branżowa)",
+        "product": "płyty EPS fasadowe, 13 kg/m³",
+        "source_valid_until": "2031-06-10",
+        "gwp_total_kg_co2e": 50.5,
+        "url": "https://www.itb.pl/wp-content/uploads/2026/08/ITB-EPD_nr-975-26-_-Polskie_Stowarzyszenie-Producentow-Styropianu-EPS.pdf#page=12"
+      },
+      {
+        "name": "ITB-EPD nr 600/2024",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Tyron, Kluczbork",
+        "product": "płyty EPS, min. 15% surowca z recyklingu, 16 kg/m³",
+        "source_valid_until": "2029-02-13",
+        "gwp_total_kg_co2e": 51.7,
+        "url": "https://www.itb.pl/wp-content/uploads/2024/02/ITB-EPD_600_Tyron-Sp.-z-o.o.-Polystyrene-boards-with-recycled-raw-content-min.-15.pdf#page=7"
+      },
+      {
+        "name": "ITB-EPD nr 411/2023",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Tyron, Kluczbork",
+        "product": "płyty EPS, min. 10% surowca z recyklingu, 16 kg/m³",
+        "source_valid_until": "2028-02-10",
+        "gwp_total_kg_co2e": 52.8,
+        "url": "https://www.itb.pl/wp-content/uploads/2023/07/ITB-EPD_NR-411-EPS-Tyron-v2.pdf#page=7"
+      }
+    ],
+    "methodology_url": "/wyroby/04.html",
+    "evidence_level": "sector_proxy",
+    "selection_mode": "context_specific_assessment",
+    "product_groups": [
+      "ogolne-epd"
+    ],
+    "material_role": "izolacja cieplna EPS",
+    "record_use_status": "reference_requires_assessment",
+    "epd_use_status": "requires_context_specific_assessment",
+    "data_level": "aggregated_indicators_and_parameters"
+  },
+  "metadata_revision": "2026-11-23",
+  "current_catalog_url": "/data/portal-catalog.json"
+}
