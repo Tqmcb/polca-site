@@ -5275,6 +5275,200 @@
       "record_use_status": "reference_requires_assessment",
       "epd_use_status": "requires_context_specific_assessment",
       "data_level": "aggregated_indicators_and_parameters"
+    },
+    {
+      "code": "POLCA-PLASTIC-SEWER-PIPE-PL-MEDIAN-2026",
+      "name": "Rury kanalizacyjne z PP i PVC-U — mediana EPD zakładów w Polsce",
+      "category": "materiał",
+      "module_default": "A1-A3",
+      "unit": "kg",
+      "gwp_total_kg_co2e": 2.41,
+      "year": 2026,
+      "publication_year": 2026,
+      "last_reviewed_at": "2026-12-06",
+      "next_review_due": "2027-12-06",
+      "review_cycle": "annual",
+      "geography": "PL",
+      "technology": "Wytłaczanie rur z polipropylenu lub nieplastyfikowanego polichlorku winylu, w tym rur strukturalnych; kanalizacja zewnętrzna i wewnętrzna.",
+      "data_quality": "manufacturer_epd_reference",
+      "status": "published_sector_dataset",
+      "source_name": "Mediana sześciu EPD: Pipelife Polska (Kartoszyno, Strzałków), Kaczmarek Malewo (Malewo)",
+      "source_url": "https://www.itb.pl/wp-content/uploads/2025/07/ITB-EPD_803_Pipelife-Polska-S.A.-Polypropylene-PP-pipes-and-fittings-for-low-noise-soil-system.pdf#page=7",
+      "scope": "Mediana wyników A1–A3 z sześciu ważnych deklaracji środowiskowych rur kanalizacyjnych z polipropylenu (cztery deklaracje) i nieplastyfikowanego polichlorku winylu (dwie deklaracje) z zakładów w Polsce. Wyniki wynoszą od 1,84 do 2,81 kg CO₂e/kg. Moduł D nie jest uwzględniony. W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy rur.",
+      "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze sześciu deklaracji. Wszystkie deklaracje podają wynik na 1 kg. Dla deklaracji Łukasiewicz-ICiMB wynik obliczono jako sumę wyników modułów A1, A2 i A3.",
+      "limitations": "Deklaracje pochodzą od dwóch producentów. Mediana czterech deklaracji rur z PP również wynosi 2,41 kg CO₂e/kg. Deklaracje nie podają masy rury na 1 m, dlatego wartości na 1 m nie wyznaczono. Wartość nie dotyczy studzienek i komór.",
+      "preferred_replacement": "W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy rur.",
+      "publication_status": "published_sector_dataset",
+      "review_required": false,
+      "use_allowed_for": [
+        "screening",
+        "internal_report",
+        "epd_preparation"
+      ],
+      "source_trace": [
+        {
+          "name": "ITB-EPD nr 803/2025",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Pipelife Polska, Kartoszyno i Strzałków",
+          "product": "rury i kształtki PP do kanalizacji wewnętrznej",
+          "source_valid_until": "2030-06-27",
+          "gwp_total_kg_co2e": 2.28,
+          "url": "https://www.itb.pl/wp-content/uploads/2025/07/ITB-EPD_803_Pipelife-Polska-S.A.-Polypropylene-PP-pipes-and-fittings-for-low-noise-soil-system.pdf#page=7"
+        },
+        {
+          "name": "ITB-EPD nr 805/2025",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Pipelife Polska, Kartoszyno i Strzałków",
+          "product": "rury i kształtki PVC-U do kanalizacji i drenażu, DN 50–400",
+          "source_valid_until": "2030-06-27",
+          "gwp_total_kg_co2e": 2.64,
+          "url": "https://www.itb.pl/wp-content/uploads/2025/07/ITB-EPD_805_Pipelife-Polska-S.A.-Pipes-and-fittings-made-of-unplasticized-polyvinyl-chloride-PVC-U-for-sewerage-and-drainage.pdf#page=7"
+        },
+        {
+          "name": "05-05/2024 (Łukasiewicz-ICiMB)",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Kaczmarek Malewo, Malewo",
+          "product": "rury kanalizacyjne PP",
+          "source_valid_until": "2029-05-27",
+          "gwp_total_kg_co2e": 2.54,
+          "url": "https://icimb.lukasiewicz.gov.pl/wp-content/uploads/sites/46/2025/12/pdf53.pdf#page=10"
+        },
+        {
+          "name": "03-06/2024 (Łukasiewicz-ICiMB)",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Kaczmarek Malewo, Malewo",
+          "product": "rury kanalizacyjne PP ML",
+          "source_valid_until": "2029-06-11",
+          "gwp_total_kg_co2e": 1.84,
+          "url": "https://icimb.lukasiewicz.gov.pl/wp-content/uploads/sites/46/2025/12/pdf45.pdf#page=9"
+        },
+        {
+          "name": "02-05/2024 (Łukasiewicz-ICiMB)",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Kaczmarek Malewo, Malewo",
+          "product": "rury strukturalne K2-Kan z PP",
+          "source_valid_until": "2029-05-22",
+          "gwp_total_kg_co2e": 2.81,
+          "url": "https://icimb.lukasiewicz.gov.pl/wp-content/uploads/sites/46/2025/12/pdf32.pdf#page=9"
+        },
+        {
+          "name": "04-06/2024 (Łukasiewicz-ICiMB)",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Kaczmarek Malewo, Malewo",
+          "product": "rury kanalizacyjne PVC-U",
+          "source_valid_until": "2029-06-12",
+          "gwp_total_kg_co2e": 2.14,
+          "url": "https://icimb.lukasiewicz.gov.pl/wp-content/uploads/sites/46/2025/12/pdf51.pdf#page=9"
+        }
+      ],
+      "methodology_url": "/wyroby/18.html",
+      "evidence_level": "sector_proxy",
+      "selection_mode": "context_specific_assessment",
+      "product_groups": [
+        "ogolne-epd"
+      ],
+      "material_role": "kanalizacja, rury z tworzyw sztucznych",
+      "record_use_status": "reference_requires_assessment",
+      "epd_use_status": "requires_context_specific_assessment",
+      "data_level": "aggregated_indicators_and_parameters"
+    },
+    {
+      "code": "POLCA-STEEL-PANEL-RADIATOR-EU-MEDIAN-2026",
+      "name": "Stalowe grzejniki płytowe — mediana EPD producentów europejskich (dane zastępcze)",
+      "category": "materiał",
+      "module_default": "A1-A3",
+      "unit": "kg",
+      "gwp_total_kg_co2e": 2.82,
+      "year": 2026,
+      "publication_year": 2026,
+      "last_reviewed_at": "2026-12-06",
+      "next_review_due": "2027-12-06",
+      "review_cycle": "annual",
+      "geography": "EU",
+      "technology": "Tłoczenie i zgrzewanie płyt ze stali niskowęglowej, montaż konwektorów, malowanie proszkowe.",
+      "data_quality": "manufacturer_epd_reference",
+      "status": "published_sector_dataset",
+      "source_name": "Mediana czterech EPD: Purmo (Rybnik), Kermi, Stelrad, Altech",
+      "source_url": "https://cdn.byggtjeneste.no/nobb/76997c2a-95a2-4093-9d01-4b7cee41cb61#page=8",
+      "scope": "Mediana wyników A1–A3 z deklaracji środowiskowych stalowych grzejników płytowych czterech producentów: Purmo (zakład w Rybniku), Kermi (Niemcy i Czechy), Stelrad (Holandia i Turcja) oraz Altech (Turcja). Wyniki wynoszą od 2,66 do 2,90 kg CO₂e/kg. Moduł D nie jest uwzględniony. W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy grzejników.",
+      "methodology_note": "W Polsce jest jedna deklaracja stalowych grzejników płytowych, dlatego przyjęto medianę deklaracji czterech producentów, po jednej deklaracji na producenta. Stelrad ma siedem deklaracji dla odmian grzejników; przyjęto deklarację, której wynik równa się medianie tych siedmiu wyników. Wszystkie deklaracje podają wynik na 1 kg.",
+      "limitations": "Dane zastępcze: trzy z czterech deklaracji dotyczą zakładów spoza Polski. Wynik deklaracji Purmo z zakładu w Rybniku (2,80 kg CO₂e/kg) różni się od mediany o mniej niż 1%. Deklaracje nie podają wyniku na sztukę ani na 1 kW mocy cieplnej.",
+      "preferred_replacement": "W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy grzejników.",
+      "publication_status": "published_sector_dataset",
+      "review_required": false,
+      "use_allowed_for": [
+        "screening",
+        "internal_report",
+        "epd_preparation"
+      ],
+      "source_trace": [
+        {
+          "name": "HUB-1251",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Purmo Group, Rybnik",
+          "product": "grzejniki płytowe Purmo, Radson, Thermopanel",
+          "source_valid_until": "2029-03-22",
+          "gwp_total_kg_co2e": 2.8,
+          "url": "https://cdn.byggtjeneste.no/nobb/76997c2a-95a2-4093-9d01-4b7cee41cb61#page=8"
+        },
+        {
+          "name": "EPD-VAS-20230254-CCB1-EN",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Vasco Group (Kermi), Plattling (Niemcy) i Stříbro (Czechy)",
+          "product": "grzejniki stalowe",
+          "source_valid_until": "2028-08-28",
+          "gwp_total_kg_co2e": 2.66,
+          "url": "https://vasco.eu/files/downloads/environmental-product-declaration/Environmental-Product-Declaration.pdf#page=5"
+        },
+        {
+          "name": "EPD-IES-0012322",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Stelrad, zakłady w Holandii i Turcji",
+          "product": "grzejniki płytowe z czterema przyłączami",
+          "source_valid_until": "2029-01-25",
+          "gwp_total_kg_co2e": 2.83,
+          "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/9ac3008f-6703-4e62-f144-08dc1774f3d4/Documents#page=8"
+        },
+        {
+          "name": "S-P-06735",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Altech (Dahl Sverige), zakład w Turcji",
+          "product": "grzejniki płytowe",
+          "source_valid_until": "2027-08-31",
+          "gwp_total_kg_co2e": 2.9,
+          "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/80577ec6-9a2f-42ee-7261-08da598ce856/Documents#page=7"
+        },
+        {
+          "name": "EPD-IES-0028477",
+          "type": "manufacturer_epd",
+          "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Grzejnik łazienkowy, inny wyrób.",
+          "manufacturer": "Zehnder, Bolesławiec",
+          "product": "grzejnik łazienkowy malowany",
+          "source_valid_until": "2031-03-02",
+          "gwp_total_kg_co2e": 4.19,
+          "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/74a60069-b925-451a-6202-08de630d56da/Documents#page=10"
+        }
+      ],
+      "methodology_url": "/wyroby/27.html",
+      "evidence_level": "sector_proxy",
+      "selection_mode": "context_specific_assessment",
+      "product_groups": [
+        "ogolne-epd"
+      ],
+      "material_role": "ogrzewanie, grzejnik stalowy",
+      "record_use_status": "reference_requires_assessment",
+      "epd_use_status": "requires_context_specific_assessment",
+      "data_level": "aggregated_indicators_and_parameters"
     }
   ],
   "meta": {

@@ -1084,6 +1084,45 @@
         "dane zastępcze"
       ],
       "include_source_trace": true
+    },
+    "POLCA-PLASTIC-SEWER-PIPE-PL-MEDIAN-2026": {
+      "title": "Rury kanalizacyjne z PP i PVC-U — mediana EPD zakładów w Polsce",
+      "category_id": "materialy",
+      "year_type": "publication",
+      "status_id": "reference",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "boundary": "A1–A3",
+      "description": "Mediana wyników A1–A3 z sześciu ważnych deklaracji środowiskowych rur kanalizacyjnych z PP i PVC-U z zakładów w Polsce. Wyniki wynoszą od 1,84 do 2,81 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+      "methodology_href": "/wyroby/18.html",
+      "keywords": [
+        "POLCA-PLASTIC-SEWER-PIPE-PL-MEDIAN-2026",
+        "rury kanalizacyjne",
+        "kanalizacja",
+        "rury PP",
+        "rury PVC-U",
+        "rury z tworzyw",
+        "mediana"
+      ],
+      "include_source_trace": true
+    },
+    "POLCA-STEEL-PANEL-RADIATOR-EU-MEDIAN-2026": {
+      "title": "Stalowe grzejniki płytowe — mediana EPD producentów europejskich (dane zastępcze)",
+      "category_id": "materialy",
+      "year_type": "publication",
+      "status_id": "reference",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "boundary": "A1–A3",
+      "description": "Mediana wyników A1–A3 z deklaracji środowiskowych stalowych grzejników płytowych czterech producentów, w tym Purmo z zakładu w Rybniku. Wyniki wynoszą od 2,66 do 2,90 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+      "methodology_href": "/wyroby/27.html",
+      "keywords": [
+        "POLCA-STEEL-PANEL-RADIATOR-EU-MEDIAN-2026",
+        "grzejnik",
+        "grzejniki płytowe",
+        "grzejnik stalowy",
+        "ogrzewanie",
+        "dane zastępcze"
+      ],
+      "include_source_trace": true
     }
   },
   "residual_energy_2025": {
