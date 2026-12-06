@@ -106,6 +106,19 @@
         return value.toLocaleString('pl-PL', { maximumFractionDigits: decimals });
     }
 
+    function transportResults(distance, mass, factor, returnFactor) {
+        var total = distance * mass * factor * returnFactor;
+        var perTon = mass > 0 ? total / mass : null;
+        var perTkm = distance > 0 && mass > 0 ? total / (distance * mass) : null;
+        return [total, perTon, perTkm];
+    }
+
+    function formatTransportResults(values) {
+        return values.map(function (value, index) {
+            return value === null ? 'Nie dotyczy' : formatTransport(value, index + 1);
+        });
+    }
+
     function calcTransport() {
         var errors = [];
         var distance = nonnegative('transDistance', 'Odległość [km]', errors);
@@ -114,15 +127,13 @@
         var returnFactor = Number(choice('transReturn', ['1', '1.5', '2'], 'Przebieg powrotny', errors));
         if (showError('transInputWarn', errors, ['transResult', 'transPerTon', 'transPerTkm'])) return;
 
-        var total = distance * mass * factor * returnFactor;
-        var perTon = mass > 0 ? total / mass : 0;
-        var perTkm = distance > 0 && mass > 0 ? total / (distance * mass) : 0;
-
-        finiteResults([total, perTon, perTkm], errors);
+        var values = transportResults(distance, mass, factor, returnFactor);
+        finiteResults(values.filter(function (value) { return value !== null; }), errors);
         if (showError('transInputWarn', errors, ['transResult', 'transPerTon', 'transPerTkm'])) return;
-        $('transResult').textContent = formatTransport(total, 1);
-        $('transPerTon').textContent = formatTransport(perTon, 2);
-        $('transPerTkm').textContent = formatTransport(perTkm, 3);
+        var formatted = formatTransportResults(values);
+        $('transResult').textContent = formatted[0];
+        $('transPerTon').textContent = formatted[1];
+        $('transPerTkm').textContent = formatted[2];
     }
 
     function bindInputs(ids, update) {
@@ -135,7 +146,7 @@
     }
 
     if (typeof module === 'object' && module.exports) {
-        module.exports = { convertUnit, formatConverted, energyFactors, massFactors };
+        module.exports = { convertUnit, formatConverted, energyFactors, massFactors, transportResults, formatTransportResults };
         return;
     }
 
@@ -147,4 +158,7 @@
     });
     bindInputs(['convFuelVal', 'convFuelFrom'], convertFuel);
     bindInputs(['transDistance', 'transMass', 'transMode', 'transReturn'], calcTransport);
+    if ($('transInputs')) {
+        $('transInputs').disabled = false;
+    }
 })();

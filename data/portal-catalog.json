@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "catalog_version": "2026-11-24.1",
+  "catalog_version": "2026-12-06.1",
   "counts": {
-    "data_positions": 34,
+    "data_positions": 35,
     "withdrawn_positions": 12,
     "parameter_sets": 1,
     "control_references": 8,
@@ -106,6 +106,73 @@
       "source_record_href": "/data/energia-pl-2025-v5/profil-37.json",
       "geography": "PL",
       "is_default": false,
+      "cpr_family_ids": [],
+      "cpr_related": [],
+      "cpr_scope_note": null
+    },
+    {
+      "id": "energia-rezydualna-polska-2025-v6",
+      "title": "Miks rezydualny energii elektrycznej — Polska 2025, v6",
+      "kind": "dataset",
+      "category_id": "energia",
+      "category_label": "Energia",
+      "year": 2025,
+      "year_type": "reference",
+      "status_id": "research_model",
+      "status_label": "Model badawczy",
+      "description": "Model obejmuje energię pozostałą po rozliczeniu gwarancji pochodzenia. Wpływ na klimat wynosi 0,796691 kg ekw. CO₂/kWh przy średnim napięciu i 0,834405 kg ekw. CO₂/kWh przy niskim. Model nie ma formalnej kwalifikacji do deklaracji środowiskowych wyrobów.",
+      "href": "/energia-rezydualna-polska-2025-v6.html",
+      "unit": "kg ekw. CO₂/kWh",
+      "boundary": "Cykl życia 1 kWh energii elektrycznej dostarczonej odbiorcy na średnim lub niskim napięciu.",
+      "indicator_label": "GWP-total — całkowity wpływ na klimat",
+      "source_name": "poLCA — model badawczy v6, obliczenie run-005",
+      "source_url": "/energia-rezydualna-polska-2025-v6.html#wyniki",
+      "formats": [
+        "CSV"
+      ],
+      "downloads": [
+        {
+          "label": "37 wskaźników bazowych dla obu napięć",
+          "format": "CSV",
+          "href": "/data/energia-rezydualna-polska-2025-v6.csv"
+        },
+        {
+          "label": "Porównanie wariantów podziału węgla",
+          "format": "CSV",
+          "href": "/data/energia-rezydualna-polska-2025-v6-porownanie-wegla.csv"
+        },
+        {
+          "label": "Porównanie wariantów z danymi o paliwach za 2025 r.",
+          "format": "CSV",
+          "href": "/data/energia-rezydualna-polska-2025-v6-paliwa-2025.csv"
+        }
+      ],
+      "methodology_href": "/energia-rezydualna-polska-2025-v6.html#zastosowanie",
+      "related_ids": [
+        "PL2025_PHYSICAL_DELIVERED_v5"
+      ],
+      "keywords": [
+        "miks rezydualny v6",
+        "energia rezydualna",
+        "residual mix",
+        "gwarancje pochodzenia",
+        "prąd",
+        "niskie napięcie",
+        "średnie napięcie",
+        "37 wskaźników",
+        "run-005",
+        "ślad węglowy"
+      ],
+      "record_type": "indicator_profile",
+      "indicator_count": 37,
+      "reference_unit": "kWh",
+      "geography": "PL",
+      "is_default": false,
+      "values_by_voltage": {
+        "medium": 0.7966910117799431,
+        "low": 0.8344047068544689
+      },
+      "source_record_href": "/data/energia-rezydualna-polska-2025-v6.csv",
       "cpr_family_ids": [],
       "cpr_related": [],
       "cpr_scope_note": null
@@ -3745,12 +3812,12 @@
       ],
       "downloads": [
         {
-          "label": "MET-002 — PDF",
+          "label": "MET-002 — archiwalny PDF ze sprostowaniem",
           "format": "PDF",
           "href": "/metodyki/MET-002-energia.pdf"
         },
         {
-          "label": "Skrót dokumentu — PDF",
+          "label": "Aktualna instrukcja dla producenta — PDF",
           "format": "PDF",
           "href": "/dokumenty/onepager-energia-producent.pdf"
         }
@@ -4075,7 +4142,7 @@
     },
     {
       "id": "article-aluminium-epd",
-      "title": "Aluminium recyklingowe w EPD — różnica 10-krotna",
+      "title": "Jak porównać dane o śladzie węglowym aluminium pierwotnego i wtórnego?",
       "kind": "article",
       "category_id": "materialy",
       "category_label": "Materiały",
@@ -4083,7 +4150,7 @@
       "year_type": "publication",
       "status_id": "archive",
       "status_label": "Publikacja archiwalna",
-      "description": "Dlaczego GWP aluminium pierwotnego (8,24 kg CO₂e/kg) różni się 10-krotnie od aluminium recyklingowego (0,55 kg CO₂e/kg)? Metodologia cut-off vs system expansion w EPD.",
+      "description": "Jak ustalić, które etapy produkcji aluminium obejmuje wskaźnik, i dobrać dane do deklaracji środowiskowej wyrobu (EPD).",
       "href": "/blog-aluminium-epd.html",
       "unit": null,
       "boundary": null,
@@ -4340,7 +4407,7 @@
     },
     {
       "id": "article-en15804-a3-avs3plus",
-      "title": "EN 15804+A3 i System AVS 3+ — co czeka producentów wyrobów budowlanych",
+      "title": "Jakie zadania ma producent wyrobu budowlanego w systemie 3+?",
       "kind": "article",
       "category_id": "artykuly",
       "category_label": "Artykuły",
@@ -4348,7 +4415,7 @@
       "year_type": "publication",
       "status_id": "archive",
       "status_label": "Publikacja archiwalna",
-      "description": "Historyczne omówienie prac nad EN 15804 i systemu oceny 3+. Status normy, weryfikacja EPD i notyfikacja jednostki wymagają odrębnego ustalenia.",
+      "description": "Zakres zadań producenta i jednostki notyfikowanej w systemach 3 i 3+ według rozporządzenia (UE) 2024/3110. Rola deklaracji środowiskowej wyrobu i normy EN 15804.",
       "href": "/blog-en15804-a3-avs3plus.html",
       "unit": null,
       "boundary": null,
@@ -4680,7 +4747,7 @@
       "methodology_href": null,
       "related_ids": [],
       "keywords": [
-        "Co zawiera Katalog ma 34 pozycje danych w wersji 2026-11-24.1: energia elektryczna, materiały budowlane, paliwa i transport. Profil energii Polska 2025 v5 zawiera 37 wskaźników na 1 kWh. Kalkulatory udostępniają przyjęte współczynniki obliczeniowe. Pozycje katalogu to zagregowane wskaźniki, założenia i metadane. Karta zbioru mówi, co zawiera pobranie. ",
+        "Co zawiera Katalog danych o energii, budownictwie, paliwach i transporcie. Średni miks krajowy v5 i badawczy model miksu rezydualnego v6. Kalkulatory udostępniają przyjęte współczynniki obliczeniowe. Pozycje katalogu to zagregowane wskaźniki, założenia i metadane. Karta zbioru mówi, co zawiera pobranie. ",
         "Do czego służy Dane służą do obliczeń dla wyrobu, budynku lub pojedynczego procesu oraz jako wejście do deklaracji środowiskowej wyrobu (EPD) i ocen wymaganych przez rozporządzenie o wyrobach budowlanych (CPR). Przyjęcie zbioru do konkretnego programu i wyrobu jest osobną decyzją, zapisaną przy wersji. ",
         "Kto prowadzi Portal prowadzi Multicert Sp. z o.o., operator programu EPD Polska. Zasady programu, w tym wymagania weryfikacji, publikuje program. ",
         "Licencje i dokumentacja Warunki wykorzystania są przypisane do zbioru lub pliku. Profil energii 2025 ma własne warunki wynikające ze źródła danych tła; dokumenty udostępniane na licencji CC BY 4.0 mają oznaczenie licencji w treści. Metody opisuje strona Metody i źródła, zmiany rejestr zmian, sposób cytowania osobna strona. "
@@ -4712,7 +4779,7 @@
       "related_ids": [],
       "keywords": [
         "Opis poLCA to katalog danych i modeli środowiskowych dla Polski, prowadzony przez Multicert Sp. z o.o., operatora programu EPD Polska (EPD: deklaracja środowiskowa wyrobu). Dane są tworzone jako wejście do oceny cyklu życia wyrobów, deklaracji EPD i ocen wymaganych przez rozporządzenie o wyrobach budowlanych (CPR). Portal udostępnia wskaźniki energii elektrycznej, materiałów, paliw i transportu wraz z dokumentacją metody i plikami do pobrania. ",
-        "Fakty do przytoczenia Katalog: 34 pozycje danych, wersja 2026-11-24.1. Profil energii Polska 2025 v5: miks fizyczny, 37 wskaźników na 1 kWh energii dostarczonej, wydanie pakietu 2026-11-23.1; odbiór techniczny zakończony, formalne przyjęcie do programu otwarte. Źródła danych i metod wykorzystane w profilu energii: Eurostat, PSE, Komisja Europejska, WUG, PIG-PIB, Ministerstwo Energii, KOBiZE (Krajowy Ośrodek Bilansowania i Zarządzania Emisjami), TAURON, Euro Chlor, NMD. Dane tła: zmodyfikowana baza inwentarzowa szwajcarskiej administracji federalnej (BAFU:2026). ",
+        "Fakty do przytoczenia Wersja katalogu i liczba pozycji. Średni miks krajowy v5 i badawczy model miksu rezydualnego v6. Wskaźniki dla Polski za 2025 r. Źródła danych i metod wykorzystane w profilu energii: Eurostat, PSE, Komisja Europejska, WUG, PIG-PIB, Ministerstwo Energii, KOBiZE (Krajowy Ośrodek Bilansowania i Zarządzania Emisjami), TAURON, Euro Chlor, NMD. Dane tła: zmodyfikowana baza inwentarzowa szwajcarskiej administracji federalnej (BAFU:2026). ",
         "Materiały Dokumentacja metod, statusy i rejestr zmian są dostępne publicznie. Przy cytowaniu obowiązuje wzór ze strony Jak cytować. "
       ],
       "cpr_family_ids": [],

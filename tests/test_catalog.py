@@ -5,6 +5,7 @@ Run after generating catalog and pages:
 """
 from __future__ import annotations
 
+import csv
 import hashlib
 import importlib.util
 import json
@@ -19,6 +20,7 @@ SPEC = importlib.util.spec_from_file_location('build_catalog', ROOT / 'scripts/b
 BUILDER = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(BUILDER)
 ENERGY_ID = 'PL2025_PHYSICAL_DELIVERED_v5'
+RESIDUAL_ID = 'energia-rezydualna-polska-2025-v6'
 ENERGY_HASHES = {
     'Polska-energia-2025-v3-do-recenzji.zip': 'df4adf267fa0e8266aacaa279f5b7becbe6744ef5941f263a82335c31f4e3558',
     'przyklad-10-kWh.json': '368986391b5909145a7a93042dfe50f1d7d73227d62e6ef85e29536c586b99d9',
@@ -76,10 +78,10 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(expected, (ROOT / 'data/portal-catalog.json').read_text(encoding='utf-8'))
 
     def test_positions_not_files_or_indicators(self):
-        self.assertEqual(len(self.datasets), 46)
-        self.assertEqual(set(self.datasets), set(self.legacy) | {ENERGY_ID, 'PL2025_PHYSICAL_DELIVERED_v4'})
+        self.assertEqual(len(self.datasets), 47)
+        self.assertEqual(set(self.datasets), set(self.legacy) | {ENERGY_ID, RESIDUAL_ID, 'PL2025_PHYSICAL_DELIVERED_v4'})
         self.assertEqual(self.catalog['counts']['data_positions'], len(self.catalog['datasets']))
-        self.assertEqual(self.catalog['counts']['data_positions'], 34)
+        self.assertEqual(self.catalog['counts']['data_positions'], 35)
         self.assertEqual(self.catalog['counts']['withdrawn_positions'], 12)
         self.assertEqual(self.catalog['counts']['parameter_sets'], 1)
         self.assertEqual(self.catalog['counts']['control_references'], 8)
@@ -88,6 +90,29 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(len(parameter_sets), 1)
         self.assertNotIn('value', parameter_sets[0])
         self.assertEqual(self.datasets[ENERGY_ID]['indicator_count'], 37)
+
+    def test_research_profile_preserves_both_voltage_levels_and_links(self):
+        record = self.datasets[RESIDUAL_ID]
+        self.assertIn(record, self.catalog['datasets'])
+        self.assertEqual(record['status_id'], 'research_model')
+        self.assertFalse(record['is_default'])
+        self.assertNotIn('value', record)
+        with (ROOT / record['source_record_href'].lstrip('/')).open(encoding='utf-8-sig', newline='') as stream:
+            rows = list(csv.DictReader(stream, delimiter=';'))
+        self.assertEqual(record['indicator_count'], len(rows))
+        total = next(r for r in rows if r['kod'] == 'GWP-total')
+        self.assertEqual(record['values_by_voltage'], {
+            'medium': Decimal(total['srednie_napiecie']), 'low': Decimal(total['niskie_napiecie']),
+        })
+        self.assertIn(ENERGY_ID, record['related_ids'])
+        for name in ('datasety.html', 'szukaj.html', 'dane-wspolne.html', 'pobierz.html'):
+            page = (ROOT / name).read_text()
+            with self.subTest(page=name):
+                self.assertIn(f'href="{record["href"]}"', page)
+                self.assertIn(f'href="{self.datasets[ENERGY_ID]["href"]}"', page)
+        downloads = (ROOT / 'pobierz.html').read_text()
+        for file in record['downloads']:
+            self.assertIn(f'href="{file["href"]}"', downloads)
 
     def test_all_ids_unique_and_relationships_resolve(self):
         all_items = self.records + self.resources + self.catalog['collections']

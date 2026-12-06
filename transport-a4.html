@@ -31,11 +31,12 @@
 
     <section id="transport" class="card card-lg section-gap">
         <h2 class="card-title">Kalkulator emisji z transportu</h2>
-        <p class="card-text" style="margin-bottom: 1.25rem;">Wynik = odległość × masa × wybrany współczynnik × mnożnik powrotu. Współczynniki transportu są historycznymi założeniami tego narzędzia, w kg CO₂e na tonokilometr (tkm). Opcje powrotu to scenariusze użytkownika; nie stanowią uniwersalnego wymagania normy.</p>
+        <p class="card-text" style="margin-bottom: 1.25rem;">Wynik to iloczyn odległości, masy ładunku, wskaźnika dla wybranego środka transportu i mnożnika powrotu. Jeden tonokilometr (tkm) oznacza przewóz jednej tony na odległość jednego kilometra. W przykładzie poLCA uwzględniamy pusty przejazd powrotny, zwiększając wynik o połowę (mnożnik 1,5). Możesz zmienić ten mnożnik stosownie do trasy przewozu.</p>
 
+        <noscript><p class="calc-note">Poniżej podajemy wynik dla pokazanych ustawień. Włączenie JavaScript w przeglądarce pozwala zmieniać dane przewozu.</p></noscript>
         <p class="calc-note" id="transInputWarn" role="alert" hidden></p>
         <div class="calc-grid">
-            <div class="calc-group">
+            <fieldset id="transInputs" class="calc-group" aria-label="Dane przewozu" style="border:0; margin:0; padding:0; min-width:0;" disabled>
                 <div>
                     <label class="calc-label" for="transDistance">Dystans [km]</label>
                     <input type="number" id="transDistance" required aria-describedby="transInputWarn" class="calc-input" value="100" min="0" step="10">
@@ -64,32 +65,32 @@
                         <option value="2">100% (pełny powrót)</option>
                     </select>
                 </div>
-                <p class="calc-note">Współczynniki GWP-total dla modułu A4 pochodzą ze zbiorów ÖKOBAUDAT 2026 (wersja 20.26.070): <a href="https://oekobaudat.de/OEKOBAU.DAT/datasetdetail/process.xhtml?uuid=330f8948-8463-4b63-a14a-3fedcc175180&version=20.26.070">zestaw 40 t</a>, <a href="https://oekobaudat.de/OEKOBAU.DAT/datasetdetail/process.xhtml?uuid=bb74d2a2-249a-4245-a1bb-7bde61f2f613&version=20.26.070">20–26 t</a>, <a href="https://oekobaudat.de/OEKOBAU.DAT/datasetdetail/process.xhtml?uuid=96115e68-18fe-4cdb-a1e4-ef38d0965929&version=20.26.070">12–14 t</a>, <a href="https://oekobaudat.de/OEKOBAU.DAT/datasetdetail/process.xhtml?uuid=49bf7941-ef0e-44d1-ba17-98ff0dae08c6&version=20.26.070">7,5–12 t</a>, <a href="https://oekobaudat.de/OEKOBAU.DAT/datasetdetail/process.xhtml?uuid=b04a12ef-0842-4ee9-b411-02d8073f0f96&version=20.26.070">kolej</a>, <a href="https://oekobaudat.de/OEKOBAU.DAT/datasetdetail/process.xhtml?uuid=5b617407-2029-4b47-84d0-2caf10937b1d&version=20.26.070">barka</a>, <a href="https://oekobaudat.de/OEKOBAU.DAT/datasetdetail/process.xhtml?uuid=32c020ee-4c79-4fe1-9550-02813e06c7f0&version=20.26.070">masowiec</a>. Zbiory dotyczą Niemiec, rok odniesienia 2023. Zbiory dla samochodów dotyczą pojazdów Euro 5 przy załadowaniu 85%. Wskaźnik dla kolei obejmuje energię elektryczną z sieci niemieckiej, dlatego dla przewozu w Polsce jest zaniżony. Dla własnej floty należy stosować dane przewoźnika.</p>
-            </div>
+                <p class="calc-note">Wskaźniki całkowitego wpływu na klimat (GWP-total) dla transportu na budowę pochodzą z bazy ÖKOBAUDAT. W wydaniu z 2026 r. (wersja 20.26.070) udostępniono dane dla następujących środków transportu: <a href="https://oekobaudat.de/OEKOBAU.DAT/datasetdetail/process.xhtml?uuid=330f8948-8463-4b63-a14a-3fedcc175180&version=20.26.070">zestaw 40 t</a>, <a href="https://oekobaudat.de/OEKOBAU.DAT/datasetdetail/process.xhtml?uuid=bb74d2a2-249a-4245-a1bb-7bde61f2f613&version=20.26.070">20–26 t</a>, <a href="https://oekobaudat.de/OEKOBAU.DAT/datasetdetail/process.xhtml?uuid=96115e68-18fe-4cdb-a1e4-ef38d0965929&version=20.26.070">12–14 t</a>, <a href="https://oekobaudat.de/OEKOBAU.DAT/datasetdetail/process.xhtml?uuid=49bf7941-ef0e-44d1-ba17-98ff0dae08c6&version=20.26.070">7,5–12 t</a>, <a href="https://oekobaudat.de/OEKOBAU.DAT/datasetdetail/process.xhtml?uuid=b04a12ef-0842-4ee9-b411-02d8073f0f96&version=20.26.070">kolej</a>, <a href="https://oekobaudat.de/OEKOBAU.DAT/datasetdetail/process.xhtml?uuid=5b617407-2029-4b47-84d0-2caf10937b1d&version=20.26.070">barka</a>, <a href="https://oekobaudat.de/OEKOBAU.DAT/datasetdetail/process.xhtml?uuid=32c020ee-4c79-4fe1-9550-02813e06c7f0&version=20.26.070">masowiec</a>. Zbiory dotyczą Niemiec, rok odniesienia 2023. Zbiory dla samochodów dotyczą pojazdów Euro 5 przy załadowaniu 85%. Wskaźnik kolejowy uwzględnia niemiecki miks energii elektrycznej. Przy przewozie w Polsce wynik zależy od danych o energii użytej przez przewoźnika. Dla własnej floty należy stosować dane przewoźnika.</p>
+            </fieldset>
             <div class="card calc-result-block">
                 <div>
                     <div class="calc-result-label">Oszacowanie CO₂e — transport całkowity</div>
                     <div class="calc-result-value">
-                        <span id="transResult">111,6</span> <small>kg CO₂e</small>
+                        <span id="transResult">303,5</span> <small>kg CO₂e</small>
                     </div>
                 </div>
                 <div class="calc-divider"></div>
                 <div>
-                    <div class="calc-result-label">Na tonę materiału</div>
+                    <div class="calc-result-label">Na tonę materiału (kg CO₂e/t)</div>
                     <div class="calc-result-value secondary">
-                        <span id="transPerTon">4,65</span> <small>kg CO₂e/t</small>
+                        <span id="transPerTon">12,65</span>
                     </div>
                 </div>
                 <div>
-                    <div class="calc-result-label">Na tonokilometr (z powrotem)</div>
+                    <div class="calc-result-label">Na tonokilometr, z uwzględnieniem powrotu (kg CO₂e/tkm)</div>
                     <div class="calc-result-value secondary">
-                        <span id="transPerTkm">0,047</span> <small>kg CO₂e/tkm</small>
+                        <span id="transPerTkm">0,126</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 </div></main>
-<script src="js/narzedzia.js?v=20261123f"></script>
+<script src="js/narzedzia.js?v=00733ce6c0"></script>
 <footer class="portal-footer"><div class="portal-shell"><div><a class="portal-brand" href="/">po<span>LCA</span></a><p>Dane i modele do oceny cyklu życia.</p><p>Multicert Sp. z o.o.<br>Operator programu EPD Polska</p></div><div><h2>Dane i obliczenia</h2><a href="/wyroby.html">Rodziny wyrobów</a><a href="/dane-wspolne.html">Energia, paliwa i transport</a><a href="/datasety.html">Katalog danych</a><a href="/kalkulatory.html">Kalkulatory</a><a href="/pobierz.html">Pliki do pobrania</a></div><div><h2>Pomoc</h2><a href="/jak-korzystac.html">Jak korzystać z portalu</a><a href="/pytania.html">Pytania i odpowiedzi</a><a href="/blog.html">Artykuły i wyjaśnienia</a><a href="/metodyka.html">Metody i źródła</a></div><div><h2>O projekcie</h2><a href="/o-polca/">O poLCA</a><a href="/rejestr-zmian.html">Rejestr zmian</a><a href="/o-polca/cytowanie.html">Jak cytować</a><a href="mailto:info@epd.org.pl">info@epd.org.pl</a></div></div><div class="portal-shell portal-footer-bottom"><span>© 2026 Multicert</span><span>Warunki wykorzystania danych podano w opisie każdego zbioru.</span><a href="https://epd.org.pl/">Program EPD Polska</a></div></footer></body>
 </html>
