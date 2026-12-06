@@ -4427,6 +4427,262 @@
       "record_use_status": "reference_requires_assessment",
       "epd_use_status": "requires_context_specific_assessment",
       "data_level": "aggregated_indicators_and_parameters"
+    },
+    {
+      "code": "POLCA-FLOAT-GLASS-PL-PLANTS-MEDIAN-2026",
+      "name": "Szkło float — mediana EPD producentów mających huty w Polsce",
+      "category": "materiał",
+      "module_default": "A1-A3",
+      "unit": "t",
+      "gwp_total_kg_co2e": 974,
+      "year": 2026,
+      "publication_year": 2026,
+      "last_reviewed_at": "2026-12-06",
+      "next_review_due": "2027-12-06",
+      "review_cycle": "annual",
+      "geography": "EU",
+      "technology": "Wytapianie szkła sodowo-wapniowo-krzemianowego i formowanie tafli na kąpieli cynowej; szkło bezbarwne, niepowlekane.",
+      "data_quality": "manufacturer_epd_reference",
+      "status": "published_sector_dataset",
+      "source_name": "Mediana czterech EPD: Pilkington, Guardian, Saint-Gobain Glass, Glas Trösch",
+      "source_url": "https://www.guardianglass.com/content/dam/guardianindustriesholdings/collateral/europe/Guardian%20Glass_EU_EPD_Unprocessed%20Flat%20Glass_exp2029AUG29.pdf#page=10",
+      "scope": "Mediana wyników A1–A3 z czterech ważnych deklaracji środowiskowych szkła float wydanych przez producentów, których huty działają w Polsce (Sandomierz, Częstochowa, Dąbrowa Górnicza, Ujazd). Każda deklaracja podaje średnią z kilku hut w Europie. Wyniki wynoszą od 910 do 1100 kg CO₂e/t. Moduł D nie jest uwzględniony. W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy szkła.",
+      "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze czterech deklaracji, zaokrągloną do 1 kg CO₂e/t. Wyniki podane na 1 m² przeliczono na 1 t według masy podanej w deklaracjach: 10 kg/m² dla szkła o grubości 4 mm, a w deklaracji Pilkington 2,5 kg/m² dla szkła o grubości 1 mm.",
+      "limitations": "Żadna z deklaracji nie podaje wyniku dla huty w Polsce; wszystkie podają średnie z hut w kilku krajach Europy. Wartość nie dotyczy szkła powlekanego, hartowanego ani warstwowego.",
+      "preferred_replacement": "W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy szkła.",
+      "publication_status": "published_sector_dataset",
+      "review_required": false,
+      "use_allowed_for": [
+        "screening",
+        "internal_report",
+        "epd_preparation"
+      ],
+      "source_trace": [
+        {
+          "name": "S-P-08816",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Pilkington (NSG), huty w Niemczech, Włoszech, Polsce (Sandomierz) i Wielkiej Brytanii",
+          "product": "Optifloat, szkło float; wynik przeliczony z 2,75 kg CO₂e na 1 m² szkła o grubości 1 mm",
+          "source_valid_until": "2028-04-30",
+          "gwp_total_kg_co2e": 1100,
+          "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/86b24265-c4c3-4c2d-9790-08db25ed179a/Documents#page=12"
+        },
+        {
+          "name": "UL 4791438322.102.1",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Guardian Glass, siedem hut w Europie, w tym w Częstochowie",
+          "product": "ExtraClear, szkło niepowlekane; wynik przeliczony z 9,64 kg CO₂e na 1 m² szkła o grubości 4 mm",
+          "source_valid_until": "2029-08-29",
+          "gwp_total_kg_co2e": 964,
+          "url": "https://www.guardianglass.com/content/dam/guardianindustriesholdings/collateral/europe/Guardian%20Glass_EU_EPD_Unprocessed%20Flat%20Glass_exp2029AUG29.pdf#page=10"
+        },
+        {
+          "name": "EPD-IES-0032142",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Saint-Gobain Glass, huty w siedmiu krajach, w tym huta w Dąbrowie Górniczej",
+          "product": "PLANICLEAR 2–12 mm; wynik przeliczony z 9,10 kg CO₂e na 1 m² szkła o grubości 4 mm",
+          "source_valid_until": "2031-05-21",
+          "gwp_total_kg_co2e": 910,
+          "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/a99ffcc9-5366-49f0-243b-08deb8174b8a/Documents#page=17"
+        },
+        {
+          "name": "EPD-GLS-20230184-IBB1-EN",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Glas Trösch, cztery huty, w tym huta w Ujeździe",
+          "product": "EUROFLOAT 4 mm; wynik przeliczony z 9,83 kg CO₂e na 1 m² szkła o grubości 4 mm",
+          "source_valid_until": "2029-02-04",
+          "gwp_total_kg_co2e": 983,
+          "url": "https://www.glastroesch.com/fileadmin/user_upload/Service/Nachweise_und_Zertifikate/Umwelt_und_Qualitaetszertifikate/Floatglas_im_Bauwesen_EUROFLOAT.pdf#page=7"
+        }
+      ],
+      "methodology_url": "/wyroby/30.html",
+      "evidence_level": "sector_proxy",
+      "selection_mode": "context_specific_assessment",
+      "product_groups": [
+        "ogolne-epd"
+      ],
+      "material_role": "szkło float",
+      "record_use_status": "reference_requires_assessment",
+      "epd_use_status": "requires_context_specific_assessment",
+      "data_level": "aggregated_indicators_and_parameters"
+    },
+    {
+      "code": "POLCA-SBS-BITUMEN-MEMBRANE-PL-MEDIAN-2026",
+      "name": "Papy asfaltowe modyfikowane SBS wierzchniego krycia — mediana EPD zakładów w Polsce",
+      "category": "materiał",
+      "module_default": "A1-A3",
+      "unit": "m²",
+      "gwp_total_kg_co2e": 3.34,
+      "year": 2026,
+      "publication_year": 2026,
+      "last_reviewed_at": "2026-12-06",
+      "next_review_due": "2027-12-06",
+      "review_cycle": "annual",
+      "geography": "PL",
+      "technology": "Nasycanie i powlekanie osnowy masą asfaltową modyfikowaną SBS oraz nanoszenie posypki mineralnej. Dotyczy pap wierzchniego krycia, w tym pap jednowarstwowych.",
+      "data_quality": "manufacturer_epd_reference",
+      "status": "published_sector_dataset",
+      "source_name": "Mediana czterech EPD: Soprema Polska (Błonie, trzy deklaracje), Izobud (Krasowa)",
+      "source_url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/732fef1c-8f31-4187-1c39-08dcc1f4dc4c/Documents#page=10",
+      "scope": "Mediana wyników A1–A3 z czterech ważnych deklaracji środowiskowych pap asfaltowych wierzchniego krycia modyfikowanych SBS z zakładów w Polsce. Wyniki wynoszą od 2,86 do 3,9 kg CO₂e/m² przy masie 5,3–5,8 kg/m². Moduł D nie jest uwzględniony. W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy papy.",
+      "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze czterech deklaracji. Wszystkie deklaracje podają wynik na 1 m², dlatego wyników nie przeliczano.",
+      "limitations": "Deklaracje pochodzą od dwóch producentów. Trzy deklaracje dotyczą zakładu w Błoniu. Deklaracja Izobud podaje średnią dla grupy 26 pap. Deklaracji ITB-EPD nr 602/2024 (Nexler) nie uwzględniono w medianie, ponieważ wynik GWP-total nie jest w niej równy sumie składowych. Wartość nie dotyczy pap podkładowych.",
+      "preferred_replacement": "W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy papy.",
+      "publication_status": "published_sector_dataset",
+      "review_required": false,
+      "use_allowed_for": [
+        "screening",
+        "internal_report",
+        "epd_preparation"
+      ],
+      "source_trace": [
+        {
+          "name": "EPD-IES-0016202",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Soprema Polska, Błonie",
+          "product": "SOPRALENE PF 5000, 5,3 kg/m²",
+          "source_valid_until": "2029-08-21",
+          "gwp_total_kg_co2e": 3.18,
+          "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/732fef1c-8f31-4187-1c39-08dcc1f4dc4c/Documents#page=10"
+        },
+        {
+          "name": "EPD-IES-0024430",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Soprema Polska, Błonie",
+          "product": "SOPRALENE MF 5500 PLUS, 5,5 kg/m²",
+          "source_valid_until": "2030-06-17",
+          "gwp_total_kg_co2e": 3.9,
+          "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/33891f09-ecd3-4db5-b49d-08ddaca59ced/Documents#page=10"
+        },
+        {
+          "name": "EPD-IES-0024431",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Soprema Polska, Błonie",
+          "product": "SOPRALENE GARDEN 5800, 5,8 kg/m²",
+          "source_valid_until": "2030-06-17",
+          "gwp_total_kg_co2e": 3.5,
+          "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/1ec6798f-c808-4a42-7391-08ddac94b4e6/Documents#page=10"
+        },
+        {
+          "name": "EPD-IES-0026169",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Izobud, Krasowa",
+          "product": "średnia dla 26 pap SBS, 5,58 kg/m²",
+          "source_valid_until": "2030-11-06",
+          "gwp_total_kg_co2e": 2.86,
+          "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/1893e9dc-770d-4051-ea12-08de0587c525/Documents#page=23"
+        },
+        {
+          "name": "ITB-EPD nr 602/2024",
+          "type": "manufacturer_epd",
+          "role": "Do porównania; nie użyto jej do wyznaczenia wartości. GWP-total różni się od sumy składowych.",
+          "manufacturer": "Nexler, Gdańsk i Jasło",
+          "product": "system 8: papa jednowarstwowa termozgrzewalna, 6,5 kg/m²",
+          "source_valid_until": "2029-03-08",
+          "gwp_total_kg_co2e": 3.87,
+          "url": "https://itb.pl/wp-content/uploads/2024/09/ITB-EPD_602_NEXLER-Sp.-z-o.o-Underlay-and-top-cover-membranes.pdf#page=22"
+        }
+      ],
+      "methodology_url": "/wyroby/03.html",
+      "evidence_level": "sector_proxy",
+      "selection_mode": "context_specific_assessment",
+      "product_groups": [
+        "ogolne-epd"
+      ],
+      "material_role": "hydroizolacja, papa bitumiczna",
+      "record_use_status": "reference_requires_assessment",
+      "epd_use_status": "requires_context_specific_assessment",
+      "data_level": "aggregated_indicators_and_parameters"
+    },
+    {
+      "code": "POLCA-GYPSUM-BOARD-PL-MEDIAN-2026",
+      "name": "Płyty gipsowo-kartonowe typu A 12,5 mm — mediana EPD zakładów w Polsce",
+      "category": "materiał",
+      "module_default": "A1-A3",
+      "unit": "m²",
+      "gwp_total_kg_co2e": 1.14,
+      "year": 2026,
+      "publication_year": 2026,
+      "last_reviewed_at": "2026-12-06",
+      "next_review_due": "2027-12-06",
+      "review_cycle": "annual",
+      "geography": "PL",
+      "technology": "Kalcynacja gipsu, formowanie rdzenia gipsowego między dwiema warstwami kartonu, suszenie i cięcie płyt. Płyty typu A według EN 520.",
+      "data_quality": "manufacturer_epd_reference",
+      "status": "published_sector_dataset",
+      "source_name": "Mediana czterech EPD: Saint-Gobain Rigips (Szarbków), Siniat (Gacki, dwie deklaracje), Knauf (Rogowiec)",
+      "source_url": "https://media.siniat.pl/cert_915861_pl/original/1353178841/epd_hub-2932_siniat-smart-a.pdf#page=7",
+      "scope": "Mediana wyników A1–A3 z czterech ważnych deklaracji środowiskowych płyt gipsowo-kartonowych typu A o grubości 12,5 mm z trzech zakładów w Polsce. Wyniki wynoszą od 0,75 do 1,93 kg CO₂e/m² przy masie 7,0–8,1 kg/m². Moduł D nie jest uwzględniony. W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy płyt.",
+      "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze czterech deklaracji. Wszystkie deklaracje podają wynik na 1 m², dlatego wyników nie przeliczano. Dla deklaracji Knauf wynik obliczono jako sumę wyników modułów A1, A2 i A3.",
+      "limitations": "Rozrzut wyników wynika głównie z różnego ujęcia węgla biogenicznego w kartonie i opakowaniach; pochłonięty węgiel biogeniczny obniża GWP-total. Wyniki GWP-fossil, bez węgla biogenicznego, wynoszą od 1,64 do 2,19 kg CO₂e/m². Deklaracja Knauf podaje jeden wynik dla płyt o grubości 9,5, 12,5 i 15 mm. Dwie deklaracje dotyczą zakładu Siniat w Gackach.",
+      "preferred_replacement": "W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy płyt.",
+      "publication_status": "published_sector_dataset",
+      "review_required": false,
+      "use_allowed_for": [
+        "screening",
+        "internal_report",
+        "epd_preparation"
+      ],
+      "source_trace": [
+        {
+          "name": "EPD-IES-0017478",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Saint-Gobain Construction Products Polska (Rigips), Szarbków",
+          "product": "RIGIPS PRO typ A 12,5 mm, 8,10 kg/m²",
+          "source_valid_until": "2029-11-30",
+          "gwp_total_kg_co2e": 0.75,
+          "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/819f7300-18b8-4be2-0f2a-08dcf8f6f30e/Documents#page=11"
+        },
+        {
+          "name": "HUB-2932",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Etex Poland (Siniat), Gacki",
+          "product": "Siniat Smart A 12,5 mm, 6,99 kg/m²",
+          "source_valid_until": "2030-02-21",
+          "gwp_total_kg_co2e": 1.08,
+          "url": "https://media.siniat.pl/cert_915861_pl/original/1353178841/epd_hub-2932_siniat-smart-a.pdf#page=7"
+        },
+        {
+          "name": "HUB-2930",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Etex Poland (Siniat), Gacki",
+          "product": "Nida Expert typ A 12,5 mm, 8,00 kg/m²",
+          "source_valid_until": "2030-02-21",
+          "gwp_total_kg_co2e": 1.2,
+          "url": "https://media.siniat.pl/cert_915858_pl/original/-566498130/epd_hub-2930_nida-expert-nida-gieta_pl.pdf#page=7"
+        },
+        {
+          "name": "03-12/2023 (Łukasiewicz-ICiMB)",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Knauf, Rogowiec",
+          "product": "płyty standard A10, A13 i A15; wynik wspólny dla trzech grubości",
+          "source_valid_until": "2028-12-11",
+          "gwp_total_kg_co2e": 1.93,
+          "url": "https://icimb.lukasiewicz.gov.pl/wp-content/uploads/sites/46/2025/12/pdf49.pdf#page=15"
+        }
+      ],
+      "methodology_url": "/wyroby/07.html",
+      "evidence_level": "sector_proxy",
+      "selection_mode": "context_specific_assessment",
+      "product_groups": [
+        "ogolne-epd"
+      ],
+      "material_role": "sucha zabudowa, płyta gipsowo-kartonowa",
+      "record_use_status": "reference_requires_assessment",
+      "epd_use_status": "requires_context_specific_assessment",
+      "data_level": "aggregated_indicators_and_parameters"
     }
   ],
   "meta": {

@@ -904,6 +904,66 @@
         "dane zastępcze"
       ],
       "include_source_trace": true
+    },
+    "POLCA-FLOAT-GLASS-PL-PLANTS-MEDIAN-2026": {
+      "title": "Szkło float — mediana EPD producentów mających huty w Polsce",
+      "category_id": "materialy",
+      "year_type": "publication",
+      "status_id": "reference",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "boundary": "A1–A3",
+      "description": "Mediana wyników A1–A3 z czterech ważnych deklaracji środowiskowych szkła float wydanych przez producentów mających huty w Polsce. Każda podaje średnią z kilku hut w Europie. 974 kg CO₂e/t to 9,74 kg CO₂e/m² szkła 4 mm. Moduł D nie jest uwzględniony.",
+      "methodology_href": "/wyroby/30.html",
+      "keywords": [
+        "POLCA-FLOAT-GLASS-PL-PLANTS-MEDIAN-2026",
+        "szkło",
+        "szkło float",
+        "szkło płaskie",
+        "szyby",
+        "mediana"
+      ],
+      "include_source_trace": true
+    },
+    "POLCA-SBS-BITUMEN-MEMBRANE-PL-MEDIAN-2026": {
+      "title": "Papy asfaltowe modyfikowane SBS wierzchniego krycia — mediana EPD zakładów w Polsce",
+      "category_id": "materialy",
+      "year_type": "publication",
+      "status_id": "reference",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "boundary": "A1–A3",
+      "description": "Mediana wyników A1–A3 z czterech ważnych deklaracji środowiskowych pap asfaltowych wierzchniego krycia modyfikowanych SBS z zakładów w Polsce. Wyniki wynoszą od 2,86 do 3,9 kg CO₂e/m² przy masie 5,3–5,8 kg/m². Moduł D nie jest uwzględniony.",
+      "methodology_href": "/wyroby/03.html",
+      "keywords": [
+        "POLCA-SBS-BITUMEN-MEMBRANE-PL-MEDIAN-2026",
+        "papa",
+        "papa bitumiczna",
+        "papa termozgrzewalna",
+        "SBS",
+        "pokrycie dachowe",
+        "hydroizolacja",
+        "mediana"
+      ],
+      "include_source_trace": true
+    },
+    "POLCA-GYPSUM-BOARD-PL-MEDIAN-2026": {
+      "title": "Płyty gipsowo-kartonowe typu A 12,5 mm — mediana EPD zakładów w Polsce",
+      "category_id": "materialy",
+      "year_type": "publication",
+      "status_id": "reference",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "boundary": "A1–A3",
+      "description": "Mediana wyników A1–A3 z czterech ważnych deklaracji środowiskowych płyt gipsowo-kartonowych typu A o grubości 12,5 mm z zakładów w Polsce. Wyniki wynoszą od 0,75 do 1,93 kg CO₂e/m². Moduł D nie jest uwzględniony.",
+      "methodology_href": "/wyroby/07.html",
+      "keywords": [
+        "POLCA-GYPSUM-BOARD-PL-MEDIAN-2026",
+        "płyta gipsowo-kartonowa",
+        "płyty g-k",
+        "GKB",
+        "gips",
+        "sucha zabudowa",
+        "mediana"
+      ],
+      "include_source_trace": true
     }
   },
   "residual_energy_2025": {
