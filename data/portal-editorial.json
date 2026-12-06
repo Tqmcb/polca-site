@@ -1201,6 +1201,26 @@
         "dane zastępcze"
       ],
       "include_source_trace": true
+    },
+    "POLCA-STEEL-ROAD-BARRIER-PL-MEDIAN-2026": {
+      "title": "Stalowe bariery ochronne — mediana EPD zakładów w Polsce",
+      "category_id": "materialy",
+      "year_type": "publication",
+      "status_id": "reference",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "boundary": "A1–A3",
+      "description": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych stalowych barier ochronnych według EN 1317 z zakładów Stalprodukt i Saferoad w Polsce. Wyniki wynoszą od 1,96 do 2,79 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+      "methodology_href": "/wyroby/12.html",
+      "keywords": [
+        "POLCA-STEEL-ROAD-BARRIER-PL-MEDIAN-2026",
+        "bariery ochronne",
+        "bariery drogowe",
+        "bariera stalowa",
+        "EN 1317",
+        "bezpieczeństwo ruchu drogowego",
+        "mediana"
+      ],
+      "include_source_trace": true
     }
   },
   "residual_energy_2025": {

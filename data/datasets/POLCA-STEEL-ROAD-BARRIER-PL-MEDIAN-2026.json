@@ -1,0 +1,105 @@
+{
+  "registry": {
+    "id": "POLCA-REF-MMA-2026-MVP",
+    "name": "poLCA — katalog źródłowy wskaźników i parametrów modeli",
+    "version": "2026.11-cement-netto",
+    "status": "legacy_metadata",
+    "published_at": "2026-11-24",
+    "operator": "Multicert Sp. z o.o. / EPD Polska",
+    "methodology_basis": [
+      "EN 15804+A2",
+      "ISO 14040",
+      "ISO 14044",
+      "ISO 14025",
+      "CPR 2024/3110 — historyczne odniesienie"
+    ],
+    "use_rule": "Dobór danych wymaga oceny rodzaju wskaźnika, granicy systemu, reprezentatywności i zasad właściwego programu EPD. Sam wpis w katalogu nie rozstrzyga zastosowania.",
+    "default_value_rule": "Wartość referencyjną można rozważyć przy luce danych po uzasadnieniu jej doboru. Katalog nie ustanawia obowiązku użycia poLCA ani zakazu innych właściwych źródeł.",
+    "producer_data_rule": "Dane kluczowe dla wyniku, w szczególności lepiszcze, cement, energia, paliwa, główne surowce i transport, mają pochodzić od producenta, dostawcy, EPD albo zweryfikowanych dokumentów klienta, jeżeli są dostępne.",
+    "ready_dataset_rule": "Plik zachowano dla odczytu starszego schematu. Bieżące opisy, metryki i statusy są w current_catalog_url; zastosowanie w EPD wymaga oceny konkretnego przypadku.",
+    "dpp_readiness": {
+      "status": "not_implemented",
+      "format": "JSON",
+      "export_formats": [
+        "JSON"
+      ],
+      "note": "Własny schemat JSON; brak zwalidowanego eksportu ILCD+EPD i wdrożonego paszportu cyfrowego.",
+      "documentation_url": "/o-polca/gotowosc-dpp.html"
+    },
+    "methodology_basis_status": "references_not_conformity_assessment"
+  },
+  "dataset": {
+    "code": "POLCA-STEEL-ROAD-BARRIER-PL-MEDIAN-2026",
+    "name": "Stalowe bariery ochronne — mediana EPD zakładów w Polsce",
+    "category": "materiał",
+    "module_default": "A1-A3",
+    "unit": "kg",
+    "gwp_total_kg_co2e": 2.18,
+    "year": 2026,
+    "publication_year": 2026,
+    "last_reviewed_at": "2026-12-06",
+    "next_review_due": "2027-12-06",
+    "review_cycle": "annual",
+    "geography": "PL",
+    "technology": "Gięcie profili z blach stalowych, cynkowanie ogniowe. Drogowe systemy ograniczające drogę według EN 1317.",
+    "data_quality": "manufacturer_epd_reference",
+    "status": "published_sector_dataset",
+    "source_name": "Mediana trzech EPD: Stalprodukt (Bochnia), Saferoad (Szczecin, Inowrocław)",
+    "source_url": "https://api.environdec.com/api/v1/EPDLibrary/Files/0e3cb401-724b-450f-d6db-08dcc72ea6e4/Data#page=8",
+    "scope": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych stalowych barier ochronnych z trzech zakładów w Polsce. Wyniki wynoszą od 1,96 do 2,79 kg CO₂e/kg. Moduł D nie jest uwzględniony. W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy barier.",
+    "methodology_note": "Wartość jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji. Wszystkie deklaracje podają wynik na 1 kg. Przy średniej masie systemu 29 kg/m, podanej w deklaracjach Saferoad, wartość odpowiada 63 kg CO₂e na 1 m bariery.",
+    "limitations": "Deklaracje pochodzą od dwóch producentów. Masa systemów barier wynosi od ok. 11 do 110 kg/m, dlatego wynik na 1 m należy wyznaczać z masy konkretnego systemu. Wartość nie uwzględnia wariantu deklaracji Stalprodukt ze stalą o obniżonym śladzie węglowym (1,10 kg CO₂e/kg). Wartość nie dotyczy ekranów akustycznych ani oznakowania dróg.",
+    "preferred_replacement": "W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy barier.",
+    "publication_status": "published_sector_dataset",
+    "review_required": false,
+    "use_allowed_for": [
+      "screening",
+      "internal_report",
+      "epd_preparation"
+    ],
+    "source_trace": [
+      {
+        "name": "ITB-EPD nr 1004/2026",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Stalprodukt, Bochnia",
+        "product": "stalowe bariery ochronne",
+        "source_valid_until": "2031-08-12",
+        "gwp_total_kg_co2e": 2.79,
+        "url": "https://www.itb.pl/wp-content/uploads/2026/08/ITB-EPD_1004_Stalprodukt-S.A._-Energy_absorbing_restraint_systems-1.pdf#page=7"
+      },
+      {
+        "name": "EPD-IES-0016300",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Saferoad (Pomerania), Szczecin",
+        "product": "stalowe bariery ochronne",
+        "source_valid_until": "2029-08-21",
+        "gwp_total_kg_co2e": 2.18,
+        "url": "https://api.environdec.com/api/v1/EPDLibrary/Files/0e3cb401-724b-450f-d6db-08dcc72ea6e4/Data#page=8"
+      },
+      {
+        "name": "EPD-IES-0012379",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Saferoad (Inter Metal), Inowrocław",
+        "product": "stalowe bariery ochronne",
+        "source_valid_until": "2029-08-21",
+        "gwp_total_kg_co2e": 1.96,
+        "url": "https://api.environdec.com/api/v1/EPDLibrary/Files/707a9e45-dd99-4879-4822-08dcc33f5154/Data#page=8"
+      }
+    ],
+    "methodology_url": "/wyroby/12.html",
+    "evidence_level": "sector_proxy",
+    "selection_mode": "context_specific_assessment",
+    "product_groups": [
+      "ogolne-epd"
+    ],
+    "material_role": "wyposażenie dróg, stal ocynkowana",
+    "record_use_status": "reference_requires_assessment",
+    "epd_use_status": "requires_context_specific_assessment",
+    "data_level": "aggregated_indicators_and_parameters"
+  },
+  "metadata_revision": "2026-11-23",
+  "current_catalog_url": "/data/portal-catalog.json"
+}

@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "catalog_version": "2026-12-06.1",
   "counts": {
-    "data_positions": 54,
+    "data_positions": 55,
     "withdrawn_positions": 12,
     "parameter_sets": 1,
     "control_references": 8,
@@ -4621,6 +4621,94 @@
       "value": 2.89,
       "cpr_family_ids": [
         36
+      ],
+      "cpr_related": [],
+      "cpr_scope_note": null
+    },
+    {
+      "id": "POLCA-STEEL-ROAD-BARRIER-PL-MEDIAN-2026",
+      "title": "Stalowe bariery ochronne — mediana EPD zakładów w Polsce",
+      "kind": "dataset",
+      "category_id": "materialy",
+      "category_label": "Materiały",
+      "year": 2026,
+      "year_type": "publication",
+      "status_id": "reference",
+      "status_label": "Wartość referencyjna",
+      "description": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych stalowych barier ochronnych według EN 1317 z zakładów Stalprodukt i Saferoad w Polsce. Wyniki wynoszą od 1,96 do 2,79 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+      "href": "/dane/polca-steel-road-barrier-pl-median-2026.html",
+      "unit": "kg CO₂e/kg",
+      "boundary": "A1–A3",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "source_name": "Mediana trzech EPD: Stalprodukt (Bochnia), Saferoad (Szczecin, Inowrocław)",
+      "source_url": "https://api.environdec.com/api/v1/EPDLibrary/Files/0e3cb401-724b-450f-d6db-08dcc72ea6e4/Data#page=8",
+      "formats": [
+        "JSON"
+      ],
+      "downloads": [
+        {
+          "label": "Rekord z metryką — JSON",
+          "format": "JSON",
+          "href": "/data/portal-records/POLCA-STEEL-ROAD-BARRIER-PL-MEDIAN-2026.json"
+        }
+      ],
+      "methodology_href": "/wyroby/12.html",
+      "related_ids": [],
+      "keywords": [
+        "POLCA-STEEL-ROAD-BARRIER-PL-MEDIAN-2026",
+        "bariery ochronne",
+        "bariery drogowe",
+        "bariera stalowa",
+        "EN 1317",
+        "bezpieczeństwo ruchu drogowego",
+        "mediana",
+        "ślad węglowy",
+        "wpływ na klimat",
+        "wyrób",
+        "produkt"
+      ],
+      "record_type": "indicator_value",
+      "geography": "PL",
+      "reference_unit": "kg",
+      "source_record_href": "/data/datasets/POLCA-STEEL-ROAD-BARRIER-PL-MEDIAN-2026.json",
+      "source_trace": [
+        {
+          "name": "ITB-EPD nr 1004/2026",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Stalprodukt, Bochnia",
+          "product": "stalowe bariery ochronne",
+          "source_valid_until": "2031-08-12",
+          "gwp_total_kg_co2e": 2.79,
+          "url": "https://www.itb.pl/wp-content/uploads/2026/08/ITB-EPD_1004_Stalprodukt-S.A._-Energy_absorbing_restraint_systems-1.pdf#page=7"
+        },
+        {
+          "name": "EPD-IES-0016300",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Saferoad (Pomerania), Szczecin",
+          "product": "stalowe bariery ochronne",
+          "source_valid_until": "2029-08-21",
+          "gwp_total_kg_co2e": 2.18,
+          "url": "https://api.environdec.com/api/v1/EPDLibrary/Files/0e3cb401-724b-450f-d6db-08dcc72ea6e4/Data#page=8"
+        },
+        {
+          "name": "EPD-IES-0012379",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Saferoad (Inter Metal), Inowrocław",
+          "product": "stalowe bariery ochronne",
+          "source_valid_until": "2029-08-21",
+          "gwp_total_kg_co2e": 1.96,
+          "url": "https://api.environdec.com/api/v1/EPDLibrary/Files/707a9e45-dd99-4879-4822-08dcc33f5154/Data#page=8"
+        }
+      ],
+      "limitations": "Deklaracje pochodzą od dwóch producentów. Masa systemów barier wynosi od ok. 11 do 110 kg/m, dlatego wynik na 1 m należy wyznaczać z masy konkretnego systemu. Wartość nie uwzględnia wariantu deklaracji Stalprodukt ze stalą o obniżonym śladzie węglowym (1,10 kg CO₂e/kg). Wartość nie dotyczy ekranów akustycznych ani oznakowania dróg.",
+      "publication_year": 2026,
+      "methodology_note": "Wartość jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji. Wszystkie deklaracje podają wynik na 1 kg. Przy średniej masie systemu 29 kg/m, podanej w deklaracjach Saferoad, wartość odpowiada 63 kg CO₂e na 1 m bariery.",
+      "value": 2.18,
+      "cpr_family_ids": [
+        12
       ],
       "cpr_related": [],
       "cpr_scope_note": null
