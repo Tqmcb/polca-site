@@ -14,12 +14,20 @@ body.portal {
 .home-main h2 { margin: 0; font-size: var(--text-h2); line-height: 1.12; letter-spacing: -.025em; text-wrap: balance; }
 .home-main p { margin-top: 0; }
 body.portal .home-main p a { font-weight: 600; }
+.portal-header .portal-brand span::after {
+  content: "";
+  display: inline-block;
+  width: .56em;
+  margin-left: .18em;
+  vertical-align: .06em;
+  border-bottom: 3px solid #b32043;
+}
 /* A reading column beside the geographic plate, followed by three applications. */
 .home-intro { display: grid; grid-template-rows: auto auto; }
 .home-atlas-band {
   grid-area: 1 / 1; position: relative; isolation: isolate;
-  background: linear-gradient(110deg, #f8f6ec 12%, #f0f2e7 65%, #e6efe6);
-  border-bottom: 1px solid #c5d0c2;
+  background: linear-gradient(110deg, #fbfcfa 12%, #f6f8f5 65%, #eef4f1);
+  border-bottom: 1px solid #d4dfd9;
 }
 .home-atlas-band::before {
   content: ""; position: absolute; inset: 0; pointer-events: none;
@@ -44,7 +52,7 @@ body.portal .home-main p a { font-weight: 600; }
 }
 .home-intro .ea-canvas, .home-intro .ea-legend { background: transparent; border: 0; }
 /* Fade the geographic backdrop into the page while keeping the symbols and type in full ink. */
-.home-intro .ea-map > image, .home-intro .ea-relief-key i { filter: saturate(.72); opacity: .8; }
+.home-intro .ea-map > image, .home-intro .ea-relief-key i { filter: saturate(.60); opacity: .76; }
 .home-intro .ea-map > image {
   mask-image: linear-gradient(to right, transparent 4.8%, black 15%, black 84%, transparent 96%),
               linear-gradient(to bottom, transparent, black 12%, black 86%, transparent);
@@ -160,6 +168,7 @@ body.portal .home-guide-index a:hover strong { color: var(--portal-link); text-d
 }
 @media (max-width: 900px) {
   body.portal-home .portal-header .portal-search-link { display: none; }
+  body.portal-home .portal-header .portal-brand small { display: block; }
   .home-intro { grid-template-rows: repeat(3, auto); }
   .home-intro-grid { grid-row: 1 / span 3; grid-template-columns: minmax(0, 1fr); }
   .home-atlas-band { grid-row: 1 / span 2; }
