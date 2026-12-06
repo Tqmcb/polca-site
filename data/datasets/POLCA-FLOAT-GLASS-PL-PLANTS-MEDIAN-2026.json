@@ -1,0 +1,115 @@
+{
+  "registry": {
+    "id": "POLCA-REF-MMA-2026-MVP",
+    "name": "poLCA — katalog źródłowy wskaźników i parametrów modeli",
+    "version": "2026.11-cement-netto",
+    "status": "legacy_metadata",
+    "published_at": "2026-11-24",
+    "operator": "Multicert Sp. z o.o. / EPD Polska",
+    "methodology_basis": [
+      "EN 15804+A2",
+      "ISO 14040",
+      "ISO 14044",
+      "ISO 14025",
+      "CPR 2024/3110 — historyczne odniesienie"
+    ],
+    "use_rule": "Dobór danych wymaga oceny rodzaju wskaźnika, granicy systemu, reprezentatywności i zasad właściwego programu EPD. Sam wpis w katalogu nie rozstrzyga zastosowania.",
+    "default_value_rule": "Wartość referencyjną można rozważyć przy luce danych po uzasadnieniu jej doboru. Katalog nie ustanawia obowiązku użycia poLCA ani zakazu innych właściwych źródeł.",
+    "producer_data_rule": "Dane kluczowe dla wyniku, w szczególności lepiszcze, cement, energia, paliwa, główne surowce i transport, mają pochodzić od producenta, dostawcy, EPD albo zweryfikowanych dokumentów klienta, jeżeli są dostępne.",
+    "ready_dataset_rule": "Plik zachowano dla odczytu starszego schematu. Bieżące opisy, metryki i statusy są w current_catalog_url; zastosowanie w EPD wymaga oceny konkretnego przypadku.",
+    "dpp_readiness": {
+      "status": "not_implemented",
+      "format": "JSON",
+      "export_formats": [
+        "JSON"
+      ],
+      "note": "Własny schemat JSON; brak zwalidowanego eksportu ILCD+EPD i wdrożonego paszportu cyfrowego.",
+      "documentation_url": "/o-polca/gotowosc-dpp.html"
+    },
+    "methodology_basis_status": "references_not_conformity_assessment"
+  },
+  "dataset": {
+    "code": "POLCA-FLOAT-GLASS-PL-PLANTS-MEDIAN-2026",
+    "name": "Szkło float — mediana EPD producentów z hutami w Polsce",
+    "category": "materiał",
+    "module_default": "A1-A3",
+    "unit": "t",
+    "gwp_total_kg_co2e": 974,
+    "year": 2026,
+    "publication_year": 2026,
+    "last_reviewed_at": "2026-12-06",
+    "next_review_due": "2027-12-06",
+    "review_cycle": "annual",
+    "geography": "EU",
+    "technology": "Wytapianie szkła sodowo-wapniowo-krzemianowego i formowanie tafli na kąpieli cynowej; szkło bezbarwne, niepowlekane.",
+    "data_quality": "manufacturer_epd_reference",
+    "status": "published_sector_dataset",
+    "source_name": "Mediana czterech EPD: Pilkington, Guardian, Saint-Gobain Glass, Glas Trösch",
+    "source_url": "https://www.guardianglass.com/content/dam/guardianindustriesholdings/collateral/europe/Guardian%20Glass_EU_EPD_Unprocessed%20Flat%20Glass_exp2029AUG29.pdf#page=10",
+    "scope": "Mediana wyników A1–A3 z czterech ważnych deklaracji środowiskowych szkła float producentów, których huty działają w Polsce (Sandomierz, Częstochowa, Dąbrowa Górnicza, Ujazd). Każda deklaracja podaje średnią z kilku hut w Europie. Wyniki wynoszą od 910 do 1100 kg CO₂e/t. Moduł D nie jest uwzględniony. W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy szkła.",
+    "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze czterech deklaracji, zaokrągloną do 1 kg CO₂e/t. Wyniki podane na 1 m² przeliczono na 1 t według masy z deklaracji: 10 kg na 1 m² szkła o grubości 4 mm, a w deklaracji Pilkington 2,5 kg na 1 m² szkła o grubości 1 mm.",
+    "limitations": "Żadna z deklaracji nie podaje wyniku dla huty w Polsce; wszystkie podają średnie z hut w kilku krajach Europy. Wartość nie dotyczy szkła powlekanego, hartowanego ani klejonego.",
+    "preferred_replacement": "W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy szkła.",
+    "publication_status": "published_sector_dataset",
+    "review_required": false,
+    "use_allowed_for": [
+      "screening",
+      "internal_report",
+      "epd_preparation"
+    ],
+    "source_trace": [
+      {
+        "name": "S-P-08816",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Pilkington (NSG), huty w Niemczech, Włoszech, Polsce (Sandomierz) i Wielkiej Brytanii",
+        "product": "Optifloat, szkło float; wynik przeliczony z 2,75 kg CO₂e na 1 m² szkła o grubości 1 mm",
+        "source_valid_until": "2028-04-30",
+        "gwp_total_kg_co2e": 1100,
+        "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/86b24265-c4c3-4c2d-9790-08db25ed179a/Documents#page=12"
+      },
+      {
+        "name": "UL 4791438322.102.1",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Guardian Glass, siedem hut w Europie, w tym w Częstochowie",
+        "product": "ExtraClear, szkło niepowlekane; wynik przeliczony z 9,64 kg CO₂e na 1 m² szkła o grubości 4 mm",
+        "source_valid_until": "2029-08-29",
+        "gwp_total_kg_co2e": 964,
+        "url": "https://www.guardianglass.com/content/dam/guardianindustriesholdings/collateral/europe/Guardian%20Glass_EU_EPD_Unprocessed%20Flat%20Glass_exp2029AUG29.pdf#page=10"
+      },
+      {
+        "name": "EPD-IES-0032142",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Saint-Gobain Glass, huty w siedmiu krajach, w tym w Dąbrowie Górniczej",
+        "product": "PLANICLEAR 2–12 mm; wynik przeliczony z 9,10 kg CO₂e na 1 m² szkła o grubości 4 mm",
+        "source_valid_until": "2031-05-21",
+        "gwp_total_kg_co2e": 910,
+        "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/a99ffcc9-5366-49f0-243b-08deb8174b8a/Documents#page=17"
+      },
+      {
+        "name": "EPD-GLS-20230184-IBB1-EN",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Glas Trösch, cztery huty, w tym w Ujeździe",
+        "product": "EUROFLOAT 4 mm; wynik przeliczony z 9,83 kg CO₂e na 1 m² szkła o grubości 4 mm",
+        "source_valid_until": "2029-02-04",
+        "gwp_total_kg_co2e": 983,
+        "url": "https://www.glastroesch.com/fileadmin/user_upload/Service/Nachweise_und_Zertifikate/Umwelt_und_Qualitaetszertifikate/Floatglas_im_Bauwesen_EUROFLOAT.pdf#page=7"
+      }
+    ],
+    "methodology_url": "/wyroby/30.html",
+    "evidence_level": "sector_proxy",
+    "selection_mode": "context_specific_assessment",
+    "product_groups": [
+      "ogolne-epd"
+    ],
+    "material_role": "szkło float",
+    "record_use_status": "reference_requires_assessment",
+    "epd_use_status": "requires_context_specific_assessment",
+    "data_level": "aggregated_indicators_and_parameters"
+  },
+  "metadata_revision": "2026-11-23",
+  "current_catalog_url": "/data/portal-catalog.json"
+}

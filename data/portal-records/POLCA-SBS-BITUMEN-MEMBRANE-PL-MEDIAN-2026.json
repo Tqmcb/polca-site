@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "catalog_version": "2026-12-06.1",
+  "record": {
+    "id": "POLCA-SBS-BITUMEN-MEMBRANE-PL-MEDIAN-2026",
+    "title": "Papy bitumiczne SBS wierzchniego krycia — mediana EPD zakładów w Polsce",
+    "kind": "dataset",
+    "category_id": "materialy",
+    "category_label": "Materiały",
+    "year": 2026,
+    "year_type": "publication",
+    "status_id": "reference",
+    "status_label": "Wartość referencyjna",
+    "description": "Mediana wyników A1–A3 z czterech ważnych deklaracji środowiskowych pap bitumicznych SBS wierzchniego krycia z zakładów w Polsce. Wyniki wynoszą od 2,86 do 3,9 kg CO₂e/m² przy masie 5,3–5,8 kg/m². Moduł D nie jest uwzględniony.",
+    "href": "/dane/polca-sbs-bitumen-membrane-pl-median-2026.html",
+    "unit": "kg CO₂e/m²",
+    "boundary": "A1–A3",
+    "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+    "source_name": "Mediana czterech EPD: Soprema Polska (Błonie), Izobud (Krasowa)",
+    "source_url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/732fef1c-8f31-4187-1c39-08dcc1f4dc4c/Documents#page=10",
+    "formats": [
+      "JSON"
+    ],
+    "downloads": [
+      {
+        "label": "Rekord z metryką — JSON",
+        "format": "JSON",
+        "href": "/data/portal-records/POLCA-SBS-BITUMEN-MEMBRANE-PL-MEDIAN-2026.json"
+      }
+    ],
+    "methodology_href": "/wyroby/03.html",
+    "related_ids": [],
+    "keywords": [
+      "POLCA-SBS-BITUMEN-MEMBRANE-PL-MEDIAN-2026",
+      "papa",
+      "papa bitumiczna",
+      "papa termozgrzewalna",
+      "SBS",
+      "pokrycie dachowe",
+      "hydroizolacja",
+      "mediana",
+      "ślad węglowy",
+      "wpływ na klimat",
+      "wyrób",
+      "produkt"
+    ],
+    "record_type": "indicator_value",
+    "geography": "PL",
+    "reference_unit": "m²",
+    "source_record_href": "/data/datasets/POLCA-SBS-BITUMEN-MEMBRANE-PL-MEDIAN-2026.json",
+    "source_trace": [
+      {
+        "name": "EPD-IES-0016202",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Soprema Polska, Błonie",
+        "product": "SOPRALENE PF 5000, 5,3 kg/m²",
+        "source_valid_until": "2029-08-21",
+        "gwp_total_kg_co2e": 3.18,
+        "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/732fef1c-8f31-4187-1c39-08dcc1f4dc4c/Documents#page=10"
+      },
+      {
+        "name": "EPD-IES-0024430",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Soprema Polska, Błonie",
+        "product": "SOPRALENE MF 5500 PLUS, 5,5 kg/m²",
+        "source_valid_until": "2030-06-17",
+        "gwp_total_kg_co2e": 3.9,
+        "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/33891f09-ecd3-4db5-b49d-08ddaca59ced/Documents#page=10"
+      },
+      {
+        "name": "EPD-IES-0024431",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Soprema Polska, Błonie",
+        "product": "SOPRALENE GARDEN 5800, 5,8 kg/m²",
+        "source_valid_until": "2030-06-17",
+        "gwp_total_kg_co2e": 3.5,
+        "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/1ec6798f-c808-4a42-7391-08ddac94b4e6/Documents#page=10"
+      },
+      {
+        "name": "EPD-IES-0026169",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Izobud, Krasowa",
+        "product": "średnia dla 26 pap SBS, 5,58 kg/m²",
+        "source_valid_until": "2030-11-06",
+        "gwp_total_kg_co2e": 2.86,
+        "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/1893e9dc-770d-4051-ea12-08de0587c525/Documents#page=23"
+      },
+      {
+        "name": "ITB-EPD nr 602/2024",
+        "type": "manufacturer_epd",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości. GWP-total różni się od sumy składowych.",
+        "manufacturer": "Nexler, Gdańsk i Jasło",
+        "product": "system 8: papa jednowarstwowa zgrzewalna, 6,5 kg/m²",
+        "source_valid_until": "2029-03-08",
+        "gwp_total_kg_co2e": 3.87,
+        "url": "https://itb.pl/wp-content/uploads/2024/09/ITB-EPD_602_NEXLER-Sp.-z-o.o-Underlay-and-top-cover-membranes.pdf#page=22"
+      }
+    ],
+    "limitations": "Deklaracje pochodzą od dwóch producentów; trzy z nich dotyczą zakładu w Błoniu. Deklaracja Izobud podaje średnią dla grupy 26 pap. Deklaracji Nexler ITB nr 602/2024 nie użyto do wyznaczenia wartości, ponieważ wynik GWP-total nie jest w niej równy sumie składowych. Wartość nie dotyczy pap podkładowych.",
+    "publication_year": 2026,
+    "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze czterech deklaracji. Wszystkie deklaracje podają wynik na 1 m², dlatego wyników nie przeliczano.",
+    "value": 3.34,
+    "cpr_family_ids": [
+      3
+    ],
+    "cpr_related": [],
+    "cpr_scope_note": null
+  },
+  "usage_note": "Rodzaj wskaźnika, jednostka, granice i status są opisane w rekordzie. Dobierz dane do metody oceny i zastosowania."
+}
