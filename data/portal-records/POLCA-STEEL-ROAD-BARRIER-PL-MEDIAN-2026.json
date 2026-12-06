@@ -53,7 +53,7 @@
         "type": "manufacturer_epd",
         "role": "Wynik A1–A3 uwzględniony w medianie.",
         "manufacturer": "Stalprodukt, Bochnia",
-        "product": "stalowe bariery ochronne",
+        "product": "stalowe bariery drogowe i mostowe z prowadnicami, słupkami, przekładkami, zakończeniami i łącznikami",
         "source_valid_until": "2031-08-12",
         "gwp_total_kg_co2e": 2.79,
         "url": "https://www.itb.pl/wp-content/uploads/2026/08/ITB-EPD_1004_Stalprodukt-S.A._-Energy_absorbing_restraint_systems-1.pdf#page=7"
@@ -79,9 +79,9 @@
         "url": "https://api.environdec.com/api/v1/EPDLibrary/Files/707a9e45-dd99-4879-4822-08dcc33f5154/Data#page=8"
       }
     ],
-    "limitations": "Deklaracje pochodzą od dwóch producentów. Masa systemów barier wynosi od ok. 11 do 110 kg/m, dlatego wynik na 1 m należy wyznaczać z masy konkretnego systemu. Wartość nie uwzględnia wariantu deklaracji Stalprodukt ze stalą o obniżonym śladzie węglowym (1,10 kg CO₂e/kg). Wartość nie dotyczy ekranów akustycznych ani oznakowania dróg.",
+    "limitations": "Deklaracje pochodzą od dwóch producentów. Masa 1 m barier wynosi, zależnie od systemu, od ok. 11 do 110 kg, dlatego wynik na 1 m należy wyznaczać na podstawie masy 1 m stosowanego systemu. Do wyznaczenia wartości nie użyto wyniku, który deklaracja Stalprodukt podaje dla wariantu ze stalą o obniżonym śladzie węglowym (1,10 kg CO₂e/kg). Wartość nie dotyczy ekranów akustycznych ani oznakowania dróg.",
     "publication_year": 2026,
-    "methodology_note": "Wartość jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji. Wszystkie deklaracje podają wynik na 1 kg. Przy średniej masie systemu 29 kg/m, podanej w deklaracjach Saferoad, wartość odpowiada 63 kg CO₂e na 1 m bariery.",
+    "methodology_note": "Wartość jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji. Wszystkie deklaracje podają wynik na 1 kg. Przy średniej masie systemu 29 kg/m, podanej w deklaracjach Saferoad, wartość odpowiada 63 kg CO₂e/m bariery; masa 1 m barier pozostałego producenta może być inna.",
     "value": 2.18,
     "cpr_family_ids": [
       12
