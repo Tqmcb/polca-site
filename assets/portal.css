@@ -24,13 +24,14 @@
 html { font-size: 18px; scroll-padding-top: 24px; }
 body.portal {
   --portal-font: "Source Sans 3", "Source Sans 3 Fallback", Arial, sans-serif;
-  --portal-ink: #142c45;
-  --portal-link: #1355c4;
-  --portal-action: #214e41;
-  --portal-action-hover: #173c32;
-  --portal-muted: #526173;
-  --portal-line: #d4dce4;
-  --portal-soft: #f3f6fa;
+  --portal-ink: #11294a;
+  --portal-brand-red: #bd183d;
+  --portal-link: #1846a8;
+  --portal-action: #184ac6;
+  --portal-action-hover: #123aa0;
+  --portal-muted: #465872;
+  --portal-line: #c6d1df;
+  --portal-soft: #edf2fb;
   --portal-review: #526173;
   --portal-review-bg: transparent;
   margin: 0;
@@ -52,7 +53,7 @@ body.portal main :where(p, td, th, dd, figcaption, blockquote, .portal-prose li,
     background-color: color-mix(in srgb, currentColor 9%, transparent);
   }
 }
-body.portal :focus-visible { outline: 3px solid #1355c4 !important; outline-offset: 3px !important; }
+body.portal :focus-visible { outline: 3px solid var(--portal-action) !important; outline-offset: 3px !important; }
 body.portal img, body.portal svg { max-width: 100%; }
 body.portal button, body.portal input, body.portal select, body.portal textarea { font: inherit; }
 body.portal button, body.portal summary, body.portal select { touch-action: manipulation; }
@@ -295,7 +296,6 @@ body.portal .portal-result-title:hover { color: var(--portal-ink); }
   .portal-footer nav > * + * { margin-top: 16px; }
 }
 /* Existing substantive pages retain their content and calculators. */
-body.portal.portal-legacy { --text-primary: #142c45; --text-body: #142c45; --text-secondary: #526173; --text-tertiary: #526173; --accent: #1355c4; --border: #d4dce4; }
 body.portal-legacy .polca-content, body.portal-legacy .main-content { margin-left: 0 !important; padding-top: 0 !important; }
 body.portal-legacy .polca-page { max-width: 1180px !important; width: calc(100% - 64px); margin-inline: auto; padding: 8px 0 64px !important; animation: none !important; }
 body.portal-legacy .fade-in { opacity: 1 !important; transform: none !important; animation: none !important; transition: none !important; }
@@ -534,10 +534,10 @@ body.portal-article .post-callout-accent {background:var(--portal-soft);border:0
 
 /* Atlas poLCA. The contours sit behind the opening of a page and fade before its data. */
 body.portal {
-  --atlas-mineral: #246550;
-  --atlas-paper: #edf5f0;
-  --icon-fill: #cde2dc;
-  --icon-accent: #146756;
+  --atlas-mineral: var(--portal-action);
+  --atlas-paper: var(--portal-soft);
+  --icon-fill: #dce7fa;
+  --icon-accent: var(--portal-action);
   position: relative;
   isolation: isolate;
 }
@@ -552,27 +552,58 @@ body.portal:not(:has(.home-main))::after {
   height: 365px;
 }
 body.portal:not(:has(.home-main))::before {
-  background: linear-gradient(180deg, #e4efe9 35%, #f2f7f4 73%, white);
+  background: linear-gradient(180deg, #edf2fa 35%, #f7f9fd 73%, white);
 }
 body.portal:not(:has(.home-main))::after {
-  background: linear-gradient(100deg, transparent 42%, rgb(51 115 91 / .16) 70%, rgb(51 115 91 / .38));
+  background: linear-gradient(100deg, transparent 42%, rgb(69 100 149 / .16) 70%, rgb(69 100 149 / .38));
   mask: url("tlo-poziomice.svg") right 42px / auto 275px no-repeat;
 }
-body.portal .portal-header { border-color: #c9d8d1; }
+@media screen {
+  body.portal .portal-header {
+    --portal-ink: #fff;
+    --portal-link: #fff;
+    --portal-soft: #294d91;
+    --portal-line: #8fa5cd;
+    --atlas-mineral: #d3dfff;
+    background: #15367e;
+    border-color: #112e70;
+  }
+}
+.portal-header .portal-brand span::after {
+  content: "";
+  display: inline-block;
+  width: .74em;
+  height: .46em;
+  margin-left: .24em;
+  vertical-align: .12em;
+  background: linear-gradient(to bottom, white 50%, #ee3458 50%);
+}
+body.portal .portal-header :is(.portal-menu-toggle, .portal-search-link) {
+  color: var(--portal-ink);
+  background: transparent;
+  border-color: var(--portal-line);
+}
+body.portal .portal-header :is(.portal-menu-toggle, .portal-search-link):hover,
+body.portal .portal-header .portal-nav a:is(.is-active, [aria-current]) {
+  background: var(--portal-soft);
+  color: var(--portal-ink);
+}
+body.portal .portal-header .portal-nav a:is(.is-active, [aria-current]) {
+  box-shadow: inset 0 -2px #d3dfff;
+}
+body.portal .portal-header :focus-visible { outline-color: #fff !important; }
 .portal-nav-icon { flex: none; width: 1.05em; height: 1.05em; pointer-events: none; }
 body.portal .portal-nav a, body.portal .portal-search-link { gap: .41em; }
 body.portal .portal-nav a .portal-nav-icon { color: var(--atlas-mineral); }
-body.portal .portal-nav a.is-active { background-color: #e9f2ed; color: #214c3f; }
-body.portal .portal-search-link { border-color: #afc3ba; }
 .portal-main > .portal-pagehead { max-width: 920px; }
 body.portal-legacy:has(.portal-main > .portal-pagehead)::before { opacity: 1; mix-blend-mode: normal; }
 body.portal-legacy .portal-main > .polca-page { width: 100%; padding: 0 !important; }
 .portal-heading-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
 .portal-heading-actions + .rej-latest { margin-bottom: 32px; }
 body.portal .portal-footer {
-  background: #112e40;
+  background: var(--portal-ink);
   border: 0;
-  color: #d5e4dd;
+  color: #d7e2f0;
   position: relative;
   isolation: isolate;
 }
@@ -582,19 +613,19 @@ body.portal .portal-footer::before {
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background: linear-gradient(102deg, transparent 58%, rgb(144 201 171 / .26));
+  background: linear-gradient(102deg, transparent 58%, rgb(181 204 245 / .24));
   mask: url("tlo-poziomice.svg") right bottom / auto 105% no-repeat;
 }
-body.portal .portal-footer .portal-brand { color: #f2f7f3; }
+body.portal .portal-footer .portal-brand { color: #fff; }
 @media screen {
   /* Older page styles set important colors directly on headings and paragraphs. */
-  body.portal .portal-footer :is(h2, h3) { color: #f2f7f3 !important; }
+  body.portal .portal-footer :is(h2, h3) { color: #fff !important; }
   body.portal .portal-footer p { color: inherit !important; }
 }
-body.portal .portal-footer a:not(.portal-brand) { color: #dceddf; }
-body.portal .portal-footer a:hover { color: #fff; }
-body.portal .portal-footer :focus-visible { outline-color: #b7e6d0 !important; }
-body.portal .portal-footer-bottom { border-color: #51736a; color: #d4e4da; }
+body.portal .portal-footer a:not(.portal-brand) { color: #e4ecfc; }
+body.portal .portal-footer a:hover { color: #fff; text-decoration: underline; }
+body.portal .portal-footer :focus-visible { outline-color: #b6d2ff !important; }
+body.portal .portal-footer .portal-footer-bottom { border-color: #536884; color: #d7e2f0; }
 @media (min-width: 851px) and (max-width: 1100px) {
   .portal-header > .portal-shell { gap: 12px; }
   body.portal .portal-nav a { padding-inline: 8px; }
@@ -603,7 +634,7 @@ body.portal .portal-footer-bottom { border-color: #51736a; color: #d4e4da; }
 @media (max-width: 760px) {
   body.portal:not(:has(.home-main))::before, body.portal:not(:has(.home-main))::after { height: 255px; }
   body.portal:not(:has(.home-main))::after {
-    background: linear-gradient(90deg, transparent 43%, rgb(51 115 91 / .19));
+    background: linear-gradient(90deg, transparent 43%, rgb(69 100 149 / .19));
     mask-size: auto 175px;
     mask-position: right -100px top 50px;
   }
@@ -656,4 +687,26 @@ body.portal-tool .tool-conv-val { overflow-wrap: anywhere; }
   #emissionTable tr { display: grid; gap: .25rem; padding-block: .75rem; border-bottom: 1px solid var(--portal-line); }
   #emissionTable td { padding: 0; border: 0; overflow-wrap: anywhere; }
   #emissionTable td:last-child { color: var(--portal-muted); }
+}
+
+/* Bridge the published calculators and historical templates to the shared palette. */
+body.portal.portal-legacy {
+  --ink: var(--portal-ink);
+  --text-primary: var(--portal-ink);
+  --text-body: var(--portal-ink);
+  --text-secondary: var(--portal-muted);
+  --text-tertiary: var(--portal-muted);
+  --accent: var(--portal-link);
+  --accent-light: var(--portal-action-hover);
+  --accent-subtle: var(--portal-soft);
+  --accent-border: var(--portal-line);
+  --border: var(--portal-line);
+}
+body.portal-legacy .polca-page :is(h2, h3, h4, .card-title, .blog-card-title) {
+  color: var(--portal-ink) !important;
+}
+body.portal-legacy .polca-page .blog-tag {
+  color: var(--portal-muted) !important;
+  background: var(--portal-soft) !important;
+  border-color: var(--portal-line) !important;
 }

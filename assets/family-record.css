@@ -57,7 +57,7 @@
   margin: 0;
   justify-self: end;
   text-align: right;
-  color: var(--atlas-mineral);
+  color: var(--portal-ink);
   line-height: 1.18;
   font-variant-numeric: tabular-nums;
 }
@@ -86,7 +86,7 @@
 }
 .family-resources > section {
   min-width: 0;
-  border-top: 2px solid #a5bfb2;
+  border-top: 2px solid var(--portal-line);
   padding-top: 14px;
 }
 .family-resources > :only-child { grid-column: 1 / -1; }
@@ -102,7 +102,7 @@
 .family-resource + .family-resource { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--portal-line); }
 .family-guides {
   padding: clamp(18px, 2.5vw, 30px);
-  background: #edf4f0;
+  background: var(--portal-soft);
   border-radius: 5px;
 }
 .family-guides ul {
@@ -115,10 +115,10 @@
   align-items: baseline;
   gap: .55em;
   min-width: 0;
-  border-top: 1px solid #c4d6cd;
+  border-top: 1px solid var(--portal-line);
 }
 .family-guides li small { display: block; margin: -4px 0 9px; color: var(--portal-muted); line-height: 1.35; }
-.family-guides li svg { align-self: flex-start; margin-top: 15px; color: var(--atlas-mineral); }
+.family-guides li svg { align-self: flex-start; margin-top: 15px; color: var(--portal-action); }
 .family-guides li a { display: inline-block; padding-block: 10px; font-weight: 600; line-height: 1.32; }
 [data-product-family] .family-guides + .product-official { margin-top: -14px; }
 @media (min-width: 741px) {
@@ -127,8 +127,8 @@
     grid-template-columns: minmax(0, .85fr) minmax(0, 1.25fr) auto;
     align-items: center;
     padding: 11px 16px;
-    background: #f3f5f2;
-    border-color: #c8d4cd;
+    background: var(--portal-soft);
+    border-color: var(--portal-line);
   }
   .family-indicator-filler > h3 { grid-column: 1; grid-row: 1; }
   .family-indicator-filler .family-indicator-value { grid-column: 3; grid-row: 1; }

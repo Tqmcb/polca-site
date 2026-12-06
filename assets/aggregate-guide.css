@@ -1,8 +1,5 @@
 /* Aggregate use changes which life-cycle module applies at the same site. */
 .aggregate-guide {
-  --stage-green: #174f40;
-  --stage-rule: #b5c9bf;
-  --stage-paper: #f2f7f3;
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
@@ -52,9 +49,9 @@ body.portal .aggregate-guide > h2 {
   display: flex;
   gap: 2px;
   padding: 3px;
-  border: 1px solid var(--stage-rule);
+  border: 1px solid var(--portal-line);
   border-radius: 6px;
-  background: var(--stage-paper);
+  background: var(--portal-soft);
 }
 body.portal .aggregate-choice {
   flex: 1 1 auto;
@@ -65,14 +62,14 @@ body.portal .aggregate-choice {
   min-height: 40px;
   padding: 5px 14px;
   border-radius: 3px;
-  color: var(--stage-green);
+  color: var(--portal-link);
   font-size: .9rem;
   font-weight: 650;
   line-height: 1.22;
   text-align: center;
 }
-.aggregate-choice + .aggregate-choice { border-inline-start: 1px solid var(--stage-rule); }
-body.portal .aggregate-choice:hover { background: #dcebe1; }
+.aggregate-choice + .aggregate-choice { border-inline-start: 1px solid var(--portal-line); }
+body.portal .aggregate-choice:hover { background: #e3ebfa; }
 body.portal .aggregate-choice[aria-current="true"] { background: var(--portal-action); color: white; }
 .aggregate-guide .aggregate-help {
   grid-column: 1 / -1;
@@ -101,7 +98,7 @@ body.portal .aggregate-choice[aria-current="true"] { background: var(--portal-ac
   position: relative;
   margin: 0;
   min-width: 0;
-  background: #f7f4ec;
+  background: var(--portal-soft);
 }
 .aggregate-figure > img { display: block; width: 100%; height: auto; }
 .aggregate-points { position: absolute; inset: 0; pointer-events: none; }
@@ -122,7 +119,7 @@ body.portal .aggregate-point {
   min-height: 45px;
   padding: 5px 8px;
   transform: translate(-50%, calc(-100% - var(--stem)));
-  border: 1px solid #415d53;
+  border: 1px solid var(--portal-muted);
   border-radius: 5px;
   background: #fff;
   color: var(--portal-ink);
@@ -149,7 +146,7 @@ body.portal .aggregate-point {
   top: 100%;
   height: var(--stem);
   width: 2px;
-  background: #304e41;
+  background: var(--portal-ink);
 }
 .aggregate-point::after {
   top: calc(100% + var(--stem) - 4px);
@@ -157,9 +154,9 @@ body.portal .aggregate-point {
   height: 7px;
   border: 1.5px solid #fff;
   border-radius: 50%;
-  background: #254b3f;
+  background: var(--portal-ink);
 }
-body.portal .aggregate-point:is(:hover, :focus-visible) { background: #e5f2e9; }
+body.portal .aggregate-point:is(:hover, :focus-visible) { background: var(--portal-soft); }
 body.portal .aggregate-point[aria-current="true"] {
   z-index: 2;
   background: var(--portal-action);
@@ -178,7 +175,7 @@ body.portal .aggregate-point[aria-current="true"] {
   grid-column: 1;
   grid-row: 2;
   align-self: center;
-  border-right: 1px solid #bccfc5;
+  border-right: 1px solid var(--portal-line);
   padding-right: 5px;
   font-weight: 720;
   font-size: .72rem;
@@ -196,9 +193,9 @@ body.portal .aggregate-point[aria-current="true"] {
 .aggregate-panels { min-width: 0; }
 .aggregate-panel {
   min-width: 0;
-  border-top: 2px solid var(--stage-green);
+  border-top: 2px solid var(--portal-action);
   padding: 12px clamp(13px, 1.6vw, 22px) 14px;
-  background: var(--stage-paper);
+  background: var(--portal-soft);
   scroll-margin-top: 12px;
 }
 .aggregate-panel + .aggregate-panel { margin-top: 12px; }
@@ -216,8 +213,8 @@ body.portal .aggregate-point[aria-current="true"] {
   vertical-align: .12em;
   padding: 4px 7px;
   border-radius: 3px;
-  background: #d9e8df;
-  color: var(--stage-green);
+  background: #dce7fa;
+  color: var(--portal-ink);
   font-size: .76rem;
   font-weight: 690;
   line-height: 1;
@@ -230,7 +227,7 @@ body.portal .aggregate-point[aria-current="true"] {
   align-items: baseline;
   gap: 2px 7px;
   margin: 1px 0 9px;
-  color: var(--stage-green);
+  color: var(--portal-ink);
   line-height: 1;
   font-variant-numeric: tabular-nums;
 }
@@ -251,7 +248,7 @@ body.portal .aggregate-point[aria-current="true"] {
   min-width: 0;
   min-height: 44px;
   margin: 0;
-  border: 1px solid #95ac9e;
+  border: 1px solid #7c8ba2;
   border-radius: 4px;
   padding: 6px 8px;
   background: #fff;
@@ -262,13 +259,13 @@ body.portal .aggregate-point[aria-current="true"] {
 .aggregate-input { display: flex; align-items: center; gap: 7px; }
 .aggregate-assumption { display: block; margin-top: 3px; color: var(--portal-muted); font-size: .78rem; }
 .aggregate-panel .aggregate-error { color: #8c3619; font-weight: 620; }
-.aggregate-epd { margin-top: 10px; border-top: 1px solid var(--stage-rule); padding-top: 8px; }
-.aggregate-epd summary { color: var(--stage-green); font-size: .91rem; font-weight: 650; line-height: 1.35; }
+.aggregate-epd { margin-top: 10px; border-top: 1px solid var(--portal-line); padding-top: 8px; }
+.aggregate-epd summary { color: var(--portal-link); font-size: .91rem; font-weight: 650; line-height: 1.35; }
 .aggregate-control input { max-width: 11ch; font-variant-numeric: tabular-nums; }
 .aggregate-control input[aria-invalid="true"] { border-color: #9d421d; }
 .aggregate-panel .aggregate-equation {
   margin-top: 10px;
-  border-top: 1px solid #cbdace;
+  border-top: 1px solid var(--portal-line);
   padding-top: 8px;
   color: var(--portal-ink);
   font-variant-numeric: tabular-nums;
@@ -324,8 +321,8 @@ body.portal .aggregate-point[aria-current="true"] {
       grid-area: calculation;
       align-self: start;
       padding: 12px clamp(13px, 1.6vw, 22px) 14px;
-      border-top: 2px solid var(--stage-green);
-      background: var(--stage-paper);
+      border-top: 2px solid var(--portal-action);
+      background: var(--portal-soft);
     }
     .is-interactive .aggregate-panel .aggregate-explanation {
       grid-area: explanation;
@@ -335,9 +332,9 @@ body.portal .aggregate-point[aria-current="true"] {
     .is-interactive .aggregate-panel .aggregate-epd {
       grid-area: example;
       margin-top: 10px;
-      border-block: 1px solid var(--stage-rule);
+      border-block: 1px solid var(--portal-line);
       padding: 10px 14px;
-      background: var(--stage-paper);
+      background: var(--portal-soft);
     }
     .is-interactive .aggregate-epd summary { cursor: pointer; }
     .is-interactive .aggregate-epd[open]::details-content {
@@ -376,7 +373,7 @@ body.portal .aggregate-point[aria-current="true"] {
   .aggregate-guide > h2 { max-width: none; }
 }
 @media (max-width: 480px) {
-  .aggregate-figure { --headroom: 38px; padding-top: var(--headroom); background: #f2f5f3; }
+  .aggregate-figure { --headroom: 38px; padding-top: var(--headroom); background: var(--portal-soft); }
   [data-case="beton"] .aggregate-figure { --headroom: 52px; }
   body.portal [data-case="beton"] .aggregate-point { max-width: 32%; }
   [data-case="beton"] .aggregate-point[data-step="1"] { --point-x: 17%; }

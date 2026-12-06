@@ -129,8 +129,6 @@ body.portal [data-product-directory] .product-families a {
   display: grid;
   place-items: center;
   color: var(--portal-ink);
-  --icon-fill: #cde2dc;
-  --icon-accent: #146756;
 }
 .family-icon { display: block; max-width: 100%; height: auto; }
 .family-list-insignia .family-icon { width: 44px; }
@@ -174,7 +172,7 @@ body.portal [data-product-directory] .product-families a:focus-visible strong {
 .family-insignia {
   width: clamp(66px, 8vw, 108px);
   aspect-ratio: 1;
-  background: #e1efea;
+  background: var(--portal-soft);
   border-radius: 50%;
 }
 .family-insignia .family-icon { width: 77%; }

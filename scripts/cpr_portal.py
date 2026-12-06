@@ -27,7 +27,7 @@ PRODUCT_PHOTOS = {
     15: ('cement', 'Dane dla poszczególnych rodzajów cementu',
          'Ilustracja pieca obrotowego i instalacji w cementowni.'),
 }
-FAMILY_CSS = '<link rel="stylesheet" href="/assets/product-photos.css?v=20261122-linki">'
+FAMILY_CSS = '<link rel="stylesheet" href="/assets/product-photos.css?v=20261206e">'
 
 
 def family_photo(family_id, *, standalone=False):
@@ -266,7 +266,7 @@ def build(api):
             body += ('<section class="family-record-section"><h2>Składniki i parametry do obliczeń</h2>'
                      '<p>Dane wejściowe do receptury lub procesu. Nie opisują wyniku dla całego wyrobu.</p>'
                      + links([{'label':r['title'],'href':r['href']} for r in inputs], 'family-inputs') + '</section>')
-        extra = FAMILY_CSS + '<link rel="stylesheet" href="/assets/family-record.css?v=1">'
+        extra = FAMILY_CSS + '<link rel="stylesheet" href="/assets/family-record.css?v=20261206e">'
         if f['id'] == 24:
             mma_profile = json.loads((root / 'data/mma-client-example.json').read_text())
             body += aggregate_guide(catalog, mma_profile)
@@ -279,7 +279,7 @@ def build(api):
             body += concrete_guide(evidence, references, api['section_table'], api['num'])
             build_concrete_calculator(root, catalog, references, page)
         if f['id'] in (15, 24):
-            extra += ('<link rel="stylesheet" href="/assets/aggregate-guide.css?v=20261204">'
+            extra += ('<link rel="stylesheet" href="/assets/aggregate-guide.css?v=20261206e">'
                       '<script src="/assets/aggregate-guide.js?v=2" defer></script>')
 
         if has_methods or has_tools:

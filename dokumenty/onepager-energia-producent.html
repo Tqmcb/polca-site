@@ -2,6 +2,7 @@
 <html lang="pl">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>poLCA · MET-002 onepager · Wskaźnik energii w EPD</title>
 <style>
   @page {
@@ -298,8 +299,32 @@
   .footer .copy {
     color: #9CA3AF;
   }
+
+  /* The historical edition keeps its original print styling. */
+  @media screen {
+    main.page {
+      width: min(940px, calc(100% - 40px));
+      margin: 24px auto 48px;
+      color: var(--portal-ink);
+    }
+    .page .header { border-color: var(--portal-ink); }
+    .page :is(.brand, .brand .accent, .title, .title .em, .lead strong, .point .body strong, .action h3) { color: var(--portal-ink); }
+    .page .lead, .page .action {
+      color: var(--portal-ink);
+      background: var(--portal-soft);
+      border-color: var(--portal-link);
+    }
+    .page .point .num, .page .action ol li::before, .page thead th { background: var(--portal-ink); }
+    .page .action ol li code, .page .footer a { color: var(--portal-link); }
+    .page .footer .row { flex-wrap: wrap; }
+  }
+  @media screen and (max-width: 600px) {
+    main.page { width: calc(100% - 32px); }
+    .page .points { grid-template-columns: minmax(0, 1fr); }
+    .page .table-wrap { overflow-x: auto; }
+  }
 </style>
-<link rel="preload" href="/assets/fonts/SourceSans3-roman.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/portal.css?v=20261204"><script src="/js/portal.js?v=20261123" defer></script><link rel="icon" href="/favicon.svg" type="image/svg+xml"></head>
+<link rel="preload" href="/assets/fonts/SourceSans3-roman.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/portal.css?v=20261206e"><script src="/js/portal.js?v=20261123" defer></script><link rel="icon" href="/favicon.svg" type="image/svg+xml"></head>
 <body class="portal portal-legacy">
 <a class="portal-skip-link" href="#main">Przejdź do treści</a><header class="portal-header"><div class="portal-shell"><a class="portal-brand" href="/" aria-label="poLCA — strona główna">po<span>LCA</span><small>Dane środowiskowe dla Polski</small></a><button class="portal-menu-toggle" type="button" aria-expanded="false" aria-controls="portal-navigation" hidden>Menu</button><nav class="portal-nav" id="portal-navigation" aria-label="Główna nawigacja"><a href="/wyroby.html"><svg class="portal-nav-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/ikony-polca.svg?v=15fc36d1e0#nav-products"></use></svg>Wyroby</a><a href="/datasety.html"><svg class="portal-nav-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/ikony-polca.svg?v=15fc36d1e0#nav-data"></use></svg>Dane</a><a href="/kalkulatory.html"><svg class="portal-nav-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/ikony-polca.svg?v=15fc36d1e0#nav-tools"></use></svg>Kalkulatory</a><a href="/jak-korzystac.html"><svg class="portal-nav-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/ikony-polca.svg?v=15fc36d1e0#nav-guide"></use></svg>Jak korzystać</a><a href="/metodyka.html"><svg class="portal-nav-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/ikony-polca.svg?v=15fc36d1e0#nav-methods"></use></svg>Metody i źródła</a></nav><a class="portal-search-link" href="/szukaj.html"><svg class="portal-nav-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/ikony-polca.svg?v=15fc36d1e0#nav-search"></use></svg>Szukaj</a></div></header><main class="page" id="main">
 
