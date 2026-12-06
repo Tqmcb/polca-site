@@ -2,7 +2,7 @@
   <div class="home-atlas-band" aria-hidden="true"></div>
   <div class="portal-shell home-intro-grid">
     <div class="home-start">
-      <h1 id="home-title">Polskie dane do oceny cyklu życia wyrobów i budynków</h1>
+      <h1 id="home-title"><span>Polskie</span> dane do oceny cyklu życia wyrobów i budynków</h1>
       <p class="home-description">Katalog zawiera $positions danych dla energii, paliw, transportu i materiałów budowlanych. Przy każdej wartości podajemy jednostkę, rok, źródło i status.</p>
       <form class="home-search" action="/szukaj.html" method="get" role="search">
         <label for="home-query">Szukaj w danych i dokumentacji</label>

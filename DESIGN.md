@@ -69,7 +69,7 @@ Treści są po polsku. Rok danych, wersja modelu, jednostka, źródło i status 
 
 ## Colors
 
-Paleta opiera się na bieli, granacie i jednym akcencie kobaltowym. Wartości kolorów określa część YAML; ich odpowiednikami w arkuszu wspólnym są zmienne `--portal-ink`, `--portal-link`, `--portal-muted`, `--portal-line` oraz `--portal-soft`.
+Wspólna paleta portalu opiera się na bieli, granacie i kobalcie. Na stronie głównej biało-czerwony znak i czerwone słowo „Polskie” wskazują pochodzenie danych. Na mapie czerwone romby oznaczają przykłady tematyczne, a granatowe koła oznaczają miasta. Wartości kolorów określa część YAML; ich odpowiednikami w arkuszu wspólnym są zmienne `--portal-ink`, `--portal-link`, `--portal-muted`, `--portal-line` oraz `--portal-soft`.
 
 - **Granat (`ink`)**: podstawowy tekst, istotne linie podziału i ciemne powierzchnie diagramu oraz konsultacji.
 - **Kobalt (`link`)**: odnośniki, przyciski główne, aktywny krok i wynik wyróżniony w równaniu.

@@ -1,5 +1,15 @@
 /* A data atlas: direct access, a worked calculation, then the subject index. */
-body.portal {
+body.portal-home {
+  --home-navy: #11294a;
+  --home-blue: #184ac6;
+  --home-red: #bd183d;
+  --portal-ink: var(--home-navy);
+  --portal-link: #1846a8;
+  --portal-action: var(--home-blue);
+  --portal-action-hover: #123aa0;
+  --portal-muted: #465872;
+  --portal-line: #c6d1df;
+  --portal-soft: #edf2fb;
   --text-sm: .875rem;
   --text-base: 1rem;
   --text-lg: 1.2rem;
@@ -14,24 +24,47 @@ body.portal {
 .home-main h2 { margin: 0; font-size: var(--text-h2); line-height: 1.12; letter-spacing: -.025em; text-wrap: balance; }
 .home-main p { margin-top: 0; }
 body.portal .home-main p a { font-weight: 600; }
+@media screen {
+  body.portal-home .portal-header {
+    --portal-ink: #fff;
+    --portal-link: #fff;
+    --portal-soft: #294d91;
+    --portal-line: #8fa5cd;
+    --atlas-mineral: #d3dfff;
+    background: #15367e;
+    border-color: #112e70;
+  }
+}
 .portal-header .portal-brand span::after {
   content: "";
   display: inline-block;
-  width: .56em;
-  margin-left: .18em;
-  vertical-align: .06em;
-  border-bottom: 3px solid #b32043;
+  width: .74em;
+  height: .46em;
+  margin-left: .24em;
+  vertical-align: .12em;
+  background: linear-gradient(to bottom, white 50%, #ee3458 50%);
 }
+body.portal-home .portal-header :is(.portal-menu-toggle, .portal-search-link) {
+  color: var(--portal-ink);
+  background: transparent;
+  border-color: var(--portal-line);
+}
+body.portal-home .portal-header :is(.portal-menu-toggle, .portal-search-link):hover,
+body.portal-home .portal-nav a.is-active {
+  background: var(--portal-soft);
+  color: var(--portal-ink);
+}
+body.portal-home .portal-header :focus-visible { outline-color: #fff !important; }
 /* A reading column beside the geographic plate, followed by three applications. */
 .home-intro { display: grid; grid-template-rows: auto auto; }
 .home-atlas-band {
   grid-area: 1 / 1; position: relative; isolation: isolate;
-  background: linear-gradient(110deg, #fbfcfa 12%, #f6f8f5 65%, #eef4f1);
-  border-bottom: 1px solid #d4dfd9;
+  background: linear-gradient(110deg, #fff 20%, #fafbfe 60%, #eef3fa);
+  border-bottom: 1px solid var(--portal-line);
 }
 .home-atlas-band::before {
   content: ""; position: absolute; inset: 0; pointer-events: none;
-  background: linear-gradient(to right, #538571 20%, transparent 65%); opacity: .075;
+  background: linear-gradient(to right, #5e78a4 20%, transparent 65%); opacity: .075;
   mask: url("tlo-poziomice.svg") left -240px bottom -175px / auto 85% no-repeat;
 }
 .home-intro-grid {
@@ -41,18 +74,19 @@ body.portal .home-main p a { font-weight: 600; }
 }
 .home-start { min-width: 0; grid-area: 1 / 1; padding-block: 34px; }
 .home-intro h1 {
-  margin: 0; color: #153f35; font-family: Georgia, "Times New Roman", serif;
+  margin: 0; color: var(--home-navy); font-family: Georgia, "Times New Roman", serif;
   font-size: var(--text-h1); font-weight: 400; line-height: 1.035; letter-spacing: -.04em;
   text-wrap: balance;
 }
-.home-start .home-description { max-width: 43ch; margin: 22px 0 28px; font-size: var(--text-lg); line-height: 1.45; color: #42584a; }
+.home-intro h1 span { color: var(--home-red); }
+.home-start .home-description { max-width: 43ch; margin: 22px 0 28px; font-size: var(--text-lg); line-height: 1.45; color: var(--portal-muted); }
 .home-intro .environment-atlas {
   grid-area: 1 / 2; margin-block: clamp(20px, 2.4vw, 36px);
   border: 0; background: transparent;
 }
 .home-intro .ea-canvas, .home-intro .ea-legend { background: transparent; border: 0; }
 /* Fade the geographic backdrop into the page while keeping the symbols and type in full ink. */
-.home-intro .ea-map > image, .home-intro .ea-relief-key i { filter: saturate(.60); opacity: .76; }
+.home-intro .ea-map > image, .home-intro .ea-relief-key i { filter: saturate(.72); opacity: .84; }
 .home-intro .ea-map > image {
   mask-image: linear-gradient(to right, transparent 4.8%, black 15%, black 84%, transparent 96%),
               linear-gradient(to bottom, transparent, black 12%, black 86%, transparent);
@@ -61,17 +95,17 @@ body.portal .home-main p a { font-weight: 600; }
 .home-intro .ea-grid path { stroke-opacity: .12; }
 .home-intro .ea-filters span { border-color: transparent; }
 .home-intro .ea-filters input:checked + span {
-  color: var(--ea-ink); background: transparent; border-color: transparent;
+  color: var(--home-blue); background: #eaf0ff; border-color: transparent;
   box-shadow: inset 0 -2px var(--portal-action);
 }
-.home-intro .ea-filters label:hover span { background: #e2eadd; }
+.home-intro .ea-filters label:hover span { background: #e3ebfa; }
 .home-search { max-width: 550px; }
-.home-search label { display: block; margin-bottom: 8px; color: #253f38; font-size: var(--text-sm); font-weight: 600; }
+.home-search label { display: block; margin-bottom: 8px; color: var(--home-navy); font-size: var(--text-sm); font-weight: 600; }
 .home-search .portal-search-control { display: flex; gap: 0; flex-wrap: nowrap; }
-.home-search .portal-search-control input { min-width: 0; min-height: 54px; padding: 12px 14px; border: 1px solid #9faea1; border-right: 0; border-radius: 3px 0 0 3px; background: #fff; }
+.home-search .portal-search-control input { min-width: 0; min-height: 54px; padding: 12px 14px; border: 1px solid #8393ac; border-right: 0; border-radius: 3px 0 0 3px; background: #fff; }
 .home-search .portal-search-control button { min-width: 84px; width: auto; border-radius: 0 3px 3px 0; padding-inline: 18px; }
 .home-actions { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-top: 10px; }
-body.portal .home-actions a { display: inline-block; padding-block: 8px; font-size: var(--text-base); font-weight: 600; color: #185646; }
+body.portal .home-actions a { display: inline-block; padding-block: 8px; font-size: var(--text-base); font-weight: 600; color: var(--portal-link); }
 .home-actions a::after { content: " →"; }
 .home-routes { grid-area: 2 / 1 / 3 / -1; padding: 34px 0 36px; border-bottom: 1px solid var(--portal-line); }
 .home-routes h2 { margin-bottom: 22px; }
@@ -101,7 +135,7 @@ body.portal .home-routes a:hover strong { color: var(--portal-link); text-decora
 .home-equation-result .home-equation-unit { color: #d7e2f0; }
 .home-energy-presets { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; font-size: var(--text-sm); }
 .home-energy-presets span { margin-right: 4px; color: var(--portal-muted); }
-.home-energy-presets button { min-height: 38px; padding: 6px 12px; border: 1px solid #aab8c9; background: transparent; color: var(--portal-ink); border-radius: 4px; font: inherit; cursor: pointer; }
+.home-energy-presets button { min-height: 38px; padding: 6px 12px; border: 1px solid #7b88a0; background: transparent; color: var(--portal-ink); border-radius: 4px; font: inherit; cursor: pointer; }
 .home-energy-presets button:hover { border-color: var(--portal-link); background: #fff; color: var(--portal-link); }
 .home-main [hidden] { display: none !important; }
 #home-energy-error { color: #963c36; font-size: var(--text-sm); margin: 4px 0 12px; }
@@ -118,7 +152,7 @@ body.portal .home-primary:hover { color: #fff; background: var(--portal-action-h
 .home-example-status p { margin-bottom: 10px; }
 .home-example-status strong { font-weight: 600; }
 .home-example-status a { display: inline-block; margin: 0 16px 0 0; padding-block: 6px; }
-.home-consultation { background: #eef5f1; border-block: 1px solid #cadbd2; }
+.home-consultation { background: #eff4fc; border-block: 1px solid var(--portal-line); }
 .home-consultation h2 { max-width: 32ch; font-size: var(--text-h2); }
 .home-consultation h2 + p { margin: 20px 0 0; max-width: 69ch; color: var(--portal-muted); font-size: var(--text-lg); line-height: 1.5; }
 .home-consultation-access { margin-top: 20px; }
@@ -147,7 +181,7 @@ body.portal .home-products-list a:hover strong { color: var(--portal-link); text
 .home-guides { border-top: 1px solid var(--portal-ink); }
 .home-guides > nav { margin-top: 22px; }
 .home-guide-index { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 22px; }
-.home-guide-index li { border-top: 2px solid #486e81; }
+.home-guide-index li { border-top: 2px solid var(--portal-link); }
 body.portal .home-guide-index a { display: block; color: var(--portal-ink); text-decoration: none; padding: 16px 3px 12px 0; }
 .home-guide-index strong { display: flex; justify-content: space-between; gap: 5px; font-size: var(--text-lg); line-height: 1.25; font-weight: 600; }
 .home-guide-index strong::after { content: "→"; color: var(--portal-link); }
@@ -158,6 +192,16 @@ body.portal .home-guide-index a:hover strong { color: var(--portal-link); text-d
 .home-about { border-top: 1px solid var(--portal-line); padding-top: 24px; display: flex; justify-content: space-between; gap: 40px; }
 .home-about p { max-width: 780px; color: var(--portal-muted); margin: 0; font-size: var(--text-sm); }
 .home-about > a { flex-shrink: 0; font-size: var(--text-sm); align-self: start; }
+@media screen {
+  body.portal-home .portal-footer { background: var(--home-navy); color: #d7e2f0; }
+  body.portal-home .portal-footer::before { background: linear-gradient(102deg, transparent 58%, rgb(181 204 245 / .24)); }
+  body.portal-home .portal-footer .portal-brand { color: #fff; }
+  body.portal-home .portal-footer :is(h2, h3) { color: #fff !important; }
+  body.portal-home .portal-footer a:not(.portal-brand) { color: #e4ecfc; }
+  body.portal-home .portal-footer a:hover { color: #fff; text-decoration: underline; }
+  body.portal-home .portal-footer :focus-visible { outline-color: #b6d2ff !important; }
+  .portal-home .portal-footer .portal-footer-bottom { border-color: #536884; color: #d7e2f0; }
+}
 @media (max-width: 1000px) {
   .home-intro-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px; }
   .home-routes ul { gap: 20px; }
@@ -172,7 +216,7 @@ body.portal .home-guide-index a:hover strong { color: var(--portal-link); text-d
   .home-intro { grid-template-rows: repeat(3, auto); }
   .home-intro-grid { grid-row: 1 / span 3; grid-template-columns: minmax(0, 1fr); }
   .home-atlas-band { grid-row: 1 / span 2; }
-  .home-atlas-band::before { background: linear-gradient(to bottom, #538571 10%, transparent 53%); }
+  .home-atlas-band::before { background: linear-gradient(to bottom, #5e78a4 10%, transparent 53%); }
   .home-start { padding-block: 24px 12px; }
   .home-start .home-description { margin: 12px 0 16px; font-size: var(--text-base); }
   .home-intro .environment-atlas { grid-area: 2 / 1; width: 100%; margin: 0 0 20px; }
@@ -227,7 +271,11 @@ body.portal .home-guide-index a:hover strong { color: var(--portal-link); text-d
 }
 
 .home-family-name { display: flex; align-items: center; gap: 12px; min-width: 0; }
-.home-family-icon { width: 39px; height: 39px; flex: none; color: var(--portal-ink); }
+.home-family-icon {
+  --icon-fill: #dce7fa;
+  --icon-accent: var(--home-blue);
+  width: 39px; height: 39px; flex: none; color: var(--portal-ink);
+}
 body.portal .home-products-list a { align-items: center; }
 @media (max-width: 760px) {
   .home-atlas-band::before { opacity: .09; }
