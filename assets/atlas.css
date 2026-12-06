@@ -1,7 +1,7 @@
 /* Theme selection is native HTML, including keyboard navigation and a static first view. */
 .environment-atlas {
   --ea-ink: #153e37; --ea-topic: #963f1a;
-  color: var(--ea-ink); background: #fffef9; border: 1px solid #aebfb2;
+  color: var(--ea-ink); background: #fafbfd; border: 1px solid #aebfb2;
   min-width: 0; overflow: clip; container-type: inline-size;
 }
 .environment-atlas .ea-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 14px 18px 8px; }
@@ -30,15 +30,15 @@ body.portal .ea-heading a, body.portal .ea-note a { color: #155347; font-weight:
 .environment-atlas:has([value="wszystkie"]:checked) .ea-city circle[data-shared]:not([data-shared=""]),
 .environment-atlas:has([value="transport"]:checked) [data-shared="transport"],
 .environment-atlas:has([value="budynki"]:checked) [data-shared="budynki"] { visibility: hidden; }
-.ea-canvas { position: relative; border-block: 1px solid #b6c8b7; background: #e7ecdc; }
+.ea-canvas { position: relative; border-block: 1px solid #b6c8b7; background: #edf1f5; }
 .ea-map { display: block; width: 100%; height: auto; font-family: var(--portal-font); }
 .ea-grid path { fill: none; stroke: #395e52; stroke-opacity: .22; stroke-width: .8; stroke-dasharray: 2 4; }
 .ea-grid text, .ea-north text { font: 10px ui-monospace, monospace; fill: #435d50; }
 .ea-north path { fill: #466455; }
-.ea-city circle { fill: #173c35; stroke: #ffffee; stroke-width: 1.3; }
-.ea-city text, .ea-place text { paint-order: stroke; stroke: #f0f3db; stroke-width: 3.2px; stroke-linejoin: round; fill: #163d32; font-size: 15px; font-weight: 650; }
+.ea-city circle { fill: #173c35; stroke: #ffffff; stroke-width: 1.3; }
+.ea-city text, .ea-place text { paint-order: stroke; stroke: #f3f6fa; stroke-width: 3.2px; stroke-linejoin: round; fill: #163d32; font-size: 15px; font-weight: 650; }
 .ea-sea { font: italic 17px Georgia, serif; fill: #477272; letter-spacing: .12em; }
-.ea-place circle { fill: #fff4d0; fill-opacity: .75; stroke: #a05936; stroke-width: 1; }
+.ea-place circle { fill: #ffffff; fill-opacity: .75; stroke: #a05936; stroke-width: 1; }
 .ea-place path { fill: var(--ea-topic); }
 .ea-place text { fill: #883615; font-size: 13px; font-weight: 700; }
 /* On the homepage, keep thematic diamonds distinct from the round city marks. */
@@ -65,7 +65,7 @@ body.portal .home-intro .ea-note p, .home-intro .ea-legend,
 }
 .home-intro .ea-place text { fill: var(--ea-topic); font-size: clamp(16px, 34px - 2.8cqw, 24px); }
 .home-intro .ea-energia .ea-place text { transform: translateY(2px); }
-.ea-legend { display: flex; align-items: center; gap: 16px; padding: 5px 16px; background: #f1f3e8; border-bottom: 1px solid #d5dccd; color: #41574d; font-size: .8rem; }
+.ea-legend { display: flex; align-items: center; gap: 16px; padding: 5px 16px; background: #f1f4f8; border-bottom: 1px solid #d5dccd; color: #41574d; font-size: .8rem; }
 .ea-legend > span { display: flex; align-items: center; gap: 7px; }
 .ea-legend > span::before { content: ""; width: 6px; height: 6px; background: #173c35; border-radius: 50%; }
 .ea-legend > span + span::before { width: 7px; height: 7px; background: var(--ea-topic); border-radius: 0; transform: rotate(45deg); }
@@ -74,7 +74,7 @@ body.portal .home-intro .ea-note p, .home-intro .ea-legend,
 .ea-legend { flex-wrap: wrap; column-gap: 13px; row-gap: 2px; }
 .ea-legend .ea-relief-key { margin-inline-start: auto; }
 .ea-legend .ea-relief-key::before { display: none; }
-.ea-relief-key i { width: 40px; height: 7px; border: 1px solid #718474; background: linear-gradient(90deg, #9accb8, #b3d5b3 2.3%, #d2ddaf 6.5%, #e4d59c 12.7%, #ceaA77 23.1%, #ad8362 42.3%, #b7a691 73.1%, #f4ecda); }
+.ea-relief-key i { width: 40px; height: 7px; border: 1px solid #718474; background: linear-gradient(90deg, #e7eef1, #d6e5ec 2.3%, #c0d3de 6.5%, #a6bdce 12.7%, #8da7ba 23.1%, #708da4 42.3%, #59778e 73.1%, #415e75); }
 .ea-note { display: flex; align-items: center; gap: 12px; padding: 10px 18px; min-height: 91px; }
 .ea-note img { flex: none; width: 55px; height: 55px; object-fit: contain; }
 body.portal .ea-note p { margin: 0 0 3px; color: #345347; line-height: 1.35; font-size: .95rem; }
@@ -94,7 +94,7 @@ body.portal .ea-note p { margin: 0 0 3px; color: #345347; line-height: 1.35; fon
 .portal-main > .atlas-detail-title { margin: 56px 0 16px; text-wrap: balance; }
 @container (max-width: 540px) {
   .ea-zoom { display: block; margin-inline-start: auto; }
-  .ea-zoom span { display: inline-flex; min-height: 34px; padding: 5px 8px; align-items: center; background: #fffef9; border: 1px solid #aebfb2; font-size: .84rem; cursor: pointer; }
+  .ea-zoom span { display: inline-flex; min-height: 34px; padding: 5px 8px; align-items: center; background: #fafbfd; border: 1px solid #aebfb2; font-size: .84rem; cursor: pointer; }
   .home-intro .ea-zoom span { color: var(--ea-link); background: white; border-color: #8594a8; }
   .ea-zoom .ea-reduce, .ea-zoom input:checked ~ .ea-enlarge { display: none; }
   .ea-zoom input:checked ~ .ea-reduce { display: inline-flex; }

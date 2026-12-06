@@ -14,7 +14,7 @@ import argparse
 import json
 from atlas_projection import WIDTH, HEIGHT, CENTRE_X, CENTRE_Y, projection, project
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageColor, ImageDraw, ImageFilter
 
 ROOT = Path(__file__).resolve().parents[1]
 PIXELS = 2
@@ -76,25 +76,26 @@ def main(cache, output):
         + (1 - a) * b * heights[iy + 1, ix]
         + a * b * heights[iy + 1, ix + 1]
     )
-    # Traditional elevation tints with northwest illumination. The same
+    # Higher ground uses darker shades of slate blue. The same
     # terrain continues beyond the national border in a subdued ink.
     dy, dx = np.gradient(z)
     shade = np.clip((-0.65 * dx - 0.76 * dy) / 9, -1, 1)
     levels = [0, 60, 170, 330, 600, 1100, 1900, 2600]
-    colors = np.array([
-        [154, 204, 184], [179, 213, 179], [210, 221, 175], [228, 213, 156],
-        [206, 170, 119], [173, 131, 98], [183, 166, 145], [244, 236, 218],
-    ])
+    tints = [
+        "#e7eef1", "#d6e5ec", "#c0d3de", "#a6bdce",
+        "#8da7ba", "#708da4", "#59778e", "#415e75",
+    ]
+    colors = np.array([ImageColor.getrgb(tint) for tint in tints])
     rgb = np.stack([np.interp(z, levels, channel) for channel in colors.T], axis=-1)
-    rgb += shade[:, :, None] * np.array([43, 45, 37])
+    rgb += shade[:, :, None] * 38
     surface = Image.fromarray(np.uint8(np.clip(rgb, 0, 255)))
     size = surface.size
     mask = Image.new("L", size, 0)
     boundary = [image_point(*coord[:2]) for coord in ring]
     ImageDraw.Draw(mask).polygon(boundary, fill=255)
-    context = np.array([232, 236, 220]) + shade[:, :, None] * 16
+    context = np.array([237, 241, 245]) + shade[:, :, None] * 16
     sea = z < -1
-    context[sea] = [207, 228, 224]
+    context[sea] = [211, 229, 241]
     outside = Image.fromarray(np.uint8(np.clip(context, 0, 255)))
     ink = ImageDraw.Draw(surface)
     for river in geography["rivers"]:
@@ -106,10 +107,10 @@ def main(cache, output):
         )
         for stream in streams:
             ink.line(
-                [image_point(*coord[:2]) for coord in stream], fill="#57999c", width=2
+                [image_point(*coord[:2]) for coord in stream], fill="#507fa3", width=2
             )
     atlas = Image.composite(surface, outside, mask.filter(ImageFilter.GaussianBlur(0.6)))
-    ImageDraw.Draw(atlas).line(boundary + [boundary[0]], fill="#638879", width=2, joint="curve")
+    ImageDraw.Draw(atlas).line(boundary + [boundary[0]], fill="#57728b", width=2, joint="curve")
     atlas.save(output, "WEBP", quality=88, method=6)
 
 
