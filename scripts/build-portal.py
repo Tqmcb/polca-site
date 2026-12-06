@@ -194,16 +194,19 @@ def build_cards():
    value += f'<p>{e(r["basis_note"])}</p>'
   downloads='<ul class="portal-downloads">'+''.join('<li>'+a(x['label'],x['href'],extra='download')+f'<span>{e(x["format"])}</span></li>' for x in r['downloads'])+'</ul>'
   source='<p>' + (a(r['source_name'],r['source_url']) if r.get('source_url') else e(r.get('source_name',''))) + '</p>'
-  declarations = [s for s in r.get('source_trace', []) if s['type'] == 'manufacturer_epd']
+  declarations = [s for s in r.get('source_trace', []) if s['type'] in ('manufacturer_epd', 'sector_epd')]
+  compare = any(s['role'].startswith('Do porównania') for s in declarations)
   if declarations:
    rows = ''.join(
        f'<tr><th scope="row">{a(s["name"], s["url"])}</th><td>{e(s["manufacturer"])}</td>'
        f'<td>{e(s["product"])}</td><td>{date.fromisoformat(s["source_valid_until"]):%d.%m.%Y}</td>'
-       f'<td>{num(s["gwp_total_kg_co2e"])}</td></tr>' for s in declarations)
+       f'<td>{num(s["gwp_total_kg_co2e"])}</td>' + (f'<td>{e(s["role"])}</td>' if compare else '') + '</tr>' for s in declarations)
+   caption = 'Deklaracje środowiskowe: źródło wartości przyjętej i deklaracje do porównania' if compare else 'Deklaracje środowiskowe przyjęte w obliczeniu'
+   role_head = '<th scope="col">Wykorzystanie w rekordzie</th>' if compare else ''
    source = ('<div class="portal-table-wrap" role="region" aria-label="Deklaracje źródłowe" tabindex="0">'
-             '<table><caption>Deklaracje środowiskowe przyjęte w obliczeniu</caption><thead><tr>'
+             f'<table><caption>{caption}</caption><thead><tr>'
              '<th scope="col">Deklaracja</th><th scope="col">Producent</th><th scope="col">Wyrób</th>'
-             f'<th scope="col">Ważna do</th><th scope="col">GWP-total A1–A3 [{e(r["unit"])}]</th>'
+             f'<th scope="col">Ważna do</th><th scope="col">GWP-total A1–A3 [{e(r["unit"])}]</th>{role_head}'
              f'</tr></thead><tbody>{rows}</tbody></table></div>')
   more=links([{'label':x['title'],'href':x['href']} for x in CAT['datasets'] if x['id'] in r.get('related_ids',[])])
   modules = r.get('gwp_modules_kg_co2e_per_t')

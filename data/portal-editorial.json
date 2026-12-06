@@ -864,6 +864,46 @@
         "mediana"
       ],
       "include_source_trace": true
+    },
+    "POLCA-PVC-WINDOW-EU-SECTOR-2026": {
+      "title": "Okna z PVC — europejska deklaracja branżowa (dane zastępcze)",
+      "category_id": "materialy",
+      "year_type": "publication",
+      "status_id": "reference",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "boundary": "A1–A3",
+      "description": "Wynik A1–A3 europejskiej deklaracji branżowej dla 1 m² okna z PVC z trzyszybową szybą zespoloną. Wartość stosuje się jako dane zastępcze do czasu uzyskania spójnych deklaracji polskich producentów.",
+      "methodology_href": "/wyroby/02.html",
+      "keywords": [
+        "POLCA-PVC-WINDOW-EU-SECTOR-2026",
+        "okna",
+        "okna PVC",
+        "stolarka okienna",
+        "EPPA",
+        "QKE",
+        "dane zastępcze"
+      ],
+      "include_source_trace": true
+    },
+    "POLCA-MINERAL-WOOL-DE-SECTOR-2026": {
+      "title": "Wełna mineralna — deklaracja branżowa FMI (dane zastępcze)",
+      "category_id": "materialy",
+      "year_type": "publication",
+      "status_id": "reference",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "boundary": "A1–A3",
+      "description": "Wynik A1–A3 deklaracji branżowej FMI dla wełny mineralnej o gęstości 100 kg/m³, przeliczony na 1 kg. Deklaracje zakładów w Polsce podają po przeliczeniu wyniki od 0,51 do 1,73 kg CO₂e/kg.",
+      "methodology_href": "/wyroby/04.html",
+      "keywords": [
+        "POLCA-MINERAL-WOOL-DE-SECTOR-2026",
+        "wełna mineralna",
+        "wełna skalna",
+        "wełna szklana",
+        "izolacja cieplna",
+        "FMI",
+        "dane zastępcze"
+      ],
+      "include_source_trace": true
     }
   },
   "residual_energy_2025": {

@@ -4253,6 +4253,180 @@
       "record_use_status": "reference_requires_assessment",
       "epd_use_status": "requires_context_specific_assessment",
       "data_level": "aggregated_indicators_and_parameters"
+    },
+    {
+      "code": "POLCA-PVC-WINDOW-EU-SECTOR-2026",
+      "name": "Okna z PVC — europejska deklaracja branżowa (dane zastępcze)",
+      "category": "materiał",
+      "module_default": "A1-A3",
+      "unit": "m²",
+      "gwp_total_kg_co2e": 96.3,
+      "year": 2026,
+      "publication_year": 2026,
+      "last_reviewed_at": "2026-12-06",
+      "next_review_due": "2027-12-06",
+      "review_cycle": "annual",
+      "geography": "EU",
+      "technology": "Wytwarzanie okien z trzyszybową szybą zespoloną w profilach z PVC-U ze wzmocnieniem stalowym; okno referencyjne 1,23 × 1,48 m.",
+      "data_quality": "verified_sector_epd_reference",
+      "status": "published_sector_dataset",
+      "source_name": "EPPA, GKFP, QKE, EPD-QKE-20220156-IBG1-DE (IBU)",
+      "source_url": "https://extranet.profine-group.com/cms16/files/EPD_Umwelt-Produktdeklaration_profine_3_Scheiben_gueltig_bis_092027.pdf?download=1#page=10",
+      "scope": "Wynik A1–A3 deklaracji branżowej producentów profili okiennych z PVC zrzeszonych w EPPA, GKFP i QKE, na 1 m² okna referencyjnego z trzyszybową szybą zespoloną. Dane o produkcji profili pochodzą z 27 zakładów w dziewięciu krajach, w tym z zakładu w Skierniewicach. Moduł D nie jest uwzględniony. W deklaracji wyrobu należy stosować wskaźnik z deklaracji producenta okna.",
+      "methodology_note": "Nie ma trzech spójnych deklaracji okien z PVC z zakładów w Polsce. Wartość pochodzi z europejskiej deklaracji branżowej zweryfikowanej w programie IBU. Deklaracje polskich producentów podano do porównania.",
+      "limitations": "Dane zastępcze spoza Polski: energia i transport odpowiadają średniej europejskiej. Trzech deklaracji polskich producentów nie użyto do wyznaczenia wartości. W deklaracjach ITB nr 589/2024 i 621/2024 wynik GWP-total nie jest równy sumie składowych, a deklaracja EPD-IES-0027429 podaje sprzeczne informacje o zakładzie.",
+      "preferred_replacement": "W deklaracji wyrobu należy stosować wskaźnik z deklaracji producenta okna.",
+      "publication_status": "published_sector_dataset",
+      "review_required": false,
+      "use_allowed_for": [
+        "screening",
+        "internal_report",
+        "epd_preparation"
+      ],
+      "source_trace": [
+        {
+          "name": "EPD-QKE-20220156-IBG1-DE (IBU)",
+          "type": "sector_epd",
+          "role": "Wartość przyjęta jako dane zastępcze.",
+          "manufacturer": "EPPA, GKFP, QKE (deklaracja branżowa)",
+          "product": "okno PVC 1,23 × 1,48 m, trzyszybowa szyba zespolona",
+          "source_valid_until": "2027-09-14",
+          "gwp_total_kg_co2e": 96.3,
+          "url": "https://extranet.profine-group.com/cms16/files/EPD_Umwelt-Produktdeklaration_profine_3_Scheiben_gueltig_bis_092027.pdf?download=1#page=10"
+        },
+        {
+          "name": "ITB-EPD nr 589/2024",
+          "type": "manufacturer_epd",
+          "role": "Do porównania; nie użyto jej do wyznaczenia wartości. GWP-total różni się od sumy składowych.",
+          "manufacturer": "Oknoplast, Podłęże",
+          "product": "okno PVC 1,40 × 1,50 m",
+          "source_valid_until": "2029-01-24",
+          "gwp_total_kg_co2e": 76.8,
+          "url": "https://www.itb.pl/wp-content/uploads/2024/02/ITB-EPD_589_OKNOPLAST-Sp.-z-o.o.-PVC-Windows-dimension-1400x1500-1.pdf#page=7"
+        },
+        {
+          "name": "ITB-EPD nr 621/2024",
+          "type": "manufacturer_epd",
+          "role": "Do porównania; nie użyto jej do wyznaczenia wartości. GWP-total różni się od sumy składowych.",
+          "manufacturer": "WITAL, Gołdap",
+          "product": "okno PVC 1,23 × 1,48 m",
+          "source_valid_until": "2029-01-24",
+          "gwp_total_kg_co2e": 81.8,
+          "url": "https://itb.pl/wp-content/uploads/2024/06/ITB-EPD_621_Przedsiebiorstwo-Wielobranzowe-WITAL-Ryszard-Tymofiejewicz-PVC-U-Windows-dimension-1230x1480-1.pdf#page=7"
+        },
+        {
+          "name": "EPD-IES-0027429:001 (EPD International)",
+          "type": "manufacturer_epd",
+          "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Deklaracja podaje sprzeczne informacje o zakładzie.",
+          "manufacturer": "Dobroplast, Zambrów",
+          "product": "INVESTLINE PVC",
+          "source_valid_until": "2031-03-17",
+          "gwp_total_kg_co2e": 77.5,
+          "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/4741c419-51af-4a33-048e-08de36438312/Documents#page=9"
+        }
+      ],
+      "methodology_url": "/wyroby/02.html",
+      "evidence_level": "sector_proxy",
+      "selection_mode": "context_specific_assessment",
+      "product_groups": [
+        "ogolne-epd"
+      ],
+      "material_role": "okno z PVC",
+      "record_use_status": "reference_requires_assessment",
+      "epd_use_status": "requires_context_specific_assessment",
+      "data_level": "aggregated_indicators_and_parameters"
+    },
+    {
+      "code": "POLCA-MINERAL-WOOL-DE-SECTOR-2026",
+      "name": "Wełna mineralna — deklaracja branżowa FMI (dane zastępcze)",
+      "category": "materiał",
+      "module_default": "A1-A3",
+      "unit": "kg",
+      "gwp_total_kg_co2e": 1.21,
+      "year": 2026,
+      "publication_year": 2026,
+      "last_reviewed_at": "2026-12-06",
+      "next_review_due": "2027-12-06",
+      "review_cycle": "annual",
+      "geography": "DE",
+      "technology": "Topienie surowców mineralnych, rozwłóknianie, nanoszenie spoiwa i utwardzanie; wyroby o gęstości 60–120 kg/m³.",
+      "data_quality": "verified_sector_epd_reference",
+      "status": "published_sector_dataset",
+      "source_name": "FMI, EPD-FMI-20210017-IBG1-EN (IBU)",
+      "source_url": "https://cdn.byggtjeneste.no/nobb/3ed6bfc9-bc58-4c1a-96bf-33dbf1e3b086#page=9",
+      "scope": "Wynik A1–A3 deklaracji branżowej FMI dla wełny mineralnej o średniej gęstości wynosi 121 kg CO₂e/m³ przy gęstości 100 kg/m³, czyli 1,21 kg CO₂e/kg. Deklaracje zakładów w Polsce podają po przeliczeniu wyniki od 0,51 do 1,73 kg CO₂e/kg. Wynik na 1 m³ zależy głównie od gęstości wyrobu. Moduł D nie jest uwzględniony.",
+      "methodology_note": "Wynik na 1 m³ podzielono przez deklarowaną gęstość. Wyniki deklaracji polskich zakładów przeliczono w ten sam sposób: wynik na 1 m² podzielono przez masę 1 m² podaną w deklaracji, a wynik na 1 m³ przez gęstość.",
+      "limitations": "Dane zastępcze z zakładów w Niemczech. Wyniki polskich deklaracji w przeliczeniu na 1 kg różnią się ponad trzykrotnie; zależą od rodzaju wełny, technologii topienia i źródła energii elektrycznej. W deklaracji Holcim tabela wyników nie podaje sumy A1–A3; wartość obliczono jako sumę modułów A1, A2 i A3.",
+      "preferred_replacement": "W deklaracji wyrobu należy stosować wskaźnik z deklaracji producenta wełny o właściwej gęstości.",
+      "publication_status": "published_sector_dataset",
+      "review_required": false,
+      "use_allowed_for": [
+        "screening",
+        "internal_report",
+        "epd_preparation"
+      ],
+      "source_trace": [
+        {
+          "name": "EPD-FMI-20210017-IBG1-EN (IBU)",
+          "type": "sector_epd",
+          "role": "Wartość przyjęta jako dane zastępcze.",
+          "manufacturer": "FMI (deklaracja branżowa, zakłady w Niemczech)",
+          "product": "wełna mineralna, 100 kg/m³",
+          "source_valid_until": "2028-06-28",
+          "gwp_total_kg_co2e": 1.21,
+          "url": "https://cdn.byggtjeneste.no/nobb/3ed6bfc9-bc58-4c1a-96bf-33dbf1e3b086#page=9"
+        },
+        {
+          "name": "NEPD-4338-3565-EN (EPD-Norge)",
+          "type": "manufacturer_epd",
+          "role": "Do porównania; nie użyto jej do wyznaczenia wartości.",
+          "manufacturer": "Paroc, Trzemeszno",
+          "product": "wełna skalna PAROC UNM 37, 43 kg/m³",
+          "source_valid_until": "2028-04-05",
+          "gwp_total_kg_co2e": 1.0,
+          "url": "https://www.paroc.com/en/documents/uploads/epd-pl-1#page=9"
+        },
+        {
+          "name": "EPD-IES-0002844 (EPD International)",
+          "type": "manufacturer_epd",
+          "role": "Do porównania; nie użyto jej do wyznaczenia wartości.",
+          "manufacturer": "URSA Polska, Dąbrowa Górnicza",
+          "product": "wełna szklana URSA GOLD 35, 19 kg/m³",
+          "source_valid_until": "2030-02-23",
+          "gwp_total_kg_co2e": 0.51,
+          "url": "https://www.environdec.com/library/epd2844"
+        },
+        {
+          "name": "EPD-IES-0027094:001 (EPD International)",
+          "type": "manufacturer_epd",
+          "role": "Do porównania; nie użyto jej do wyznaczenia wartości.",
+          "manufacturer": "Saint-Gobain ISOVER, Gliwice",
+          "product": "wełna szklana Unirol Plus, 16,5 kg/m³",
+          "source_valid_until": "2031-05-05",
+          "gwp_total_kg_co2e": 1.73,
+          "url": "https://www.isover.cz/dokumenty/environmentalni-prohlaseni/epd-isover-unirol-plus-en.pdf#page=16"
+        },
+        {
+          "name": "Łukasiewicz-ICiMB nr 04-12/2023/1",
+          "type": "manufacturer_epd",
+          "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Wynik obliczono jako sumę modułów A1, A2 i A3.",
+          "manufacturer": "Holcim Polska, Wykroty",
+          "product": "wełna skalna, średnio 115 kg/m³",
+          "source_valid_until": "2028-12-13",
+          "gwp_total_kg_co2e": 1.52,
+          "url": "https://lukasiewicz.gov.pl/wp-content/uploads/sites/46/2026/07/EPD_04-12-2023-1_Holcim-Polska-S.A._Holcim-stone-wool_13.12.2023.pdf#page=15"
+        }
+      ],
+      "methodology_url": "/wyroby/04.html",
+      "evidence_level": "sector_proxy",
+      "selection_mode": "context_specific_assessment",
+      "product_groups": [
+        "ogolne-epd"
+      ],
+      "material_role": "izolacja cieplna z wełny mineralnej",
+      "record_use_status": "reference_requires_assessment",
+      "epd_use_status": "requires_context_specific_assessment",
+      "data_level": "aggregated_indicators_and_parameters"
     }
   ],
   "meta": {
