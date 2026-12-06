@@ -1,0 +1,105 @@
+{
+  "registry": {
+    "id": "POLCA-REF-MMA-2026-MVP",
+    "name": "poLCA — katalog źródłowy wskaźników i parametrów modeli",
+    "version": "2026.11-cement-netto",
+    "status": "legacy_metadata",
+    "published_at": "2026-11-24",
+    "operator": "Multicert Sp. z o.o. / EPD Polska",
+    "methodology_basis": [
+      "EN 15804+A2",
+      "ISO 14040",
+      "ISO 14044",
+      "ISO 14025",
+      "CPR 2024/3110 — historyczne odniesienie"
+    ],
+    "use_rule": "Dobór danych wymaga oceny rodzaju wskaźnika, granicy systemu, reprezentatywności i zasad właściwego programu EPD. Sam wpis w katalogu nie rozstrzyga zastosowania.",
+    "default_value_rule": "Wartość referencyjną można rozważyć przy luce danych po uzasadnieniu jej doboru. Katalog nie ustanawia obowiązku użycia poLCA ani zakazu innych właściwych źródeł.",
+    "producer_data_rule": "Dane kluczowe dla wyniku, w szczególności lepiszcze, cement, energia, paliwa, główne surowce i transport, mają pochodzić od producenta, dostawcy, EPD albo zweryfikowanych dokumentów klienta, jeżeli są dostępne.",
+    "ready_dataset_rule": "Plik zachowano dla odczytu starszego schematu. Bieżące opisy, metryki i statusy są w current_catalog_url; zastosowanie w EPD wymaga oceny konkretnego przypadku.",
+    "dpp_readiness": {
+      "status": "not_implemented",
+      "format": "JSON",
+      "export_formats": [
+        "JSON"
+      ],
+      "note": "Własny schemat JSON; brak zwalidowanego eksportu ILCD+EPD i wdrożonego paszportu cyfrowego.",
+      "documentation_url": "/o-polca/gotowosc-dpp.html"
+    },
+    "methodology_basis_status": "references_not_conformity_assessment"
+  },
+  "dataset": {
+    "code": "POLCA-SANITARY-CERAMIC-GEBERIT-PROXY-2026",
+    "name": "Ceramika sanitarna — deklaracja wielozakładowa z udziałem zakładów w Polsce (dane zastępcze)",
+    "category": "materiał",
+    "module_default": "A1-A3",
+    "unit": "kg",
+    "gwp_total_kg_co2e": 1.25,
+    "year": 2026,
+    "publication_year": 2026,
+    "last_reviewed_at": "2026-12-06",
+    "next_review_due": "2027-12-06",
+    "review_cycle": "annual",
+    "geography": "EU",
+    "technology": "Odlewanie wyrobów z masy porcelanowej, suszenie, szkliwienie i wypalanie; miski ustępowe, umywalki i inne wyroby z porcelany sanitarnej.",
+    "data_quality": "manufacturer_epd_reference",
+    "status": "published_sector_dataset",
+    "source_name": "Geberit, HUB-627",
+    "source_url": "https://media.hornbach.se/hb/document/as.83094967.pdf#page=9",
+    "scope": "Wynik A1–A3 deklaracji środowiskowej Geberit dla 1 kg ceramiki sanitarnej, średnia z dziesięciu zakładów w Europie, w tym w Kole i Włocławku. Dla miski ustępowej wiszącej o masie 19 kg wartość odpowiada 23,8 kg CO₂e. Moduł D nie jest uwzględniony. W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy wyrobu.",
+    "methodology_note": "Nie ma trzech spójnych deklaracji ceramiki sanitarnej z zakładów w Polsce. Spośród ważnych deklaracji obejmujących zakłady w Polsce przyjęto deklarację Geberit, ponieważ obejmuje dwa polskie zakłady. Wynik na sztukę obliczono jako iloczyn wyniku na 1 kg i masy wyrobu.",
+    "limitations": "Dane zastępcze: deklaracja podaje średnią z zakładów w kilku krajach i nie podaje udziału zakładów w Polsce. Deklaracji ITB-EPD nr 460/2023 (Cersanit) nie uwzględniono, ponieważ wynik GWP-total nie jest w niej równy sumie składowych.",
+    "preferred_replacement": "W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy wyrobu.",
+    "publication_status": "published_sector_dataset",
+    "review_required": false,
+    "use_allowed_for": [
+      "screening",
+      "internal_report",
+      "epd_preparation"
+    ],
+    "source_trace": [
+      {
+        "name": "HUB-627",
+        "type": "manufacturer_epd",
+        "role": "Wartość przyjęta jako dane zastępcze.",
+        "manufacturer": "Geberit, dziesięć zakładów, w tym w Kole i Włocławku",
+        "product": "ceramika sanitarna, średnia",
+        "source_valid_until": "2028-08-10",
+        "gwp_total_kg_co2e": 1.25,
+        "url": "https://media.hornbach.se/hb/document/as.83094967.pdf#page=9"
+      },
+      {
+        "name": "HUB-2109",
+        "type": "manufacturer_epd",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości.",
+        "manufacturer": "Laufen, sześć zakładów, w tym w Gliwicach",
+        "product": "ceramika sanitarna, średnia",
+        "source_valid_until": "2031-11-12",
+        "gwp_total_kg_co2e": 1.13,
+        "url": "https://cdn.byggtjeneste.no/nobb/06e86f42-f841-4fe1-8637-0504ffdd4743#page=11"
+      },
+      {
+        "name": "ITB-EPD nr 460/2023",
+        "type": "manufacturer_epd",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości. GWP-total różni się od sumy składowych.",
+        "manufacturer": "Cersanit, Krasnystaw",
+        "product": "ceramika sanitarna, średnia",
+        "source_valid_until": "2028-06-12",
+        "gwp_total_kg_co2e": 1.49,
+        "url": "https://lm.cersanit.com.pl/download/gfx/opoczno/pl/cersanitdeklaracjecertyfikaty/52/101/itb-epd_460_cersanit_sanitary_eng_v5.pdf#page=8"
+      }
+    ],
+    "methodology_url": "/wyroby/11.html",
+    "evidence_level": "sector_proxy",
+    "selection_mode": "context_specific_assessment",
+    "product_groups": [
+      "ogolne-epd"
+    ],
+    "material_role": "ceramika sanitarna",
+    "record_use_status": "reference_requires_assessment",
+    "epd_use_status": "requires_context_specific_assessment",
+    "data_level": "aggregated_indicators_and_parameters"
+  },
+  "metadata_revision": "2026-11-23",
+  "current_catalog_url": "/data/portal-catalog.json"
+}

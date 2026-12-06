@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "catalog_version": "2026-12-06.1",
+  "record": {
+    "id": "POLCA-CERAMIC-TILE-PL-MEDIAN-2026",
+    "title": "Płytki ceramiczne — mediana EPD zakładów w Polsce",
+    "kind": "dataset",
+    "category_id": "materialy",
+    "category_label": "Materiały",
+    "year": 2026,
+    "year_type": "publication",
+    "status_id": "reference",
+    "status_label": "Wartość referencyjna",
+    "description": "Mediana wyników A1–A3 z czterech ważnych deklaracji środowiskowych płytek ceramicznych z zakładów w Polsce. Wyniki wynoszą od 528 do 624 kg CO₂e/t; dla gresu o masie 19,1 kg/m² wartość odpowiada 10,8 kg CO₂e/m². Moduł D nie jest uwzględniony.",
+    "href": "/dane/polca-ceramic-tile-pl-median-2026.html",
+    "unit": "kg CO₂e/t",
+    "boundary": "A1–A3",
+    "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+    "source_name": "Mediana czterech EPD: Ceramika Paradyż, Cersanit, Tubądzin (dwa zakłady)",
+    "source_url": "https://www.itb.pl/wp-content/uploads/2023/12/ITB-EPD_560_Tubadzin-Management-Group-Sp.-z-o.o.-Ceramic-tiles.pdf#page=6",
+    "formats": [
+      "JSON"
+    ],
+    "downloads": [
+      {
+        "label": "Rekord z metryką — JSON",
+        "format": "JSON",
+        "href": "/data/portal-records/POLCA-CERAMIC-TILE-PL-MEDIAN-2026.json"
+      }
+    ],
+    "methodology_href": "/wyroby/19.html",
+    "related_ids": [],
+    "keywords": [
+      "POLCA-CERAMIC-TILE-PL-MEDIAN-2026",
+      "płytki ceramiczne",
+      "gres",
+      "gres porcelanowy",
+      "płytki podłogowe",
+      "posadzka",
+      "mediana",
+      "ślad węglowy",
+      "wpływ na klimat",
+      "wyrób",
+      "produkt"
+    ],
+    "record_type": "indicator_value",
+    "geography": "PL",
+    "reference_unit": "t",
+    "source_record_href": "/data/datasets/POLCA-CERAMIC-TILE-PL-MEDIAN-2026.json",
+    "source_trace": [
+      {
+        "name": "ITB-EPD nr 299/2022",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Ceramika Paradyż, zakłady w Tomaszowie Mazowieckim, Wielkiej Woli i Opocznie",
+        "product": "średnia dla płytek grup BIa, BIb i BIII",
+        "source_valid_until": "2027-03-17",
+        "gwp_total_kg_co2e": 528,
+        "url": "https://www.itb.pl/files/shares/epd/ITB-EPD_CERAMIKA_PARADY%C5%BB_299-2022_ENG.pdf#page=6"
+      },
+      {
+        "name": "ITB-EPD nr 459/2023",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Cersanit, zakłady w Wałbrzychu i Opocznie",
+        "product": "średnia dla płytek grup BIa i BIII, 6–20 mm",
+        "source_valid_until": "2028-06-12",
+        "gwp_total_kg_co2e": 578,
+        "url": "https://lm.cersanit.com.pl/download/gfx/opoczno/pl/cersanitdeklaracjecertyfikaty/52/101/itb-epd_459_cersanit_tiles_eng_v5.pdf#page=7"
+      },
+      {
+        "name": "ITB-EPD nr 560/2023",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Ceramika Tubądzin III, Sieradz",
+        "product": "gres BIa, 19,1 kg/m²; wynik przeliczony z 10,6 kg CO₂e/m²",
+        "source_valid_until": "2028-11-24",
+        "gwp_total_kg_co2e": 555,
+        "url": "https://www.itb.pl/wp-content/uploads/2023/12/ITB-EPD_560_Tubadzin-Management-Group-Sp.-z-o.o.-Ceramic-tiles.pdf#page=6"
+      },
+      {
+        "name": "ITB-EPD nr 577/2023",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Ceramika Tubądzin II, Ozorków",
+        "product": "gres BIa, 8–18 mm, 21,3 kg/m²; wynik przeliczony z 13,3 kg CO₂e/m²",
+        "source_valid_until": "2028-12-18",
+        "gwp_total_kg_co2e": 624,
+        "url": "https://www.itb.pl/wp-content/uploads/2024/02/ITB-EPD_577_CERAMIKA-TUBA%E2%80%9EDZIN-II-Sp.-z-o.o.-CERAMIC-TILES-group-Bla.pdf#page=7"
+      }
+    ],
+    "limitations": "Deklaracje Ceramiki Paradyż i Cersanit podają średnie dla grup obejmujących także płytki ścienne; tylko deklaracje Tubądzin dotyczą wyłącznie gresu. Wynik na 1 m² zależy od masy płytki, czyli od jej grubości.",
+    "publication_year": 2026,
+    "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze czterech deklaracji, zaokrągloną do 1 kg CO₂e/t. Wyniki podane na 1 m² przeliczono na 1 t według masy powierzchniowej podanej w deklaracji.",
+    "value": 567,
+    "cpr_family_ids": [
+      19
+    ],
+    "cpr_related": [],
+    "cpr_scope_note": null
+  },
+  "usage_note": "Rodzaj wskaźnika, jednostka, granice i status są opisane w rekordzie. Dobierz dane do metody oceny i zastosowania."
+}
