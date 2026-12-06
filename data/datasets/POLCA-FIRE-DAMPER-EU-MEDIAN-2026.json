@@ -1,0 +1,155 @@
+{
+  "registry": {
+    "id": "POLCA-REF-MMA-2026-MVP",
+    "name": "poLCA — katalog źródłowy wskaźników i parametrów modeli",
+    "version": "2026.11-cement-netto",
+    "status": "legacy_metadata",
+    "published_at": "2026-11-24",
+    "operator": "Multicert Sp. z o.o. / EPD Polska",
+    "methodology_basis": [
+      "EN 15804+A2",
+      "ISO 14040",
+      "ISO 14044",
+      "ISO 14025",
+      "CPR 2024/3110 — historyczne odniesienie"
+    ],
+    "use_rule": "Dobór danych wymaga oceny rodzaju wskaźnika, granicy systemu, reprezentatywności i zasad właściwego programu EPD. Sam wpis w katalogu nie rozstrzyga zastosowania.",
+    "default_value_rule": "Wartość referencyjną można rozważyć przy luce danych po uzasadnieniu jej doboru. Katalog nie ustanawia obowiązku użycia poLCA ani zakazu innych właściwych źródeł.",
+    "producer_data_rule": "Dane kluczowe dla wyniku, w szczególności lepiszcze, cement, energia, paliwa, główne surowce i transport, mają pochodzić od producenta, dostawcy, EPD albo zweryfikowanych dokumentów klienta, jeżeli są dostępne.",
+    "ready_dataset_rule": "Plik zachowano dla odczytu starszego schematu. Bieżące opisy, metryki i statusy są w current_catalog_url; zastosowanie w EPD wymaga oceny konkretnego przypadku.",
+    "dpp_readiness": {
+      "status": "not_implemented",
+      "format": "JSON",
+      "export_formats": [
+        "JSON"
+      ],
+      "note": "Własny schemat JSON; brak zwalidowanego eksportu ILCD+EPD i wdrożonego paszportu cyfrowego.",
+      "documentation_url": "/o-polca/gotowosc-dpp.html"
+    },
+    "methodology_basis_status": "references_not_conformity_assessment"
+  },
+  "dataset": {
+    "code": "POLCA-FIRE-DAMPER-EU-MEDIAN-2026",
+    "name": "Klapy przeciwpożarowe — mediana EPD producentów europejskich (dane zastępcze)",
+    "category": "materiał",
+    "module_default": "A1-A3",
+    "unit": "kg",
+    "gwp_total_kg_co2e": 3.96,
+    "year": 2026,
+    "publication_year": 2026,
+    "last_reviewed_at": "2026-12-06",
+    "next_review_due": "2027-12-06",
+    "review_cycle": "annual",
+    "geography": "EU",
+    "technology": "Obudowy z blachy stalowej ocynkowanej, przegrody z płyt ogniochronnych, napędy i wyzwalacze. Klapy przeciwpożarowe według EN 15650.",
+    "data_quality": "verified_sector_epd_reference",
+    "status": "published_sector_dataset",
+    "source_name": "Mediana sześciu EPD: TROX, Bevent Rasch (dwie), Swegon (Klimaoprema), Ekovent, Koolair",
+    "source_url": "https://epd-global.com/getfile.php/1350669-1704208407/EPDer/Byggevarer/NEPD-5678-4958_FKR-EU.pdf#page=8",
+    "scope": "Mediana wyników A1–A3 z sześciu deklaracji środowiskowych klap przeciwpożarowych pięciu producentów z zakładów w Niemczech, Szwecji, Chorwacji i Hiszpanii. Wyniki wynoszą od 2,42 do 5,10 kg CO₂e/kg. Moduł D nie jest uwzględniony. W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy klap.",
+    "methodology_note": "W dniu opracowania nie były dostępne deklaracje środowiskowe klap przeciwpożarowych z zakładów w Polsce. Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze sześciu deklaracji. Wyniki deklarowane na sztukę przeliczono na 1 kg na podstawie masy podanej w deklaracji.",
+    "limitations": "Wartość wyznaczono na podstawie deklaracji zakładów spoza Polski; przy energii elektrycznej z polskiej sieci wynik modułu A3 może być wyższy. Wynik zależy od udziału napędu w masie klapy. Wartość nie dotyczy czujek, tryskaczy, hydrantów ani kurtyn dymowych.",
+    "preferred_replacement": "W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy klap.",
+    "publication_status": "published_sector_dataset",
+    "review_required": false,
+    "use_allowed_for": [
+      "screening",
+      "internal_report",
+      "epd_preparation"
+    ],
+    "source_trace": [
+      {
+        "name": "NEPD-5678-4958",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "TROX, Isselburg (Niemcy)",
+        "product": "klapa FKR-EU, 10,53 kg/szt.; 42,9 kg CO₂e/szt.",
+        "source_valid_until": "2029-01-02",
+        "gwp_total_kg_co2e": 4.07,
+        "url": "https://epd-global.com/getfile.php/1350669-1704208407/EPDer/Byggevarer/NEPD-5678-4958_FKR-EU.pdf#page=8"
+      },
+      {
+        "name": "S-P-09032",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Bevent Rasch, Motala (Szwecja)",
+        "product": "klapa BSKC6-125 z napędem, 3,3 kg/szt.; 12,9 kg CO₂e/szt.",
+        "source_valid_until": "2028-05-16",
+        "gwp_total_kg_co2e": 3.91,
+        "url": "https://api.environdec.com/api/v1/EPDLibrary/Files/ddb9ea88-776e-4e5d-8747-08db523a4d9e/Data#page=8"
+      },
+      {
+        "name": "S-P-11211",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Bevent Rasch, Motala (Szwecja)",
+        "product": "klapa OPTIMUS 60 z napędem",
+        "source_valid_until": "2028-12-18",
+        "gwp_total_kg_co2e": 4.0,
+        "url": "https://api.environdec.com/api/v1/EPDLibrary/Files/bfcd1b0e-e6fb-4ce6-f757-08dbfcbc4c1b/Data#page=10"
+      },
+      {
+        "name": "HUB-0210",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Klimaoprema (Swegon), Nova Gradiška (Chorwacja)",
+        "product": "klapa ThermShield FD z napędem, 4,98 kg/szt.; 25,4 kg CO₂e/szt.",
+        "source_valid_until": "2027-12-16",
+        "gwp_total_kg_co2e": 5.1,
+        "url": "https://www.swegon.com/globalassets/digizuite/10568-en-thermshieldfd_epd_en.pdf#page=8"
+      },
+      {
+        "name": "HUB-3103",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Ekovent, Vellinge (Szwecja)",
+        "product": "klapa EKO-RBG1 z napędem",
+        "source_valid_until": "2030-04-02",
+        "gwp_total_kg_co2e": 2.67,
+        "url": "https://stlpimeuscprod.z1.web.core.windows.net/assets/YjM1ZWUyM2EtN2VkMi00NzFlLTkzMzktMWQ1YjQ0NWFhY2Y0/5250591948780872732/EPD_Ekovent_EKO_RBG1_Hub_3103.pdf#page=9"
+      },
+      {
+        "name": "EPD-IES-0025145",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "Koolair (Safeair), Hiszpania",
+        "product": "klapa BDK-60 bez napędu",
+        "source_valid_until": "2030-07-25",
+        "gwp_total_kg_co2e": 2.42,
+        "url": "https://api.environdec.com/api/v1/EPDLibrary/Files/c5be80ba-5952-4253-b2c7-08ddcb529281/Data#page=10"
+      },
+      {
+        "name": "ITB-EPD nr 617/2024",
+        "type": "manufacturer_epd",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Kurtyny dymowe, inny wyrób.",
+        "manufacturer": "NGR Technologie, Grodzisk Wielkopolski",
+        "product": "kurtyny dymowe według EN 12101-1",
+        "source_valid_until": "2029-03-28",
+        "gwp_total_kg_co2e": 1.45,
+        "url": "https://www.itb.pl/wp-content/uploads/2024/04/ITB-EPD_617_NGR-Technologie-Sp.-z-o.o.-Smoke-curtains.pdf#page=7"
+      },
+      {
+        "name": "ITB-EPD nr 687/2024",
+        "type": "manufacturer_epd",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Hydranty, inny wyrób.",
+        "manufacturer": "Fabryka Armatur JAFAR, Skołyszyn i Przysieki",
+        "product": "hydranty nadziemne i podziemne (grupa 8000)",
+        "source_valid_until": "2029-11-14",
+        "gwp_total_kg_co2e": 3.05,
+        "url": "https://www.itb.pl/wp-content/uploads/2025/03/ITB-EPD_687_Fabryka-Armatur-JAFAR-S.A.-Water-supply-sewage-industrial-gas-and-fire-protection-fittings.pdf#page=20"
+      }
+    ],
+    "methodology_url": "/wyroby/10.html",
+    "evidence_level": "sector_proxy",
+    "selection_mode": "context_specific_assessment",
+    "product_groups": [
+      "ogolne-epd"
+    ],
+    "material_role": "ochrona przeciwpożarowa, klapa przeciwpożarowa",
+    "record_use_status": "reference_requires_assessment",
+    "epd_use_status": "requires_context_specific_assessment",
+    "data_level": "aggregated_indicators_and_parameters"
+  },
+  "metadata_revision": "2026-11-23",
+  "current_catalog_url": "/data/portal-catalog.json"
+}

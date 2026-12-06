@@ -5392,7 +5392,7 @@
       "review_cycle": "annual",
       "geography": "EU",
       "technology": "Tłoczenie i zgrzewanie płyt ze stali niskowęglowej, montaż konwektorów, malowanie proszkowe.",
-      "data_quality": "manufacturer_epd_reference",
+      "data_quality": "verified_sector_epd_reference",
       "status": "published_sector_dataset",
       "source_name": "Mediana czterech EPD: Purmo (Rybnik), Kermi, Stelrad, Altech",
       "source_url": "https://cdn.byggtjeneste.no/nobb/76997c2a-95a2-4093-9d01-4b7cee41cb61#page=8",
@@ -5466,6 +5466,364 @@
         "ogolne-epd"
       ],
       "material_role": "ogrzewanie, grzejnik stalowy",
+      "record_use_status": "reference_requires_assessment",
+      "epd_use_status": "requires_context_specific_assessment",
+      "data_level": "aggregated_indicators_and_parameters"
+    },
+    {
+      "code": "POLCA-FIRE-DAMPER-EU-MEDIAN-2026",
+      "name": "Klapy przeciwpożarowe — mediana EPD producentów europejskich (dane zastępcze)",
+      "category": "materiał",
+      "module_default": "A1-A3",
+      "unit": "kg",
+      "gwp_total_kg_co2e": 3.96,
+      "year": 2026,
+      "publication_year": 2026,
+      "last_reviewed_at": "2026-12-06",
+      "next_review_due": "2027-12-06",
+      "review_cycle": "annual",
+      "geography": "EU",
+      "technology": "Obudowy z blachy stalowej ocynkowanej, przegrody z płyt ogniochronnych, napędy i wyzwalacze. Klapy przeciwpożarowe według EN 15650.",
+      "data_quality": "verified_sector_epd_reference",
+      "status": "published_sector_dataset",
+      "source_name": "Mediana sześciu EPD: TROX, Bevent Rasch (dwie), Swegon (Klimaoprema), Ekovent, Koolair",
+      "source_url": "https://epd-global.com/getfile.php/1350669-1704208407/EPDer/Byggevarer/NEPD-5678-4958_FKR-EU.pdf#page=8",
+      "scope": "Mediana wyników A1–A3 z sześciu deklaracji środowiskowych klap przeciwpożarowych pięciu producentów z zakładów w Niemczech, Szwecji, Chorwacji i Hiszpanii. Wyniki wynoszą od 2,42 do 5,10 kg CO₂e/kg. Moduł D nie jest uwzględniony. W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy klap.",
+      "methodology_note": "W dniu opracowania nie były dostępne deklaracje środowiskowe klap przeciwpożarowych z zakładów w Polsce. Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze sześciu deklaracji. Wyniki deklarowane na sztukę przeliczono na 1 kg na podstawie masy podanej w deklaracji.",
+      "limitations": "Wartość wyznaczono na podstawie deklaracji zakładów spoza Polski; przy energii elektrycznej z polskiej sieci wynik modułu A3 może być wyższy. Wynik zależy od udziału napędu w masie klapy. Wartość nie dotyczy czujek, tryskaczy, hydrantów ani kurtyn dymowych.",
+      "preferred_replacement": "W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy klap.",
+      "publication_status": "published_sector_dataset",
+      "review_required": false,
+      "use_allowed_for": [
+        "screening",
+        "internal_report",
+        "epd_preparation"
+      ],
+      "source_trace": [
+        {
+          "name": "NEPD-5678-4958",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "TROX, Isselburg (Niemcy)",
+          "product": "klapa FKR-EU, 10,53 kg/szt.; 42,9 kg CO₂e/szt.",
+          "source_valid_until": "2029-01-02",
+          "gwp_total_kg_co2e": 4.07,
+          "url": "https://epd-global.com/getfile.php/1350669-1704208407/EPDer/Byggevarer/NEPD-5678-4958_FKR-EU.pdf#page=8"
+        },
+        {
+          "name": "S-P-09032",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Bevent Rasch, Motala (Szwecja)",
+          "product": "klapa BSKC6-125 z napędem, 3,3 kg/szt.; 12,9 kg CO₂e/szt.",
+          "source_valid_until": "2028-05-16",
+          "gwp_total_kg_co2e": 3.91,
+          "url": "https://api.environdec.com/api/v1/EPDLibrary/Files/ddb9ea88-776e-4e5d-8747-08db523a4d9e/Data#page=8"
+        },
+        {
+          "name": "S-P-11211",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Bevent Rasch, Motala (Szwecja)",
+          "product": "klapa OPTIMUS 60 z napędem",
+          "source_valid_until": "2028-12-18",
+          "gwp_total_kg_co2e": 4.0,
+          "url": "https://api.environdec.com/api/v1/EPDLibrary/Files/bfcd1b0e-e6fb-4ce6-f757-08dbfcbc4c1b/Data#page=10"
+        },
+        {
+          "name": "HUB-0210",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Klimaoprema (Swegon), Nova Gradiška (Chorwacja)",
+          "product": "klapa ThermShield FD z napędem, 4,98 kg/szt.; 25,4 kg CO₂e/szt.",
+          "source_valid_until": "2027-12-16",
+          "gwp_total_kg_co2e": 5.1,
+          "url": "https://www.swegon.com/globalassets/digizuite/10568-en-thermshieldfd_epd_en.pdf#page=8"
+        },
+        {
+          "name": "HUB-3103",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Ekovent, Vellinge (Szwecja)",
+          "product": "klapa EKO-RBG1 z napędem",
+          "source_valid_until": "2030-04-02",
+          "gwp_total_kg_co2e": 2.67,
+          "url": "https://stlpimeuscprod.z1.web.core.windows.net/assets/YjM1ZWUyM2EtN2VkMi00NzFlLTkzMzktMWQ1YjQ0NWFhY2Y0/5250591948780872732/EPD_Ekovent_EKO_RBG1_Hub_3103.pdf#page=9"
+        },
+        {
+          "name": "EPD-IES-0025145",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Koolair (Safeair), Hiszpania",
+          "product": "klapa BDK-60 bez napędu",
+          "source_valid_until": "2030-07-25",
+          "gwp_total_kg_co2e": 2.42,
+          "url": "https://api.environdec.com/api/v1/EPDLibrary/Files/c5be80ba-5952-4253-b2c7-08ddcb529281/Data#page=10"
+        },
+        {
+          "name": "ITB-EPD nr 617/2024",
+          "type": "manufacturer_epd",
+          "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Kurtyny dymowe, inny wyrób.",
+          "manufacturer": "NGR Technologie, Grodzisk Wielkopolski",
+          "product": "kurtyny dymowe według EN 12101-1",
+          "source_valid_until": "2029-03-28",
+          "gwp_total_kg_co2e": 1.45,
+          "url": "https://www.itb.pl/wp-content/uploads/2024/04/ITB-EPD_617_NGR-Technologie-Sp.-z-o.o.-Smoke-curtains.pdf#page=7"
+        },
+        {
+          "name": "ITB-EPD nr 687/2024",
+          "type": "manufacturer_epd",
+          "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Hydranty, inny wyrób.",
+          "manufacturer": "Fabryka Armatur JAFAR, Skołyszyn i Przysieki",
+          "product": "hydranty nadziemne i podziemne (grupa 8000)",
+          "source_valid_until": "2029-11-14",
+          "gwp_total_kg_co2e": 3.05,
+          "url": "https://www.itb.pl/wp-content/uploads/2025/03/ITB-EPD_687_Fabryka-Armatur-JAFAR-S.A.-Water-supply-sewage-industrial-gas-and-fire-protection-fittings.pdf#page=20"
+        }
+      ],
+      "methodology_url": "/wyroby/10.html",
+      "evidence_level": "sector_proxy",
+      "selection_mode": "context_specific_assessment",
+      "product_groups": [
+        "ogolne-epd"
+      ],
+      "material_role": "ochrona przeciwpożarowa, klapa przeciwpożarowa",
+      "record_use_status": "reference_requires_assessment",
+      "epd_use_status": "requires_context_specific_assessment",
+      "data_level": "aggregated_indicators_and_parameters"
+    },
+    {
+      "code": "POLCA-CU-PVC-CABLE-PL-MEDIAN-2026",
+      "name": "Kable z żyłami miedzianymi w izolacji PVC — mediana EPD zakładu w Polsce",
+      "category": "materiał",
+      "module_default": "A1-A3",
+      "unit": "kg",
+      "gwp_total_kg_co2e": 5.9,
+      "year": 2026,
+      "publication_year": 2026,
+      "last_reviewed_at": "2026-12-06",
+      "next_review_due": "2027-12-06",
+      "review_cycle": "annual",
+      "geography": "PL",
+      "technology": "Ciągnienie drutu miedzianego, wytłaczanie izolacji i powłoki z PVC. Kable i przewody o napięciu znamionowym do 0,6/1 kV.",
+      "data_quality": "manufacturer_epd_reference",
+      "status": "published_sector_dataset",
+      "source_name": "Mediana trzech EPD NKT (Warszowice)",
+      "source_url": "https://www.epd-global.com/getfile.php/13270251-1787437445/EPDer/Byggevarer/Elektronisk/NEPD-5083-4420_YKY-zo--0-6-1-kV-5x10.pdf#page=6",
+      "scope": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych kabli 5×10 mm² z żyłami miedzianymi w izolacji i powłoce z PVC z zakładu NKT w Warszowicach. W przeliczeniu na 1 kg kabla wyniki wynoszą od 5,70 do 6,03 kg CO₂e/kg, a na 1 kg miedzi od 10,0 do 10,3 kg CO₂e/kg. Moduł D nie jest uwzględniony. W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy kabli.",
+      "methodology_note": "Deklaracje podają wynik na 1 m kabla. Wynik przeliczono na 1 kg na podstawie masy kabla podanej w deklaracji (0,70–0,74 kg/m). Dla kabla 5×10 mm² wynik na 1 m wynosi 4,22–4,31 kg CO₂e/m.",
+      "limitations": "Deklaracje pochodzą od jednego producenta. Wynik zależy głównie od udziału i pochodzenia miedzi. Nowsze deklaracje NKT z 2026 r., w których przyjęto miedź według deklaracji dostawcy walcówki, dają 2,0–2,4 kg CO₂e na 1 kg kabla. Wartość nie dotyczy kabli z żyłami aluminiowymi ani kabli światłowodowych.",
+      "preferred_replacement": "W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy kabli.",
+      "publication_status": "published_sector_dataset",
+      "review_required": false,
+      "use_allowed_for": [
+        "screening",
+        "internal_report",
+        "epd_preparation"
+      ],
+      "source_trace": [
+        {
+          "name": "NEPD-5083-4420",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "NKT, Warszowice",
+          "product": "YKY(zo) 0,6/1 kV 5×10, 0,73 kg/m; 4,31 kg CO₂e/m",
+          "source_valid_until": "2028-09-29",
+          "gwp_total_kg_co2e": 5.9,
+          "url": "https://www.epd-global.com/getfile.php/13270251-1787437445/EPDer/Byggevarer/Elektronisk/NEPD-5083-4420_YKY-zo--0-6-1-kV-5x10.pdf#page=6"
+        },
+        {
+          "name": "NEPD-6164-5430",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "NKT, Warszowice",
+          "product": "YDY(zo) 450/750 V 5×10, 0,74 kg/m; 4,22 kg CO₂e/m",
+          "source_valid_until": "2029-02-28",
+          "gwp_total_kg_co2e": 5.7,
+          "url": "https://www.epd-global.com/getfile.php/13272651-1787480285/EPDer/Byggevarer/Elektronisk/NEPD-6164-5430_YDY-zo--450-750-5x10.pdf#page=8"
+        },
+        {
+          "name": "NEPD-6165-5429",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "NKT, Warszowice",
+          "product": "YDYpżo 450/750 V 5×10, 0,70 kg/m; 4,22 kg CO₂e/m",
+          "source_valid_until": "2029-02-28",
+          "gwp_total_kg_co2e": 6.03,
+          "url": "https://www.epd-global.com/getfile.php/13272654-1787480292/EPDer/Byggevarer/Elektronisk/NEPD-6165-5429_NKT-instal-YDYpzo-450-750-5x10_1.pdf#page=7"
+        },
+        {
+          "name": "NEPD-17460-21847",
+          "type": "manufacturer_epd",
+          "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Miedź według deklaracji dostawcy walcówki.",
+          "manufacturer": "NKT, Warszowice",
+          "product": "kabel bezhalogenowy 3G2,5",
+          "source_valid_until": "2031-08-25",
+          "gwp_total_kg_co2e": 2.03,
+          "url": "https://www.epd-global.com/getfile.php/13280615-1787662428/EPDer/Byggevarer/Elektronisk/NEPD-17460-21847_HXJ-NOIKLX-Xtra-NHXMH-J-3G2-5.pdf#page=7"
+        }
+      ],
+      "methodology_url": "/wyroby/31.html",
+      "evidence_level": "sector_proxy",
+      "selection_mode": "context_specific_assessment",
+      "product_groups": [
+        "ogolne-epd"
+      ],
+      "material_role": "kable, miedź, PVC",
+      "record_use_status": "reference_requires_assessment",
+      "epd_use_status": "requires_context_specific_assessment",
+      "data_level": "aggregated_indicators_and_parameters"
+    },
+    {
+      "code": "POLCA-STEEL-FASTENER-PL-MEDIAN-2026",
+      "name": "Łączniki ze stali węglowej (wkręty, kotwy) — mediana EPD zakładów w Polsce",
+      "category": "materiał",
+      "module_default": "A1-A3",
+      "unit": "kg",
+      "gwp_total_kg_co2e": 2.43,
+      "year": 2026,
+      "publication_year": 2026,
+      "last_reviewed_at": "2026-12-06",
+      "next_review_due": "2027-12-06",
+      "review_cycle": "annual",
+      "geography": "PL",
+      "technology": "Walcowanie lub tłoczenie na zimno drutu ze stali węglowej, obróbka cieplna, powłoki cynkowe.",
+      "data_quality": "manufacturer_epd_reference",
+      "status": "published_sector_dataset",
+      "source_name": "Mediana trzech EPD: Wkręt-met, Rawlplug (Łańcut)",
+      "source_url": "https://www.itb.pl/wp-content/uploads/2026/05/ITB-EPD_918_Wkret-met-Sp.-z-o.o.-Timber-screws.pdf#page=7",
+      "scope": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych łączników mechanicznych ze stali węglowej z zakładów w Polsce: wkrętów do drewna, kotew rozporowych i wkrętów do betonu. Wyniki wynoszą od 2,39 do 2,74 kg CO₂e/kg. Moduł D nie jest uwzględniony. W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy łączników.",
+      "methodology_note": "Wartość jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji. Wszystkie deklaracje podają wynik na 1 kg. Dla deklaracji Łukasiewicz-ICiMB wynik obliczono jako sumę wyników modułów A1, A2 i A3.",
+      "limitations": "Deklaracje pochodzą od dwóch producentów. Wartość nie dotyczy łączników ze stali nierdzewnej, łączników z tworzywem ani kotew chemicznych; ich wyniki są wyższe (3,0–5,4 kg CO₂e/kg). Deklaracji ITB 661/2024 (zestawy śrub HV) i ITB 651/2024 (gwoździe) nie uwzględniono, ponieważ wynik GWP-total różni się w nich od sumy GWP-fossil, GWP-biogenic i GWP-luluc o ponad 2,5%.",
+      "preferred_replacement": "W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy łączników.",
+      "publication_status": "published_sector_dataset",
+      "review_required": false,
+      "use_allowed_for": [
+        "screening",
+        "internal_report",
+        "epd_preparation"
+      ],
+      "source_trace": [
+        {
+          "name": "ITB-EPD nr 918/2026",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Wkręt-met, Kuźnica Kiedrzyńska i Wanaty",
+          "product": "wkręty do drewna",
+          "source_valid_until": "2031-02-27",
+          "gwp_total_kg_co2e": 2.43,
+          "url": "https://www.itb.pl/wp-content/uploads/2026/05/ITB-EPD_918_Wkret-met-Sp.-z-o.o.-Timber-screws.pdf#page=7"
+        },
+        {
+          "name": "01-10/2025 (Łukasiewicz-ICiMB)",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Rawlplug, Łańcut",
+          "product": "kotwa mechaniczna R-HPTIII-ZP",
+          "source_valid_until": "2030-10-01",
+          "gwp_total_kg_co2e": 2.74,
+          "url": "https://lukasiewicz.gov.pl/wp-content/uploads/sites/46/2026/07/EPD_01-10-2025_Rawlplug-S.A._Mechanical-anchor-R-HPTIII-ZP_01.10.2025.pdf#page=12"
+        },
+        {
+          "name": "06-11/2025 (Łukasiewicz-ICiMB)",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Rawlplug, Łańcut",
+          "product": "wkręt do betonu R-HLX",
+          "source_valid_until": "2030-11-27",
+          "gwp_total_kg_co2e": 2.39,
+          "url": "https://lukasiewicz.gov.pl/wp-content/uploads/sites/46/2026/07/EPD_06-11-2025_Rawlplug-S.A._Concrete-screw-anchor-R-HLX_27.11.2025.pdf#page=12"
+        },
+        {
+          "name": "ITB-EPD nr 922/2026",
+          "type": "manufacturer_epd",
+          "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Kotwy ze stali węglowej, nierdzewnej i mosiądzu.",
+          "manufacturer": "Wkręt-met, Kuźnica Kiedrzyńska i Wanaty",
+          "product": "kotwy średnionośne i łączniki rozporowe",
+          "source_valid_until": "2031-02-27",
+          "gwp_total_kg_co2e": 3.08,
+          "url": "https://www.itb.pl/wp-content/uploads/2026/05/ITB-EPD_922_Wkret-met-Sp.-z-o.o.-Medium-load-anchors-and-expansion-fasteners.pdf#page=7"
+        }
+      ],
+      "methodology_url": "/wyroby/33.html",
+      "evidence_level": "sector_proxy",
+      "selection_mode": "context_specific_assessment",
+      "product_groups": [
+        "ogolne-epd"
+      ],
+      "material_role": "łączniki, stal węglowa",
+      "record_use_status": "reference_requires_assessment",
+      "epd_use_status": "requires_context_specific_assessment",
+      "data_level": "aggregated_indicators_and_parameters"
+    },
+    {
+      "code": "POLCA-STEEL-LADDER-EU-MEDIAN-2026",
+      "name": "Stalowe drabiny mocowane na stałe — mediana EPD producentów europejskich (dane zastępcze)",
+      "category": "materiał",
+      "module_default": "A1-A3",
+      "unit": "kg",
+      "gwp_total_kg_co2e": 2.89,
+      "year": 2026,
+      "publication_year": 2026,
+      "last_reviewed_at": "2026-12-06",
+      "next_review_due": "2027-12-06",
+      "review_cycle": "annual",
+      "geography": "EU",
+      "technology": "Gięcie i spawanie profili stalowych, cynkowanie ogniowe lub powłoka cynkowo-magnezowa, malowanie proszkowe. Drabiny ścienne i dachowe według EN 12951.",
+      "data_quality": "verified_sector_epd_reference",
+      "status": "published_sector_dataset",
+      "source_name": "Mediana trzech EPD: Eltel Networks, Piristeel, CW Lundberg",
+      "source_url": "https://manage.epdhub.com/declarations/file/download/epdSigned/lang/1181/en#page=9",
+      "scope": "Mediana wyników A1–A3 z trzech deklaracji środowiskowych stalowych drabin i wyrobów bezpieczeństwa dachowego trzech producentów z zakładów w Finlandii i Szwecji. Wyniki wynoszą od 2,66 do 4,16 kg CO₂e/kg. Moduł D nie jest uwzględniony. W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy drabin.",
+      "methodology_note": "W dniu opracowania nie były dostępne deklaracje środowiskowe drabin mocowanych na stałe z zakładów w Polsce. Przyjęto jedną deklarację na producenta. Wynik deklaracji Eltel, podany na sztukę, przeliczono na 1 kg na podstawie średniej masy 21,1 kg.",
+      "limitations": "Dane zastępcze spoza Polski. Tylko deklaracja Eltel dotyczy wyłącznie drabin; deklaracje Piristeel i CW Lundberg podają średni wynik grupy wyrobów bezpieczeństwa dachowego o zbliżonym składzie, w tym drabin, ław kominiarskich i płotków przeciwśniegowych. Wartość nie dotyczy drabin aluminiowych ani schodów strychowych.",
+      "preferred_replacement": "W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy drabin.",
+      "publication_status": "published_sector_dataset",
+      "review_required": false,
+      "use_allowed_for": [
+        "screening",
+        "internal_report",
+        "epd_preparation"
+      ],
+      "source_trace": [
+        {
+          "name": "EPD-IES-0010196",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Eltel Networks, Salo (Finlandia)",
+          "product": "stalowe drabiny bezpieczeństwa ocynkowane, średnio 21,1 kg/szt.; 56,2 kg CO₂e/szt.",
+          "source_valid_until": "2028-12-13",
+          "gwp_total_kg_co2e": 2.66,
+          "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/a7d2695b-3a02-4241-7b47-08db9241f6b6/Documents#page=12"
+        },
+        {
+          "name": "HUB-1043",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Piristeel, Kauhava (Finlandia)",
+          "product": "drabiny ścienne i dachowe, ławy kominiarskie, płotki przeciwśniegowe",
+          "source_valid_until": "2029-01-23",
+          "gwp_total_kg_co2e": 2.89,
+          "url": "https://manage.epdhub.com/declarations/file/download/epdSigned/lang/1181/en#page=9"
+        },
+        {
+          "name": "EPD-IES-0013650",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "CW Lundberg, Mora (Szwecja)",
+          "product": "systemy bezpieczeństwa dachowego, w tym drabiny dachowe i fasadowe",
+          "source_valid_until": "2029-06-18",
+          "gwp_total_kg_co2e": 4.16,
+          "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/f146f6d7-8cf2-4ca7-230a-08dc685f6882/Documents#page=8"
+        }
+      ],
+      "methodology_url": "/wyroby/36.html",
+      "evidence_level": "sector_proxy",
+      "selection_mode": "context_specific_assessment",
+      "product_groups": [
+        "ogolne-epd"
+      ],
+      "material_role": "drabiny, stal ocynkowana",
       "record_use_status": "reference_requires_assessment",
       "epd_use_status": "requires_context_specific_assessment",
       "data_level": "aggregated_indicators_and_parameters"
