@@ -1,0 +1,125 @@
+{
+  "registry": {
+    "id": "POLCA-REF-MMA-2026-MVP",
+    "name": "poLCA — katalog źródłowy wskaźników i parametrów modeli",
+    "version": "2026.11-cement-netto",
+    "status": "legacy_metadata",
+    "published_at": "2026-11-24",
+    "operator": "Multicert Sp. z o.o. / EPD Polska",
+    "methodology_basis": [
+      "EN 15804+A2",
+      "ISO 14040",
+      "ISO 14044",
+      "ISO 14025",
+      "CPR 2024/3110 — historyczne odniesienie"
+    ],
+    "use_rule": "Dobór danych wymaga oceny rodzaju wskaźnika, granicy systemu, reprezentatywności i zasad właściwego programu EPD. Sam wpis w katalogu nie rozstrzyga zastosowania.",
+    "default_value_rule": "Wartość referencyjną można rozważyć przy luce danych po uzasadnieniu jej doboru. Katalog nie ustanawia obowiązku użycia poLCA ani zakazu innych właściwych źródeł.",
+    "producer_data_rule": "Dane kluczowe dla wyniku, w szczególności lepiszcze, cement, energia, paliwa, główne surowce i transport, mają pochodzić od producenta, dostawcy, EPD albo zweryfikowanych dokumentów klienta, jeżeli są dostępne.",
+    "ready_dataset_rule": "Plik zachowano dla odczytu starszego schematu. Bieżące opisy, metryki i statusy są w current_catalog_url; zastosowanie w EPD wymaga oceny konkretnego przypadku.",
+    "dpp_readiness": {
+      "status": "not_implemented",
+      "format": "JSON",
+      "export_formats": [
+        "JSON"
+      ],
+      "note": "Własny schemat JSON; brak zwalidowanego eksportu ILCD+EPD i wdrożonego paszportu cyfrowego.",
+      "documentation_url": "/o-polca/gotowosc-dpp.html"
+    },
+    "methodology_basis_status": "references_not_conformity_assessment"
+  },
+  "dataset": {
+    "code": "POLCA-MINERAL-WOOL-DE-SECTOR-2026",
+    "name": "Wełna mineralna — deklaracja branżowa FMI (dane zastępcze)",
+    "category": "materiał",
+    "module_default": "A1-A3",
+    "unit": "kg",
+    "gwp_total_kg_co2e": 1.21,
+    "year": 2026,
+    "publication_year": 2026,
+    "last_reviewed_at": "2026-12-06",
+    "next_review_due": "2027-12-06",
+    "review_cycle": "annual",
+    "geography": "DE",
+    "technology": "Topienie surowców mineralnych, rozwłóknianie, nanoszenie spoiwa i utwardzanie; wyroby o gęstości 60–120 kg/m³.",
+    "data_quality": "verified_sector_epd_reference",
+    "status": "published_sector_dataset",
+    "source_name": "FMI, EPD-FMI-20210017-IBG1-EN (IBU)",
+    "source_url": "https://cdn.byggtjeneste.no/nobb/3ed6bfc9-bc58-4c1a-96bf-33dbf1e3b086#page=9",
+    "scope": "Wynik A1–A3 deklaracji branżowej FMI dla wełny mineralnej o średniej gęstości wynosi 121 kg CO₂e/m³ przy gęstości 100 kg/m³, czyli 1,21 kg CO₂e/kg. Deklaracje zakładów w Polsce podają po przeliczeniu wyniki od 0,51 do 1,73 kg CO₂e/kg. Wynik na 1 m³ zależy głównie od gęstości wyrobu. Moduł D nie jest uwzględniony.",
+    "methodology_note": "Wynik na 1 m³ podzielono przez deklarowaną gęstość. Wyniki deklaracji polskich zakładów przeliczono w ten sam sposób: wynik na 1 m² podzielono przez masę 1 m² podaną w deklaracji, a wynik na 1 m³ przez gęstość.",
+    "limitations": "Dane zastępcze z zakładów w Niemczech. Wyniki polskich deklaracji w przeliczeniu na 1 kg różnią się ponad trzykrotnie; zależą od rodzaju wełny, technologii topienia i źródła energii elektrycznej. W deklaracji Holcim tabela wyników nie podaje sumy A1–A3; wartość obliczono jako sumę modułów A1, A2 i A3.",
+    "preferred_replacement": "W deklaracji wyrobu należy stosować wskaźnik z deklaracji producenta wełny o właściwej gęstości.",
+    "publication_status": "published_sector_dataset",
+    "review_required": false,
+    "use_allowed_for": [
+      "screening",
+      "internal_report",
+      "epd_preparation"
+    ],
+    "source_trace": [
+      {
+        "name": "EPD-FMI-20210017-IBG1-EN (IBU)",
+        "type": "sector_epd",
+        "role": "Wartość przyjęta jako dane zastępcze.",
+        "manufacturer": "FMI (deklaracja branżowa, zakłady w Niemczech)",
+        "product": "wełna mineralna, 100 kg/m³",
+        "source_valid_until": "2028-06-28",
+        "gwp_total_kg_co2e": 1.21,
+        "url": "https://cdn.byggtjeneste.no/nobb/3ed6bfc9-bc58-4c1a-96bf-33dbf1e3b086#page=9"
+      },
+      {
+        "name": "NEPD-4338-3565-EN (EPD-Norge)",
+        "type": "manufacturer_epd",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości.",
+        "manufacturer": "Paroc, Trzemeszno",
+        "product": "wełna skalna PAROC UNM 37, 43 kg/m³",
+        "source_valid_until": "2028-04-05",
+        "gwp_total_kg_co2e": 1.0,
+        "url": "https://www.paroc.com/en/documents/uploads/epd-pl-1#page=9"
+      },
+      {
+        "name": "EPD-IES-0002844 (EPD International)",
+        "type": "manufacturer_epd",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości.",
+        "manufacturer": "URSA Polska, Dąbrowa Górnicza",
+        "product": "wełna szklana URSA GOLD 35, 19 kg/m³",
+        "source_valid_until": "2030-02-23",
+        "gwp_total_kg_co2e": 0.51,
+        "url": "https://www.environdec.com/library/epd2844"
+      },
+      {
+        "name": "EPD-IES-0027094:001 (EPD International)",
+        "type": "manufacturer_epd",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości.",
+        "manufacturer": "Saint-Gobain ISOVER, Gliwice",
+        "product": "wełna szklana Unirol Plus, 16,5 kg/m³",
+        "source_valid_until": "2031-05-05",
+        "gwp_total_kg_co2e": 1.73,
+        "url": "https://www.isover.cz/dokumenty/environmentalni-prohlaseni/epd-isover-unirol-plus-en.pdf#page=16"
+      },
+      {
+        "name": "Łukasiewicz-ICiMB nr 04-12/2023/1",
+        "type": "manufacturer_epd",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Wynik obliczono jako sumę modułów A1, A2 i A3.",
+        "manufacturer": "Holcim Polska, Wykroty",
+        "product": "wełna skalna, średnio 115 kg/m³",
+        "source_valid_until": "2028-12-13",
+        "gwp_total_kg_co2e": 1.52,
+        "url": "https://lukasiewicz.gov.pl/wp-content/uploads/sites/46/2026/07/EPD_04-12-2023-1_Holcim-Polska-S.A._Holcim-stone-wool_13.12.2023.pdf#page=15"
+      }
+    ],
+    "methodology_url": "/wyroby/04.html",
+    "evidence_level": "sector_proxy",
+    "selection_mode": "context_specific_assessment",
+    "product_groups": [
+      "ogolne-epd"
+    ],
+    "material_role": "izolacja cieplna z wełny mineralnej",
+    "record_use_status": "reference_requires_assessment",
+    "epd_use_status": "requires_context_specific_assessment",
+    "data_level": "aggregated_indicators_and_parameters"
+  },
+  "metadata_revision": "2026-11-23",
+  "current_catalog_url": "/data/portal-catalog.json"
+}

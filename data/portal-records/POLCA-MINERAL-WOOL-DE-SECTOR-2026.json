@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "catalog_version": "2026-12-06.1",
+  "record": {
+    "id": "POLCA-MINERAL-WOOL-DE-SECTOR-2026",
+    "title": "Wełna mineralna — deklaracja branżowa FMI (dane zastępcze)",
+    "kind": "dataset",
+    "category_id": "materialy",
+    "category_label": "Materiały",
+    "year": 2026,
+    "year_type": "publication",
+    "status_id": "reference",
+    "status_label": "Wartość referencyjna",
+    "description": "Wynik A1–A3 deklaracji branżowej FMI dla wełny mineralnej o gęstości 100 kg/m³, przeliczony na 1 kg. Deklaracje zakładów w Polsce podają po przeliczeniu wyniki od 0,51 do 1,73 kg CO₂e/kg.",
+    "href": "/dane/polca-mineral-wool-de-sector-2026.html",
+    "unit": "kg CO₂e/kg",
+    "boundary": "A1–A3",
+    "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+    "source_name": "FMI, EPD-FMI-20210017-IBG1-EN (IBU)",
+    "source_url": "https://cdn.byggtjeneste.no/nobb/3ed6bfc9-bc58-4c1a-96bf-33dbf1e3b086#page=9",
+    "formats": [
+      "JSON"
+    ],
+    "downloads": [
+      {
+        "label": "Rekord z metryką — JSON",
+        "format": "JSON",
+        "href": "/data/portal-records/POLCA-MINERAL-WOOL-DE-SECTOR-2026.json"
+      }
+    ],
+    "methodology_href": "/wyroby/04.html",
+    "related_ids": [],
+    "keywords": [
+      "POLCA-MINERAL-WOOL-DE-SECTOR-2026",
+      "wełna mineralna",
+      "wełna skalna",
+      "wełna szklana",
+      "izolacja cieplna",
+      "FMI",
+      "dane zastępcze",
+      "ślad węglowy",
+      "wpływ na klimat",
+      "wyrób",
+      "produkt"
+    ],
+    "record_type": "indicator_value",
+    "geography": "DE",
+    "reference_unit": "kg",
+    "source_record_href": "/data/datasets/POLCA-MINERAL-WOOL-DE-SECTOR-2026.json",
+    "source_trace": [
+      {
+        "name": "EPD-FMI-20210017-IBG1-EN (IBU)",
+        "type": "sector_epd",
+        "role": "Wartość przyjęta jako dane zastępcze.",
+        "manufacturer": "FMI (deklaracja branżowa, zakłady w Niemczech)",
+        "product": "wełna mineralna, 100 kg/m³",
+        "source_valid_until": "2028-06-28",
+        "gwp_total_kg_co2e": 1.21,
+        "url": "https://cdn.byggtjeneste.no/nobb/3ed6bfc9-bc58-4c1a-96bf-33dbf1e3b086#page=9"
+      },
+      {
+        "name": "NEPD-4338-3565-EN (EPD-Norge)",
+        "type": "manufacturer_epd",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości.",
+        "manufacturer": "Paroc, Trzemeszno",
+        "product": "wełna skalna PAROC UNM 37, 43 kg/m³",
+        "source_valid_until": "2028-04-05",
+        "gwp_total_kg_co2e": 1.0,
+        "url": "https://www.paroc.com/en/documents/uploads/epd-pl-1#page=9"
+      },
+      {
+        "name": "EPD-IES-0002844 (EPD International)",
+        "type": "manufacturer_epd",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości.",
+        "manufacturer": "URSA Polska, Dąbrowa Górnicza",
+        "product": "wełna szklana URSA GOLD 35, 19 kg/m³",
+        "source_valid_until": "2030-02-23",
+        "gwp_total_kg_co2e": 0.51,
+        "url": "https://www.environdec.com/library/epd2844"
+      },
+      {
+        "name": "EPD-IES-0027094:001 (EPD International)",
+        "type": "manufacturer_epd",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości.",
+        "manufacturer": "Saint-Gobain ISOVER, Gliwice",
+        "product": "wełna szklana Unirol Plus, 16,5 kg/m³",
+        "source_valid_until": "2031-05-05",
+        "gwp_total_kg_co2e": 1.73,
+        "url": "https://www.isover.cz/dokumenty/environmentalni-prohlaseni/epd-isover-unirol-plus-en.pdf#page=16"
+      },
+      {
+        "name": "Łukasiewicz-ICiMB nr 04-12/2023/1",
+        "type": "manufacturer_epd",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Wynik obliczono jako sumę modułów A1, A2 i A3.",
+        "manufacturer": "Holcim Polska, Wykroty",
+        "product": "wełna skalna, średnio 115 kg/m³",
+        "source_valid_until": "2028-12-13",
+        "gwp_total_kg_co2e": 1.52,
+        "url": "https://lukasiewicz.gov.pl/wp-content/uploads/sites/46/2026/07/EPD_04-12-2023-1_Holcim-Polska-S.A._Holcim-stone-wool_13.12.2023.pdf#page=15"
+      }
+    ],
+    "limitations": "Dane zastępcze z zakładów w Niemczech. Wyniki polskich deklaracji w przeliczeniu na 1 kg różnią się ponad trzykrotnie; zależą od rodzaju wełny, technologii topienia i źródła energii elektrycznej. W deklaracji Holcim tabela wyników nie podaje sumy A1–A3; wartość obliczono jako sumę modułów A1, A2 i A3.",
+    "publication_year": 2026,
+    "methodology_note": "Wynik na 1 m³ podzielono przez deklarowaną gęstość. Wyniki deklaracji polskich zakładów przeliczono w ten sam sposób: wynik na 1 m² podzielono przez masę 1 m² podaną w deklaracji, a wynik na 1 m³ przez gęstość.",
+    "value": 1.21,
+    "cpr_family_ids": [
+      4
+    ],
+    "cpr_related": [],
+    "cpr_scope_note": null
+  },
+  "usage_note": "Rodzaj wskaźnika, jednostka, granice i status są opisane w rekordzie. Dobierz dane do metody oceny i zastosowania."
+}
