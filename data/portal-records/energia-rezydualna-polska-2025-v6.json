@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "catalog_version": "2026-12-06.1",
+  "record": {
+    "id": "energia-rezydualna-polska-2025-v6",
+    "title": "Miks rezydualny energii elektrycznej — Polska 2025, v6",
+    "kind": "dataset",
+    "category_id": "energia",
+    "category_label": "Energia",
+    "year": 2025,
+    "year_type": "reference",
+    "status_id": "research_model",
+    "status_label": "Model badawczy",
+    "description": "Model obejmuje energię pozostałą po rozliczeniu gwarancji pochodzenia. Wpływ na klimat wynosi 0,796691 kg ekw. CO₂/kWh przy średnim napięciu i 0,834405 kg ekw. CO₂/kWh przy niskim. Model nie ma formalnej kwalifikacji do deklaracji środowiskowych wyrobów.",
+    "href": "/energia-rezydualna-polska-2025-v6.html",
+    "unit": "kg ekw. CO₂/kWh",
+    "boundary": "Cykl życia 1 kWh energii elektrycznej dostarczonej odbiorcy na średnim lub niskim napięciu.",
+    "indicator_label": "GWP-total — całkowity wpływ na klimat",
+    "source_name": "poLCA — model badawczy v6, obliczenie run-005",
+    "source_url": "/energia-rezydualna-polska-2025-v6.html#wyniki",
+    "formats": [
+      "CSV"
+    ],
+    "downloads": [
+      {
+        "label": "37 wskaźników bazowych dla obu napięć",
+        "format": "CSV",
+        "href": "/data/energia-rezydualna-polska-2025-v6.csv"
+      },
+      {
+        "label": "Porównanie wariantów podziału węgla",
+        "format": "CSV",
+        "href": "/data/energia-rezydualna-polska-2025-v6-porownanie-wegla.csv"
+      },
+      {
+        "label": "Porównanie wariantów z danymi o paliwach za 2025 r.",
+        "format": "CSV",
+        "href": "/data/energia-rezydualna-polska-2025-v6-paliwa-2025.csv"
+      }
+    ],
+    "methodology_href": "/energia-rezydualna-polska-2025-v6.html#zastosowanie",
+    "related_ids": [
+      "PL2025_PHYSICAL_DELIVERED_v5"
+    ],
+    "keywords": [
+      "miks rezydualny v6",
+      "energia rezydualna",
+      "residual mix",
+      "gwarancje pochodzenia",
+      "prąd",
+      "niskie napięcie",
+      "średnie napięcie",
+      "37 wskaźników",
+      "run-005",
+      "ślad węglowy"
+    ],
+    "record_type": "indicator_profile",
+    "indicator_count": 37,
+    "reference_unit": "kWh",
+    "geography": "PL",
+    "is_default": false,
+    "values_by_voltage": {
+      "medium": 0.7966910117799431,
+      "low": 0.8344047068544689
+    },
+    "source_record_href": "/data/energia-rezydualna-polska-2025-v6.csv",
+    "cpr_family_ids": [],
+    "cpr_related": [],
+    "cpr_scope_note": null
+  },
+  "usage_note": "Rodzaj wskaźnika, jednostka, granice i status są opisane w rekordzie. Dobierz dane do metody oceny i zastosowania."
+}

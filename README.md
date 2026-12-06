@@ -8,7 +8,7 @@ Pole `datasets` eksportu zawiera pozycje dostępne w katalogu i wyszukiwarce. Re
 
 ## Budowanie i sprawdzanie
 
-Python 3.10 lub nowszy, z zależnościami z `requirements-dev.txt`:
+Generator korzysta z Pythona 3.10 lub nowszego, zależności z `requirements-dev.txt` oraz Node.js do obliczenia przykładu transportu tym samym skryptem co w przeglądarce.
 
 ```sh
 python3 -m pip install -r requirements-dev.txt

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 from pathlib import Path
 
@@ -152,6 +153,37 @@ def build_energy_record(editorial: dict, version: str = 'v5') -> dict:
     )
 
 
+def build_residual_energy_record(editorial: dict) -> dict:
+    note = editorial['residual_energy_2025']
+    files = [download(item['label'], item['href']) for item in note['downloads']]
+    source = files[0]['href']
+    with (ROOT / source.lstrip('/')).open(encoding='utf-8-sig', newline='') as stream:
+        indicators = list(csv.DictReader(stream, delimiter=';'))
+    total = next(item for item in indicators if item['kod'] == 'GWP-total')
+    values = {key: float(total[column]) for key, column in (
+        ('medium', 'srednie_napiecie'), ('low', 'niskie_napiecie'),
+    )}
+    unit = total['jednostka']
+    medium, low = (format(values[level], '.6f').replace('.', ',') for level in ('medium', 'low'))
+    return base_record(
+        id=note['id'], title=note['title'], kind='dataset', record_type='indicator_profile',
+        category_id='energia', category_label=editorial['categories']['energia'],
+        year=2025, year_type='reference', status_id='research_model',
+        status_label=editorial['statuses']['research_model'],
+        description=(f'Model obejmuje energię pozostałą po rozliczeniu gwarancji pochodzenia. Wpływ na klimat '
+                     f'wynosi {medium} {unit}/kWh przy średnim napięciu i {low} {unit}/kWh przy niskim. '
+                     'Model nie ma formalnej kwalifikacji do deklaracji środowiskowych wyrobów.'),
+        href=note['href'], downloads=files, indicator_count=len(indicators),
+        unit=f'{unit}/kWh', reference_unit='kWh', geography='PL', is_default=False,
+        indicator_label='GWP-total — całkowity wpływ na klimat', values_by_voltage=values,
+        boundary='Cykl życia 1 kWh energii elektrycznej dostarczonej odbiorcy na średnim lub niskim napięciu.',
+        source_name='poLCA — model badawczy v6, obliczenie run-005',
+        source_url=note['href'] + '#wyniki', source_record_href=source,
+        methodology_href=note['href'] + '#zastosowanie', related_ids=[ENERGY_ID],
+        keywords=note['keywords'],
+    )
+
+
 def build_resource(raw: dict, editorial: dict) -> dict:
     item = dict(raw)
     item['category_label'] = editorial['categories'][raw['category_id']]
@@ -166,7 +198,7 @@ def build_catalog() -> dict:
     source_ids = {item['code'] for item in legacy}
     if source_ids != set(editorial['datasets']):
         raise ValueError('Editorial records and source records differ')
-    datasets = [build_energy_record(editorial), build_energy_record(editorial, "v4")]
+    datasets = [build_energy_record(editorial), build_residual_energy_record(editorial), build_energy_record(editorial, "v4")]
     datasets += [build_legacy_record(item, editorial) for item in legacy]
     resources = [build_resource(item, editorial) for item in editorial['resources']]
     mapping = read_json('data/cpr-mapping.json')

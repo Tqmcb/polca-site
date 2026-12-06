@@ -8,6 +8,7 @@ from datetime import date
 from lxml import html, etree
 from atlas_icons import ICON_URL, export_icons
 from change_register import static_entries
+from transport_example import transport_example
 from cement_guide import BASIS_RULE
 from article_portal import build as build_articles
 ROOT=Path(__file__).resolve().parents[1]
@@ -25,7 +26,10 @@ TOOL_PAGES = {
 for resource in CAT['resources']:
  if resource['id'] in TOOL_PAGES:
   resource['href'] = '/' + TOOL_PAGES[resource['id']]
-COPY=json.loads((ROOT/'content/portal-pages.json').read_text())
+from home_portal import counted
+copy_text=(ROOT/'content/portal-pages.json').read_text()
+COPY=json.loads(copy_text.replace('{catalog_version}',CAT['catalog_version']).replace(
+ '{catalog_positions}', counted(CAT['counts']['data_positions'],'pozycję','pozycje','pozycji')))
 GENERATED=set()
 def e(x): return h.escape(str(x if x is not None else ''),quote=True)
 def a(label,href,cls='',extra=''):return f'<a href="{e(href)}"'+(f' class="{e(cls)}"' if cls else '')+f' {extra}>{e(label)}</a>'
@@ -239,10 +243,31 @@ def build_indexes():
  article_rows=''.join(row(r, related_tools=[tool for tool in tools if tool['id'] in r['related_ids']]) for r in articles)
  page('kalkulatory.html','Kalkulatory','Wybierz, co chcesz obliczyć. Każde narzędzie pokazuje przyjęte współczynniki i zakres wyniku.','<div class="portal-reading">'+''.join(row(r) for r in tools)+'</div>')
  page('blog.html','Artykuły i wyjaśnienia','Objaśnienia pojęć i analizy sektorowe. Przy korzystaniu z danych liczbowych należy sprawdzić rocznik i wersję.','<div class="portal-reading">'+article_rows+'</div>')
- docs=[{'label':'MET-001 — energia Polska 2024 (PDF)','href':'/metodyki/MET-001-poLCA-EN-PL-2024.pdf'},{'label':'MET-001 — opis i korekta','href':'/metodyki/MET-001-poLCA-EN-PL-2024.html'},{'label':'MET-002 — wcześniejsza metodyka energii (PDF)','href':'/metodyki/MET-002-energia.pdf'},{'label':'MET-002 — opis i korekta','href':'/metodyki/MET-002-energia.html'},{'label':'Energia dla producenta — wcześniejszy dokument (PDF)','href':'/dokumenty/onepager-energia-producent.pdf'},{'label':'Energia dla producenta — aktualizacja objaśnień','href':'/dokumenty/onepager-energia-producent.html'}]
- body='<div class="portal-reading"><section class="portal-prose"><h2>Model energii Polska 2025</h2><p>Wyniki, opis metody i przykład obliczenia są dostępne razem z wersją modelu.</p>'+links([{'label':'Energia Polska 2025 v5 — dokumentacja i pliki','href':'/energia-polska-2025-v5.html#pliki'}])+'</section><section class="portal-prose"><h2>Wcześniejsze dokumenty</h2><p>Pliki PDF zachowują treść z daty wydania. Korekty dotyczące wyboru miksu energii i zakresu wskaźników opisano w towarzyszących wersjach internetowych. Do nowego obliczenia korzystaj z aktualnej instrukcji doboru danych.</p>'+links(docs)+'</section><section class="portal-prose"><h2>Zasady dla kategorii wyrobów</h2>'+links([{'label':'Projekty dokumentów dla mieszanek asfaltowych i kruszyw','href':'/c-pcr/'}])+'</section></div>'
+ docs=[
+  {'label':'MET-001 — energia Polska 2024 (PDF)','href':'/metodyki/MET-001-poLCA-EN-PL-2024.pdf'},
+  {'label':'MET-001 — opis i korekta','href':'/metodyki/MET-001-poLCA-EN-PL-2024.html'},
+  {'label':'MET-002 — metodyka ze sprostowaniem (archiwalny PDF)','href':'/metodyki/MET-002-energia.pdf'},
+  {'label':'MET-002 — opis i korekta','href':'/metodyki/MET-002-energia.html'},
+  {'label':'Energia dla producenta — wydanie z 10 maja 2026 r. ze sprostowaniem (archiwalny PDF)','href':'/dokumenty/archiwum/energia-producent-2026-05-10.pdf'},
+ ]
+ energy_links=[
+  {'label':'Dobór danych o energii do deklaracji wyrobu — instrukcja dla producenta','href':'/dokumenty/onepager-energia-producent.html'},
+  {'label':'Instrukcja dla producenta (PDF, jedna strona)','href':'/dokumenty/onepager-energia-producent.pdf'},
+  {'label':'Średnia krajowa v5 — dokumentacja i pliki','href':'/energia-polska-2025-v5.html#pliki'},
+  {'label':'Miks rezydualny v6 — karta modelu badawczego','href':'/energia-rezydualna-polska-2025-v6.html'},
+ ]
+ body=('<div class="portal-reading"><section class="portal-prose"><h2>Jak dobrać dane o energii w Polsce?</h2>'
+       +links(energy_links)+'</section><section class="portal-prose"><h2>Wcześniejsze dokumenty</h2>'
+       +'<p>Dokumenty w tym wykazie dotyczą wcześniejszych wydań. Przy interpretacji wyników uwzględnij opis zakresu i sprostowania.</p>'
+       +links(docs)+'</section><section class="portal-prose"><h2>Zasady dla kategorii wyrobów</h2>'
+       +links([{'label':'Projekty dokumentów dla mieszanek asfaltowych i kruszyw','href':'/c-pcr/'}])+'</section></div>')
  page('metodyki/index.html','Dokumenty metodyczne','Dokumentacja modeli i wcześniejsze wydania wraz z objaśnieniami.',body,parent=('Metody i źródła','/metodyka.html'))
- body='<div class="portal-reading"><section class="portal-prose"><h2>Energia elektryczna — Polska 2025 v5</h2><p>Profil 37 wskaźników wraz z instrukcją, przykładem i warunkami wykorzystania.</p>'+links([{'label':x['label']+' · '+x['format'],'href':x['href']} for x in CAT['datasets'][0]['downloads']])+'</section>'
+ body='<div class="portal-reading">'
+ energy_profiles=[r for r in CAT['datasets'] if r['category_id']=='energia' and r['record_type']=='indicator_profile']
+ for profile in energy_profiles:
+  items=[{'label':x['label']+' · '+x['format'],'href':x['href']} for x in profile['downloads']]
+  body+=(f'<section class="portal-prose"><h2>{a(profile["title"],profile["href"])}</h2>'
+         +f'<p>{e(profile["description"])}</p>'+status(profile)+links(items)+'</section>')
  for c in CAT['collections']:body+=f'<section class="portal-prose"><h2>{e(c["title"])}</h2><p>{e(c["description"])}</p>'+links([{'label':x['label']+' · '+x['format'],'href':x['href']} for x in c['downloads']])+'</section>'
  body+='<section class="portal-prose"><h2>Pojedyncze rekordy i dokumenty</h2>'+links([{'label':'Wybierz rekord w katalogu danych','href':'/datasety.html'},{'label':'Dokumenty metodyczne i korekty wcześniejszych wydań','href':'/metodyki/'},{'label':'Formaty i instrukcja integracji','href':'/o-polca/gotowosc-dpp.html'}])+'</section></div>'
  page('pobierz.html','Pliki do pobrania','Pobierz konkretną wersję danych wraz z dokumentacją. Warunki wykorzystania są przypisane do zbioru.',body,parent=('Dane','/datasety.html'))
@@ -294,6 +319,8 @@ def sync_shell():
   text=re.sub(r'/assets/portal\.css\?v=[^"\s]+',PORTAL_CSS,text)
   if PORTAL_CSS in text and FONT_PRELOAD not in text:
    text=text.replace('<link rel="stylesheet" href="'+PORTAL_CSS+'"',FONT_PRELOAD+'<link rel="stylesheet" href="'+PORTAL_CSS+'"',1)
+  if rel=='transport-a4.html':
+   text=transport_example(ROOT,text)
   if rel=='rejestr-zmian.html':
    text=re.sub(r'(<div id="rejestr-lista">).*?(</div>\s*</section>)',
                lambda m:m[1]+'\n'+static_entries(CHANGE_ENTRIES,e)+'\n        '+m[2],text,count=1,flags=re.S)

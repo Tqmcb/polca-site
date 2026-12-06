@@ -35,7 +35,7 @@
       "description": "Historyczne zestawienie modelu poLCA 2024, miksu rezydualnego i fotowoltaiki. Dobór danych zależy od zastosowania i dokumentacji dostawy; dawne trzy poziomy nie są uniwersalną hierarchią.",
       "url": "https://polca.org.pl/blog-residual-mix-aib-kobize.html",
       "datePublished": "2026-02-18",
-      "dateModified": "2026-02-18",
+      "dateModified": "2026-12-06",
       "inLanguage": "pl-PL",
       "author": {
         "@type": "Organization",
@@ -123,24 +123,19 @@
                 Residual mix, AIB i KOBiZE — trzy wskaźniki emisji dla energii elektrycznej i kiedy stosować każdy z nich
             </h1>
 <p class="article-lead">Artykuł zestawia historyczne założenia: 0,599 kg CO₂e/kWh dla składnika kopalnego modelu poLCA 2024, 0,808 dla ówczesnego wariantu rezydualnego i 0,041 dla wariantu fotowoltaiki. Te liczby nie tworzą uniwersalnej hierarchii wyboru energii. Dobór danych energii zależy od zastosowania, kontroli nad procesem i dokumentów dotyczących dostawy. Sam kraj produkcji nie rozstrzyga wyboru między miksem konsumpcyjnym, rezydualnym i danymi dostawcy. <a href="/jak-korzystac.html">Zasady doboru danych</a> · <a href="/energia-polska-2025-v5.html">Energia Polska 2025 v5</a>.</p>
-<aside class="legacy-note" aria-label="Informacja o wersji"><p><strong>Informacja o wydaniu.</strong> Dokument historyczny: model energii za 2024 r. Wartość 0,599 kg CO₂e/kWh oznacza składnik kopalny (GWP-fossil), nie GWP-total. Dawna hierarchia trzech poziomów nie jest uniwersalną instrukcją doboru energii do deklaracji środowiskowej. <a href="/jak-korzystac.html">Zasady doboru danych</a> · <a href="/energia-polska-2025-v5.html">Energia Polska 2025 v5</a>.</p></aside>
-<aside class="legacy-note">
-                <strong>Aktualizacja wartości po publikacji wpisu.</strong>
-                Tekst opisuje stan na luty 2026 i podaje wartość rezydualną z wydania AIB za rok 2024.
-                W dniu 28 maja 2026 AIB opublikowało wydanie za rok 2025, w którym wartość dla Polski
-                wynosi <strong>0,727 kg CO₂/kWh</strong> wobec 0,808 z poprzedniego wydania.
-                Zasada wyboru poziomu opisana w tekście pozostaje bez zmian.
-                Zob. <a href="rejestr-zmian.html">rejestr przeglądów i zmian</a>.
-            </aside>
+<aside class="legacy-note" aria-label="Informacja o wersji">
+<p><strong>Dane za 2024 i 2025 r.</strong> W historycznym zestawieniu poLCA wartość 0,599 kg CO₂e/kWh dotyczy składnika kopalnego modelu za 2024 r. Dawny podział na trzy poziomy nie określa kolejności wyboru danych do deklaracji środowiskowej wyrobu.</p>
+<p>Stowarzyszenie organów wydających gwarancje pochodzenia (AIB) podaje dla polskiego miksu rezydualnego <strong>0,727 kg CO₂/kWh za 2025 r.</strong> i 0,808 kg CO₂/kWh za 2024 r. Oba wskaźniki opisują bezpośrednią emisję CO₂ przy wytwarzaniu energii. <a href="https://www.aib-net.org/facts/european-residual-mix/2025">Wyniki AIB za 2025 r.</a></p>
+</aside>
 <figure class="article-figure"><img src="images/blog-residual-mix-aib-kobize.jpg" alt="Elektrownia z wieżami chłodniczymi" loading="lazy"></figure>
 <ol class="article-findings">
 <li>Artykuł zestawia historyczne założenia: 0,599 kg CO₂e/kWh dla składnika kopalnego modelu poLCA 2024, 0,808 dla ówczesnego wariantu rezydualnego i 0,041 dla wariantu fotowoltaiki.</li>
 <li>Te liczby nie tworzą uniwersalnej hierarchii wyboru energii.</li>
 <li>Dobór danych energii zależy od zastosowania, kontroli nad procesem i dokumentów dotyczących dostawy.</li>
 </ol>
-<aside class="article-tools"><a href="/energia-polska-2025-v5.html">Energia Polska 2025 v5</a></aside>
+<aside class="article-tools"><a href="/energia-rezydualna-polska-2025-v6.html">Miks rezydualny Polski za 2025 r. (v6)</a> · <a href="/energia-polska-2025-v5.html">Średni miks krajowy za 2025 r. (v5)</a></aside>
 <div class="article-prose"><div class="card card-lg section-gap">
-        <div class="card-title">3-poziomowa hierarchia wskaźnika energii elektrycznej w Polsce (c-PCR-BET v1.3 §6.3, dane za 2024)</div>
+        <div class="card-title">Trzy historyczne warianty danych o energii w Polsce za 2024 r.</div>
         <div class="vcol-chart" style="height: 260px;">
             <div class="vcol-group">
                 <div class="vcol-value">0,599</div>
@@ -167,9 +162,7 @@
 
         <div class="margin-note">
             <div class="margin-note-label">Kluczowe rozróżnienie</div>
-            KOBiZE = fizyczny miks sieci.<br>
-            AIB residual mix = miks po „wyjęciu” OZE rozliczonego certyfikatami GO.<br>
-            Oba wskaźniki mierzą tę samą energię — innymi metodami.
+            KOBiZE podaje krajowy wskaźnik emisji CO₂. AIB opisuje m.in. emisję CO₂ przy wytwarzaniu energii pozostałej po rozliczeniu jej pochodzenia.
         </div>
 
         <p>
@@ -261,7 +254,7 @@
                     </tr>
                     <tr>
                         <td>EPD z opcją market-based (niektóre PCR)</td>
-                        <td><strong>AIB residual mix</strong> lub wsp. dostawcy z GO</td>
+                        <td>Dane o dostawcy lub miksie rezydualnym, z zakresem cyklu życia wymaganym dla danego wyrobu</td>
                         <td>PCR specificzne, np. IBU PCR Part A v2.0</td>
                     </tr>
                 </tbody>
@@ -302,37 +295,14 @@
             są samo w sobie poprawne.
         </p>
 
-        <h2>Implikacje dla poLCA i EPD — 3-poziomowa hierarchia</h2>
-        <p>
-            Baza poLCA i c-PCR-BET-EPD-PL:2026 v1.3 §6.3 wprowadzają <strong>3-poziomową hierarchię</strong>
-            wskaźnika energii elektrycznej dla EPD wyrobów betonowych:
-        </p>
-        <ul>
-            <li>Historyczne założenie modelu 2024: 0,599 kg CO₂e/kWh dla składnika kopalnego. Nie jest automatycznym wyborem dla każdego procesu.</li>
-            <li><strong>Poziom 2 — market-based (residual mix AIB):</strong>
-                <strong>0,808 kg CO₂e/kWh</strong> — dopuszczalny tylko przy równoczesnym raportowaniu Poziomu 1 jako referencji
-                (c-PCR-BET v1.3 §6.3.3; Dyr. (UE) 2018/2001 art. 19).</li>
-            <li><strong>Poziom 3 — PV on-site:</strong> <strong>0,041 kg CO₂e/kWh</strong> — wyłącznie dla udokumentowanej
-                własnej instalacji fotowoltaicznej (c-PCR-BET v1.3 §6.3.1 Poziom 3; ÖKOBAUDAT 2024 PV).</li>
-        </ul>
-        <p>Dobór danych energii zależy od zastosowania, kontroli nad procesem i dokumentów dotyczących dostawy. Sam kraj produkcji nie rozstrzyga wyboru między miksem konsumpcyjnym, rezydualnym i danymi dostawcy. <a href="/jak-korzystac.html">Zasady doboru danych</a> · <a href="/energia-polska-2025-v5.html">Energia Polska 2025 v5</a>.</p>
-        <p>
-            Wskaźnik AIB residual mix nie jest stosowany w modelach LCI poLCA — ale ma
-            bezpośrednie znaczenie dla raportowania korporacyjnego Scope 2 przez firmy
-            będące naszymi użytkownikami. Jeżeli producent opracowuje EPD i jednocześnie
-            raportuje emisje korporacyjne (np. w ramach CSRD), powinien świadomie stosować
-            oba wskaźniki — w odpowiednich kontekstach — i dokumentować tę różnicę
-            w metodyce. Wytyczne w tym zakresie udostępnia
-            <a href="https://www.epd.org.pl" target="_blank" rel="noopener noreferrer">program EPD Polska</a>.
-        </p>
-        <p>
-            Próba „spójności” przez używanie jednego wskaźnika we wszystkich
-            raportach równocześnie skutkuje błędem w przynajmniej jednym z nich.
-        </p>
+        <h2 id="implikacje-dla-polca-i-epd-3-poziomowa-hierarchia">Jak dobrać profil energii do oceny wyrobu?</h2>
+        <p>Wybór zależy od zasad oceny danego wyrobu i dokumentów potwierdzających pochodzenie zakupionej lub wytworzonej energii. W starszym opracowaniu porównywano trzy przypadki: średnią krajową, miks rezydualny i produkcję we własnej instalacji fotowoltaicznej.</p>
+        <p>Jeżeli obliczenie dotyczy energii pozostałej po rozliczeniu gwarancji pochodzenia, <a href="/energia-rezydualna-polska-2025-v6.html">model badawczy poLCA v6</a> podaje 37 wskaźników dla 1 kWh dostarczonej energii. Poziom napięcia należy odczytać z dokumentacji punktu dostawy. Model nie ma formalnej kwalifikacji do stosowania w deklaracjach środowiskowych wyrobów.</p>
+        <p>Gdy potrzebna jest średnia krajowa, <a href="/energia-polska-2025-v5.html">profil fizyczny poLCA v5</a> opisuje energię dostarczaną odbiorcom w Polsce w 2025 r. Sposób doboru danych do konkretnego obliczenia opisujemy w <a href="/jak-korzystac.html">przewodniku poLCA</a>.</p>
 
         <hr class="blog-post-divider">
 
-        <section class="article-sources"><h2>Źródła</h2><ul><li>Multicert Sp. z o.o. (2026), MET-001:2026 — wskaźnik emisyjności energii elektrycznej PL (poLCA-EN-PL-2024 v9.1) = 0,599 kg CO₂e/kWh;</li><li>Multicert Sp. z o.o. (2026), MET-002:2026 — wyłączenie wskaźników KOBiZE z LCA EPD wyrobów budowlanych;</li><li>c-PCR-BET-EPD-PL:2026 v1.3 §6.3 — 3-poziomowa hierarchia wskaźnika energii;</li><li>KOBiZE (2025), „Wskaźniki emisyjności CO₂” za rok 2024 (end-user: 553 kg CO₂/MWh);</li><li>AIB (2025), „European Residual Mixes 2024” (PL: 0,808 kg CO₂e/kWh);</li><li>GHG Protocol, „Scope 2 Accounting Guidance” (2015);</li><li>EN 15804+A2:2019/A1:2021, §6.4.3;</li><li>ISO 14067:2018, §6.4.9.4;</li><li>Rozporządzenie (UE) 2018/2001 (RED II), art. 19 — Gwarancje Pochodzenia.
+        <section class="article-sources"><h2>Źródła</h2><ul><li>Multicert Sp. z o.o. (2026), MET-001:2026 — wskaźnik emisyjności energii elektrycznej PL (poLCA-EN-PL-2024 v9.1) = 0,599 kg CO₂e/kWh;</li><li>Multicert Sp. z o.o. (2026), MET-002:2026 — wyłączenie wskaźników KOBiZE z LCA EPD wyrobów budowlanych;</li><li>c-PCR-BET-EPD-PL:2026 v1.3 §6.3 — 3-poziomowa hierarchia wskaźnika energii;</li><li>KOBiZE (2025), „Wskaźniki emisyjności CO₂” za rok 2024 (end-user: 553 kg CO₂/MWh);</li><li>AIB (2025), „European Residual Mixes 2024” (PL: 0,808 kg CO₂/kWh);</li><li>GHG Protocol, „Scope 2 Accounting Guidance” (2015);</li><li>EN 15804+A2:2019/A1:2021, §6.4.3;</li><li>ISO 14067:2018, §6.4.9.4;</li><li>Rozporządzenie (UE) 2018/2001 (RED II), art. 19 — Gwarancje Pochodzenia.
          <span class="legacy-citation-note">MET-002 przywołano pod tytułem wydania historycznego; <a href="/metodyki/MET-002-energia.html">zob. korektę HTML</a>. Określenie „3-poziomowa hierarchia” opisuje wcześniejsze ujęcie.</span></li></ul></section>
 
     </div>

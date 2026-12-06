@@ -55,6 +55,26 @@
   ],
   "wpisy": [
     {
+      "data": "2026-12-06",
+      "kategoria": "publikacja",
+      "status": "zakonczony",
+      "dotyczy": "Modele energii elektrycznej dla Polski za 2025 r.",
+      "tytul": "Instrukcja doboru danych o energii dla producentów",
+      "opis": "Udostępniliśmy instrukcję doboru danych do deklaracji środowiskowej wyrobu. Wyjaśniamy, kiedy sięgnąć po średni miks krajowy v5 i co opisuje badawczy model miksu rezydualnego v6. Kartę v6 można znaleźć w katalogu i wyszukiwarce. Wcześniejszą instrukcję opatrzyliśmy sprostowaniem.",
+      "podstawa": "Opisy modeli poLCA v5 i v6 oraz zasady doboru danych dla wyrobu.",
+      "link": "/dokumenty/onepager-energia-producent.html"
+    },
+    {
+      "data": "2026-12-06",
+      "kategoria": "doprecyzowanie",
+      "status": "zakonczony",
+      "dotyczy": "Kalkulator transportu na budowę (moduł A4)",
+      "tytul": "Korekta wyniku początkowego w kalkulatorze transportu",
+      "opis": "Dla 24 t ładunku, 100 km i mnożnika powrotu 1,5 strona pokazywała przed uruchomieniem kalkulatora 111,6 kg CO₂e. Poprawny wynik to 303,5 kg CO₂e. Wartość widoczna po otwarciu strony i wyniki po zmianie ustawień obliczamy teraz tym samym wzorem.",
+      "podstawa": "Współczynnik dla zestawu ciężarowego 40 t z bazy ÖKOBAUDAT, w kalkulatorze 0,0843 kg CO₂e na tonokilometr.",
+      "link": "/transport-a4.html"
+    },
+    {
       "data": "2026-12-05",
       "kategoria": "doprecyzowanie",
       "status": "zakonczony",
@@ -322,6 +342,6 @@
       "podstawa": "Polityka aktualizacji poLCA — audytowalność"
     }
   ],
-  "metadata_revision": "2026-12-05",
+  "metadata_revision": "2026-12-06",
   "current_catalog_url": "/data/portal-catalog.json"
 }

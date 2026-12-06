@@ -2,12 +2,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EN 15804+A3 i System AVS 3+ — co czeka producentów wyrobów budowlanych — poLCA Blog</title>
-    <meta name="description" content="Historyczne omówienie prac nad EN 15804 i systemu oceny 3+. Status normy, weryfikacja EPD i notyfikacja jednostki wymagają odrębnego ustalenia.">
+    <title>Jakie zadania ma producent wyrobu budowlanego w systemie 3+? — poLCA Blog</title>
+    <meta name="description" content="Zakres zadań producenta i jednostki notyfikowanej w systemach 3 i 3+ według rozporządzenia (UE) 2024/3110. Rola deklaracji środowiskowej wyrobu i normy EN 15804.">
     <link rel="canonical" href="https://polca.org.pl/blog-en15804-a3-avs3plus.html">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="EN 15804+A3 i System AVS 3+ — co czeka producentów wyrobów budowlanych">
-    <meta property="og:description" content="Historyczne omówienie prac nad EN 15804 i systemu oceny 3+. Status normy, weryfikacja EPD i notyfikacja jednostki wymagają odrębnego ustalenia.">
+    <meta property="og:title" content="Jakie zadania ma producent wyrobu budowlanego w systemie 3+?">
+    <meta property="og:description" content="Zakres zadań producenta i jednostki notyfikowanej w systemach 3 i 3+ według rozporządzenia (UE) 2024/3110. Rola deklaracji środowiskowej wyrobu i normy EN 15804.">
     <meta property="og:url" content="https://polca.org.pl/blog-en15804-a3-avs3plus.html">
     <meta property="og:site_name" content="poLCA — Polska Baza Danych LCA">
     <meta property="og:locale" content="pl_PL">
@@ -21,8 +21,8 @@
     <meta property="article:tag" content="AVS">
     <meta property="article:tag" content="EPD">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="EN 15804+A3 i System AVS 3+ — co czeka producentów wyrobów budowlanych">
-    <meta name="twitter:description" content="Historyczne omówienie prac nad EN 15804 i systemu oceny 3+. Status normy, weryfikacja EPD i notyfikacja jednostki wymagają odrębnego ustalenia.">
+    <meta name="twitter:title" content="Jakie zadania ma producent wyrobu budowlanego w systemie 3+?">
+    <meta name="twitter:description" content="Zakres zadań producenta i jednostki notyfikowanej w systemach 3 i 3+ według rozporządzenia (UE) 2024/3110. Rola deklaracji środowiskowej wyrobu i normy EN 15804.">
     <meta name="twitter:image" content="https://polca.org.pl/images/blog-en15804-a3-avs3plus.jpg">
     <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -30,11 +30,11 @@
     {
       "@type": "BlogPosting",
       "@id": "https://polca.org.pl/blog-en15804-a3-avs3plus.html",
-      "headline": "EN 15804+A3 i System AVS 3+ — co czeka producentów wyrobów budowlanych",
-      "description": "Historyczne omówienie prac nad EN 15804 i systemu oceny 3+. Status normy, weryfikacja EPD i notyfikacja jednostki wymagają odrębnego ustalenia.",
+      "headline": "Jakie zadania ma producent wyrobu budowlanego w systemie 3+?",
+      "description": "Zakres zadań producenta i jednostki notyfikowanej w systemach 3 i 3+ według rozporządzenia (UE) 2024/3110. Rola deklaracji środowiskowej wyrobu i normy EN 15804.",
       "url": "https://polca.org.pl/blog-en15804-a3-avs3plus.html",
       "datePublished": "2026-03-10",
-      "dateModified": "2026-03-10",
+      "dateModified": "2026-12-06",
       "inLanguage": "pl-PL",
       "author": {
         "@type": "Organization",
@@ -85,213 +85,56 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "EN 15804+A3 i System AVS 3+"
+          "name": "Jakie zadania ma producent wyrobu budowlanego w systemie 3+?"
         }
       ]
     }
   ]
 }</script>
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <meta name="metadata_revision" content="2026-10-19">
+    <meta name="metadata_revision" content="2026-12-06">
 </head>
-<body data-minutes="10">
+<body data-minutes="5">
 <h1>
-                EN 15804+A3 i System AVS 3+ — co czeka producentów wyrobów budowlanych
+                Jakie zadania ma producent wyrobu budowlanego w systemie 3+?
             </h1>
-<p class="article-lead">Materiał opisuje rozróżnienie między zmianami normy EN 15804, weryfikacją deklaracji środowiskowej i systemem oceny 3+. Zapowiedź rewizji normy nie jest jej opublikowanym wymaganiem, a recenzja modelu nie jest notyfikacją jednostki.</p>
-<aside class="legacy-note" aria-label="Informacja o wersji"><p><strong>Informacja o wydaniu.</strong> Materiał z 2026 r. o zmianach przepisów i norm. W październiku 2026 r. skorygowano uogólnienia dotyczące obowiązku EPD i terminów wdrożenia. Daty prac nad normami nie są automatycznie datami obowiązku producenta. <a href="/jak-korzystac.html">Zasady doboru danych</a> · <a href="/energia-polska-2025-v5.html">Energia Polska 2025 v5</a>.</p></aside>
+<p class="article-lead">W systemie 3+ producent przygotowuje ocenę środowiskową wyrobu i prowadzi zakładową kontrolę produkcji. Jednostka notyfikowana sprawdza jego dane, założenia i obliczenia. O tym, jaki system zastosować, rozstrzygają przepisy właściwe dla danego wyrobu.</p>
+<aside class="legacy-note" aria-label="Informacja o wersji"><p><strong>Korekta z 6 grudnia 2026 r.</strong> W zestawieniu systemów 3 i 3+ podajemy zadania i dokumenty według załącznika IX do rozporządzenia (UE) 2024/3110. Rozróżniamy je od systemów opisanych we wcześniejszym rozporządzeniu nr 305/2011.</p></aside>
 <figure class="article-figure"><img src="images/blog-en15804-a3-avs3plus.jpg" alt="Zespół analizujący dokumentację techniczną" loading="lazy"></figure>
 <ol class="article-findings">
-<li>Zapowiedź rewizji normy nie jest opublikowanym wymaganiem.</li>
-<li>System 3+ i weryfikacja EPD nie są zamiennymi nazwami.</li>
-<li>Zakres obowiązków producenta i jednostki trzeba ustalić dla konkretnego wyrobu.</li>
+<li>W systemie 3 jednostka rozstrzyga o wydaniu certyfikatu właściwości użytkowych i zgodności wyrobu, a w systemie 3+ o wydaniu sprawozdania z walidacji.</li>
+<li>Weryfikacja deklaracji środowiskowej wyrobu (EPD) odbywa się według zasad jej programu. W systemie 3+ jednostka działa w zakresie swojej notyfikacji.</li>
 </ol>
-<ul class="article-values">
-<li><strong>A2 → A3</strong> <span>Obecna wersja EN 15804<br>Rewizja A3 w przygotowaniu</span></li>
-<li><strong>3+ nowy system</strong> <span>System oceny i weryfikacji<br>dla właściwości środowiskowych</span></li>
-<li><strong>2024/2769 rozp. deleg.</strong> <span>Akt wprowadzający System 3+<br>w mocy od XI 2024</span></li>
-</ul>
-<div class="article-prose"><!-- CZĘŚĆ 1: EN 15804+A3 -->
+<div class="article-prose">
+    <h2 id="czesc-i-en-15804-dokad-zmierza-norma">Do czego producentowi służy norma EN 15804?</h2>
+    <p>Norma EN 15804 określa podstawowe zasady sporządzania deklaracji środowiskowych wyrobów budowlanych. Przy opracowywaniu konkretnej deklaracji producent ustala wydanie normy oraz reguły kategorii wyrobów wskazane przez program. Przykładowo w Polsce normę EN 15804:2012+A2:2019 wprowadzono jako PN-EN 15804+A2:2020-03.</p>
+    <p>W pierwotnym artykule oznaczenie „EN 15804+A3” odnosiło się do przewidywanej rewizji. O zastosowaniu zmiany normy decydują jej opublikowane brzmienie i wymagania programu. Terminy stosowania przepisów o wyrobach budowlanych ustala się odrębnie dla danej rodziny wyrobów.</p>
 
-        <h2>Część I: EN 15804 — dokąd zmierza norma?</h2>
+    <h2 id="czesc-ii-system-avs-3-nowy-mechanizm-weryfikacji">Kto ocenia wyrób w systemach 3 i 3+?</h2>
+    <p>We wcześniejszym rozporządzeniu nr 305/2011 podział zadań określał załącznik V. System 3+ dodano do niego <a href="https://eur-lex.europa.eu/eli/reg_del/2024/2769/oj/pol">rozporządzeniem delegowanym (UE) 2024/2769</a>. W rozporządzeniu (UE) 2024/3110 systemy oceny i weryfikacji określono w <a href="https://eur-lex.europa.eu/eli/reg/2024/3110/oj/pol#anx_IX">załączniku IX</a>. Poniższe zestawienie dotyczy tego drugiego rozporządzenia.</p>
 
-        <h3>Skąd wzięła się potrzeba rewizji A3?</h3>
-        <p>W artykule omawiano EN 15804:2012+A2:2019 oraz przewidywane kierunki dalszych prac. Aktualne oznaczenie i status dokumentu należy sprawdzić w katalogu jednostki normalizacyjnej; prognoz nie należy traktować jako opublikowanej normy.</p>
-        <p>
-            Problem polega na tym, że CPR 2024/3110 stawia przed normami zharmonizowanymi
-            nowe wymagania, których A2 nie przewidywała. Między innymi:
-        </p>
-        <ul>
-            <li>Obowiązkowe deklarowanie GWP w Deklaracji Właściwości Użytkowych i Zgodności (DoPC)</li>
-            <li>Powiązanie danych EPD z Digital Product Passport (DPP)</li>
-            <li>Umożliwienie weryfikacji w ramach Systemu 3+ (walidacja danych wejściowych, nie tylko wyniku)</li>
-            <li>Potencjalne rozszerzenie o wskaźniki śladu środowiskowego PEF</li>
-        </ul>
+    <div class="card card-lg">
+        <div class="card-title">Zadania i dokumenty według rozporządzenia (UE) 2024/3110</div>
+        <div class="portal-table-wrap" tabindex="0" role="region" aria-label="Systemy 3 i 3+, tabela przewijana poziomo"><table>
+            <thead><tr><th>Zakres</th><th>System 3 (załącznik IX pkt 5)</th><th>System 3+ (załącznik IX pkt 4)</th></tr></thead>
+            <tbody>
+                <tr><th scope="row">Przedmiot oceny</th><td>Właściwości użytkowe oraz prawidłowe określenie typu i kategorii wyrobu.</td><td>Ocena zrównoważenia środowiskowego wyrobu opracowana przez producenta.</td></tr>
+                <tr><th scope="row">Zadania producenta</th><td>Prowadzi zakładową kontrolę produkcji, przeprowadza dalszą ocenę właściwości użytkowych i sporządza dokumentację techniczną dotyczącą oceny oraz zgodności wyrobu.</td><td>Gromadzi dane wejściowe, przyjmuje założenia i modeluje właściwości użytkowe wyrobu. Prowadzi zakładową kontrolę produkcji.</td></tr>
+                <tr><th scope="row">Zadania jednostki notyfikowanej</th><td>Ocenia właściwości użytkowe na podstawie badań laboratoryjnych, obliczeń, wartości tabelarycznych lub dokumentacji wyrobu. Potwierdza prawidłowe określenie jego typu i kategorii.</td><td>Sprawdza dane wejściowe, założenia, zgodność z właściwymi regułami, ocenę producenta, przebieg obliczeń i użycie oprogramowania. Przeprowadza wstępną inspekcję zakładu w celu walidacji danych przedsiębiorstwa.</td></tr>
+                <tr><th scope="row">Dokument, o którego wydaniu decyduje jednostka</th><td>Certyfikat właściwości użytkowych i zgodności wyrobu.</td><td>Sprawozdanie z walidacji.</td></tr>
+            </tbody>
+        </table></div>
+    </div>
 
-        <h3>Co może zmienić A3? Kierunki dyskusji</h3>
+    <p>Producent ustala, który system przypisano danej rodzinie lub kategorii wyrobów i ocenianej charakterystyce. Samo wykorzystanie danych z deklaracji środowiskowej nie wyznacza systemu. Podstawę określenia właściwego systemu stanowi <a href="https://eur-lex.europa.eu/eli/reg/2024/3110/oj/pol#art_10">art. 10 rozporządzenia (UE) 2024/3110</a>.</p>
 
-        <div class="callout callout-warning">
-            <div class="callout-label">Zastrzeżenie</div>
-            <p class="callout-body">
-                Na marzec 2026 r. nie istnieje formalny projekt normy EN 15804+A3
-                (brak prEN, brak FprEN). Poniższe kierunki wynikają z prac CEN/TC 350,
-                dyskusji w ECO Platform i wymogów CPR 2024/3110 — nie są potwierdzonymi
-                zmianami. Traktuj je jako prognozę, nie fakt.
-            </p>
-        </div>
-
-        <p>Na podstawie prac CEN/TC 350 i wymagań CPR można wskazać kilka kierunków:</p>
-
-        <div class="process-steps">
-            <div class="process-step">
-                <div class="process-step-num">1</div>
-                <div class="process-step-content">
-                    <div class="process-step-title">Węgiel biogeniczny — doprecyzowanie reguł</div>
-                    <div class="process-step-text">
-                        A2 rozdzieliła GWP na GWP-fossil, GWP-biogenic i GWP-luluc.
-                        W praktyce jednak zasady rozliczania węgla biogenicznego (magazynowanie
-                        w wyrobach drewnianych, uwalnianie w module C) prowadzą do rozbieżnych
-                        wyników między operatorami programów EPD. A3 prawdopodobnie ujednolici
-                        zasady rachunkowości węgla biogenicznego — szczególnie dla wyrobów
-                        długożyciowych z drewna i biomasy.
-                    </div>
-                </div>
-            </div>
-            <div class="process-step">
-                <div class="process-step-num">2</div>
-                <div class="process-step-content">
-                    <div class="process-step-title">Moduł D — harmonizacja metody alokacji</div>
-                    <div class="process-step-text">
-                        Moduł D (korzyści poza granicami systemu) jest już obowiązkowy w A2,
-                        ale zasady alokacji dla materiałów z recyklingu i odzysku energetycznego
-                        różnią się między PCR-ami. Oczekuje się, że A3 ujednolici regułę
-                        „end-of-waste” i proporcje alokacji obciążeń między cyklem życia
-                        pierwotnym a wtórnym.
-                    </div>
-                </div>
-            </div>
-            <div class="process-step">
-                <div class="process-step-num">3</div>
-                <div class="process-step-content">
-                    <div class="process-step-title">Zbliżenie z PEF / EF 3.1</div>
-                    <div class="process-step-text">
-                        Przejście na wskaźniki charakteryzacji EF 3.1 (w miejsce EF 3.0)
-                        jest już realizowane w ramach A2 od września 2024 r. A3 może pojść
-                        dalej w kierunku harmonizacji z metodyką PEF — np. ujednolicenie
-                        wskaźników toksyczności, które w EN 15804 i PEF są obliczane
-                        różnymi modelami.
-                    </div>
-                </div>
-            </div>
-            <div class="process-step">
-                <div class="process-step-num">4</div>
-                <div class="process-step-content">
-                    <div class="process-step-title">Dostosowanie do Systemów AVS z CPR</div>
-                    <div class="process-step-text">Zakres przyszłej rewizji normy trzeba potwierdzić w opublikowanym dokumencie. Nie należy przedstawiać przewidywanego brzmienia jako obowiązującego wymagania.</div>
-                </div>
-            </div>
-        </div>
-
-        <h3>Kiedy można oczekiwać A3?</h3>
-        <p>Artykuł przedstawiał przewidywania dotyczące dalszych prac normalizacyjnych. Nie ustala on aktualnego statusu projektu normy ani daty jego publikacji.</p>
-        <p>Dawna sekwencja przewidywanych dat rewizji A3 nie była potwierdzonym harmonogramem publikacji. Aktualny etap prac i termin należy sprawdzić w źródłowej dokumentacji normalizacyjnej; nie wynikają one z tej historycznej prognozy.</p>
-
-        <div class="callout callout-tip">
-            <div class="callout-label">Co to oznacza w praktyce?</div>
-            <p class="callout-body">Ważność konkretnej deklaracji zależy od warunków programu i zmian dotyczących produktu lub wymagań. Nie należy gwarantować jej zachowania przez pięć lat wyłącznie na podstawie daty wydania.</p>
-        </div>
-
-        <hr class="blog-post-divider">
-
-        <!-- CZĘŚĆ 2: System 3+ -->
-
-        <h2>Część II: System AVS 3+ — nowy mechanizm weryfikacji</h2>
-
-        <h3>Kontekst: systemy oceny w starym i nowym CPR</h3>
-        <p>
-            Stare CPR 305/2011 definiowało pięć systemów oceny i weryfikacji stałości
-            właściwości użytkowych (AVCP): 1+, 1, 2+, 3 i 4. Każdy z nich określał
-            podział zadań między producentem a jednostką notyfikowaną — od pełnej certyfikacji
-            (System 1+) do samodzielnej deklaracji producenta (System 4).
-        </p>
-        <p>Materiał opisuje rozróżnienie między zmianami normy EN 15804, weryfikacją deklaracji środowiskowej i systemem oceny 3+. Zapowiedź rewizji normy nie jest jej opublikowanym wymaganiem, a recenzja modelu nie jest notyfikacją jednostki.</p>
-
-        <h3>Czym System 3+ różni się od Systemu 3?</h3>
-
-        <div class="card card-lg">
-            <div class="card-title">Porównanie Systemów 3 i 3+</div>
-            <div class="portal-table-wrap" tabindex="0" role="region" aria-label="Tabela 1, przewijana poziomo"><table>
-                <thead>
-                    <tr>
-                        <th>Aspekt</th>
-                        <th>System 3</th>
-                        <th>System 3+</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Zakres</td>
-                        <td>Właściwości fizyczne / mechaniczne</td>
-                        <td>Właściwości środowiskowe</td>
-                    </tr>
-                    <tr>
-                        <td>Producent</td>
-                        <td>Zleca badanie typu do laboratorium; prowadzi ZKP</td>
-                        <td>Sam wykonuje ocenę LCA (zbiera dane, modeluje, oblicza); prowadzi ZKP</td>
-                    </tr>
-                    <tr>
-                        <td>Jednostka notyfikowana</td>
-                        <td>Laboratorium badawcze — wykonuje badanie typu</td>
-                        <td><strong>Jednostka walidacyjna</strong> — weryfikuje dane wejściowe, założenia, zgodność z regułami</td>
-                    </tr>
-                    <tr>
-                        <td>Dokument wyjściowy</td>
-                        <td>Raport z badania typu</td>
-                        <td>Raport walidacyjny</td>
-                    </tr>
-                    <tr>
-                        <td>Podstawa prawna</td>
-                        <td>Załącznik V CPR (systemy 1+ do 4)</td>
-                        <td>Rozp. delegowane (UE) 2024/2769</td>
-                    </tr>
-                </tbody>
-            </table></div>
-        </div>
-
-        <p>
-            Kluczowa różnica: w Systemie 3 laboratorium samo wykonuje badanie — producent
-            dostaje gotowy wynik. W Systemie 3+ producent jest odpowiedzialny za całą ocenę LCA,
-            a jednostka notyfikowana pełni rolę <strong>walidatora</strong>, sprawdzając
-            czy dane wejściowe są wiarygodne, założenia uzasadnione, a obliczenia zgodne
-            z obowiązującymi regułami (np. EN 15804, PCR).
-        </p>
-
-        <h3>Rola jednostki notyfikowanej w systemie 3+</h3>
-        <p>
-            W systemie 3+ jednostka notyfikowana waliduje ocenę producenta, dane wejściowe, założenia, proces obliczeń i użycie oprogramowania. Zakres obejmuje również wstępną inspekcję zakładu w celu walidacji danych przedsiębiorstwa; określa go <a href="https://eur-lex.europa.eu/eli/reg/2024/3110/oj/pol">załącznik IX pkt 4 do CPR 2024/3110</a>.
-        </p>
-        <p>
-            Weryfikacja deklaracji środowiskowej wyrobu (EPD) w programie i walidacja przez jednostkę notyfikowaną to odrębne procedury. Doświadczenie w weryfikacji EPD nie nadaje statusu jednostki notyfikowanej, a sama EPD nie zastępuje deklaracji właściwości użytkowych i zgodności ani oznakowania CE.
-        </p>
-
-        <h3>Które wyroby będą objęte Systemem 3+?</h3>
-        <p>Właściwy system oceny trzeba ustalić z mającego zastosowanie aktu i specyfikacji. Poniższa wcześniejsza lista branż była prognozą; nie potwierdza kolejności ani dat obowiązków producentów.</p>
-        <ul>
-            <li>Prefabrykaty betonowe</li>
-            <li>Wyroby ze stali konstrukcyjnej</li>
-            <li>Stal zbrojeniowa i sprężająca</li>
-            <li>Cement</li>
-            <li>Wyroby termoizolacyjne</li>
-            <li>Okna, drzwi, bramy i okucia</li>
-        </ul>
-
-        <h3>Kiedy System 3+ zacznie obowiązywać?</h3>
+        <h3>Od kiedy wymagania mają zastosowanie do danego wyrobu?</h3>
 
         <div class="callout callout-warning">
-            <div class="callout-label">Mechanizm wdrożenia — ważne</div>
+            <div class="callout-label">Termin dla rodziny lub kategorii wyrobów</div>
             <p class="callout-body">
-                Według <a href="https://eur-lex.europa.eu/eli/reg/2024/3110/oj/pol">art. 95 ust. 9 CPR 2024/3110</a> wymagania i obowiązki z rozdziałów I–III zaczynają mieć zastosowanie do danej rodziny lub kategorii wyrobów po roku od przyjęcia właściwego aktu wykonawczego z art. 5 ust. 8 albo art. 6 ust. 1, chyba że akt wskazuje późniejszą datę. Wcześniejsze stosowanie specyfikacji jest możliwe od jej wejścia w życie, z przeprowadzeniem procedury prowadzącej do deklaracji właściwości użytkowych i zgodności.
-                <strong>Wycofanie dawnych odniesień jest odrębnym krokiem:</strong> zgodnie z art. 95 ust. 10 Komisja dokonuje go w ciągu roku od rozpoczęcia stosowania tych wymagań i obowiązków. Samo opublikowanie normy przez CEN nie wyznacza tego terminu. Właściwy system oceny trzeba ustalić dla konkretnego wyrobu.
+                Według <a href="https://eur-lex.europa.eu/eli/reg/2024/3110/oj/pol">art. 95 ust. 9 rozporządzenia (UE) 2024/3110</a> wymagania i obowiązki z rozdziałów I–III zaczynają mieć zastosowanie do danej rodziny lub kategorii wyrobów po roku od przyjęcia właściwego aktu wykonawczego z art. 5 ust. 8 albo art. 6 ust. 1, chyba że akt wskazuje późniejszą datę. Wcześniejsze stosowanie specyfikacji jest możliwe od jej wejścia w życie, z przeprowadzeniem procedury prowadzącej do deklaracji właściwości użytkowych i zgodności.
+                <strong>Wycofanie dawnych odniesień jest odrębnym krokiem:</strong> zgodnie z art. 95 ust. 10 Komisja dokonuje go w ciągu roku od rozpoczęcia stosowania tych wymagań i obowiązków. Publikacja normy przez Europejski Komitet Normalizacyjny jest odrębnym etapem. Właściwy system oceny trzeba ustalić dla konkretnego wyrobu.
             </p>
         </div>
 
@@ -339,40 +182,40 @@
             </div>
         </div>
 
-        <h2>Podsumowanie: co wiemy, a czego nie</h2>
+        <h2 id="podsumowanie-co-wiemy-a-czego-nie">Jak ustalić wymagania dla konkretnego wyrobu?</h2>
 
         <div class="card card-lg">
             <div class="portal-table-wrap" tabindex="0" role="region" aria-label="Tabela 2, przewijana poziomo"><table>
                 <thead>
                     <tr>
                         <th>Temat</th>
-                        <th>Status (III 2026)</th>
+                        <th>Podstawa oceny</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
                         <td>EN 15804+A2</td>
-                        <td>Obowiązuje — podstawa wszystkich nowych EPD</td>
+                        <td>Norma określa podstawowe zasady sporządzania deklaracji środowiskowych wyrobów budowlanych. Właściwą wersję wskazują zasady programu.</td>
                     </tr>
                     <tr>
                         <td>EN 15804+A3</td>
-                        <td>Brak formalnego projektu — prace przygotowawcze CEN/TC 350</td>
+                        <td>Przy stosowaniu zmiany normy istotne są jej opublikowane brzmienie i wymagania programu.</td>
                     </tr>
                     <tr>
-                        <td>System AVS 3+</td>
-                        <td>Istnieje prawnie (Rozp. 2024/2769)</td>
+                        <td>System oceny i weryfikacji 3+</td>
+                        <td><a href="https://eur-lex.europa.eu/eli/reg_del/2024/2769/oj/pol">Rozporządzenie delegowane (UE) 2024/2769</a> wprowadziło system 3+ do rozporządzenia (UE) nr 305/2011. W nowym rozporządzeniu zadania systemu określa <a href="https://eur-lex.europa.eu/eli/reg/2024/3110/oj/pol#anx_IX">załącznik IX</a>.</td>
                     </tr>
                     <tr>
-                        <td>Obowiązek GWP w DoPC</td>
-                        <td>Nie obowiązuje — brak nowych hTS</td>
+                        <td>Deklarowanie wpływu na klimat</td>
+                        <td>Zakres deklaracji określa <a href="https://eur-lex.europa.eu/eli/reg/2024/3110/oj/pol#art_15">art. 15 ust. 2–3</a>. Termin dla danej rodziny lub kategorii wyrobów wynika z właściwego aktu wykonawczego i <a href="https://eur-lex.europa.eu/eli/reg/2024/3110/oj/pol#art_95">art. 95 ust. 9</a>.</td>
                     </tr>
                     <tr>
                         <td>Notyfikowane jednostki walidacyjne</td>
-                        <td>Ramy prawne gotowe — brak notyfikowanych podmiotów</td>
+                        <td>W rejestrze Komisji Europejskiej należy sprawdzić konkretną jednostkę oraz zakres jej notyfikacji dla ocenianego wyrobu.</td>
                     </tr>
                     <tr>
-                        <td>Digital Product Passport</td>
-                        <td>Wymaga aktów wykonawczych KE — nieopublikowane</td>
+                        <td>Cyfrowy paszport produktu</td>
+                        <td>Termin obowiązkowego stosowania jest powiązany z wejściem w życie aktu delegowanego ustanawiającego system paszportów (<a href="https://eur-lex.europa.eu/eli/reg/2024/3110/oj/pol#art_75">art. 75 ust. 1</a> i <a href="https://eur-lex.europa.eu/eli/reg/2024/3110/oj/pol#art_80">art. 80 ust. 1</a>).</td>
                     </tr>
                 </tbody>
             </table></div>
@@ -390,14 +233,14 @@
             </details>
 
             <details class="faq-item">
-                <summary class="faq-q">Czy System 3+ zastąpi dotychczasową weryfikację EPD?</summary>
+                <summary class="faq-q">Czy system 3+ zastąpi dotychczasową weryfikację EPD?</summary>
                 <div class="faq-a">
-                    System 3+ określa zadania w ocenie i weryfikacji wymaganej przez CPR. Weryfikacja EPD według zasad programu pozostaje odrębną procedurą. Nie należy zakładać automatycznego zastąpienia jednej procedury drugą ani uznania weryfikatora EPD za jednostkę notyfikowaną.
+                    System 3+ określa zadania w ocenie i weryfikacji na podstawie rozporządzenia o wyrobach budowlanych. Weryfikacja EPD według zasad programu pozostaje odrębną procedurą. Nie należy zakładać automatycznego zastąpienia jednej procedury drugą ani uznania weryfikatora EPD za jednostkę notyfikowaną.
                 </div>
             </details>
 
             <details class="faq-item">
-                <summary class="faq-q">Czy System 3+ dotyczy tylko GWP?</summary>
+                <summary class="faq-q">Czy system 3+ dotyczy wyłącznie wpływu na klimat?</summary>
                 <div class="faq-a">Zakres systemu 3+ należy odczytać z aktu mającego zastosowanie do danej rodziny wyrobów. Sam fakt obliczania wskaźników środowiskowych nie określa obowiązku ani statusu jednostki.</div>
             </details>
 
@@ -409,10 +252,15 @@
 
         <hr class="blog-post-divider">
 
-        <section class="article-sources"><h2>Źródła</h2><ul><li>Rozporządzenie (UE) 2024/3110 Parlamentu Europejskiego i Rady (nowe CPR), Dz.U. UE L 2024;</li><li>Rozporządzenie delegowane (UE) 2024/2769 wprowadzające System AVS 3+;</li><li>EN 15804:2012+A2:2019 — Sustainability of construction works;</li><li>CEN/TC 350, program prac 2024–2026;</li><li>ECO Platform, CEN/TC 350 subgroup on CPR Technical Acquis;</li><li>European Commission DG GROW, Construction Products Regulation implementation.</li></ul></section>
+        <section class="article-sources"><h2>Źródła</h2><ul>
+            <li><a href="https://eur-lex.europa.eu/eli/reg/2024/3110/oj/pol">Rozporządzenie (UE) 2024/3110</a>, art. 10, 15, 75, 80 i 95 oraz załącznik IX pkt 4–5.</li>
+            <li><a href="https://eur-lex.europa.eu/eli/reg_del/2024/2769/oj/pol">Rozporządzenie delegowane (UE) 2024/2769</a>, załączniki I i II.</li>
+            <li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM:2025:772:FIN">Plan prac Komisji Europejskiej COM(2025) 772</a>, sekcja 1.3.8 i tabela 3.</li>
+            <li><a href="https://sklep.pkn.pl/catalogsearch/result/index/?q=15804">Katalog Polskiego Komitetu Normalizacyjnego</a>, PN-EN 15804+A2:2020-03.</li>
+        </ul></section>
 
         <p>
-            Materiał pierwotnie opublikowano 10 marca 2026 r. Opis mechanizmu przejściowego skorygowano 19 października 2026 r. według art. 95 ust. 9–10 CPR. Status norm i obowiązki konkretnego wyrobu wymagają sprawdzenia aktualnych aktów.
+            Materiał pierwotnie opublikowano 10 marca 2026 r. Opis mechanizmu przejściowego skorygowano 19 października 2026 r. według art. 95 ust. 9–10 rozporządzenia (UE) 2024/3110. 6 grudnia 2026 r. skorygowaliśmy także zestawienie zadań i dokumentów w systemach 3 i 3+.
         </p>
     </div>
 </body>
