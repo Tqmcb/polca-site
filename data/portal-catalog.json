@@ -4088,9 +4088,9 @@
           "url": "https://icimb.lukasiewicz.gov.pl/wp-content/uploads/sites/46/2025/12/pdf51.pdf#page=9"
         }
       ],
-      "limitations": "Deklaracje pochodzą od dwóch producentów. Mediana czterech deklaracji rur z PP również wynosi 2,41 kg CO₂e/kg. Deklaracje nie podają masy rury na 1 m, dlatego wartości na 1 m nie wyznaczono. Wartość nie dotyczy studzienek i komór.",
+      "limitations": "Deklaracje pochodzą od dwóch producentów. Mediana czterech deklaracji rur z PP również wynosi 2,41 kg CO₂e/kg. Deklaracje nie podają masy 1 m rury, dlatego wartości na 1 m nie wyznaczono. Wartość nie dotyczy studzienek ani komór. Deklaracje ITB-EPD nr 803/2025 i 805/2025 obejmują łącznie rury i kształtki.",
       "publication_year": 2026,
-      "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze sześciu deklaracji. Wszystkie deklaracje podają wynik na 1 kg. Dla deklaracji Łukasiewicz-ICiMB wynik obliczono jako sumę wyników modułów A1, A2 i A3.",
+      "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze sześciu deklaracji. Wszystkie deklaracje podają wynik na 1 kg. Dla deklaracji wydanych przez Łukasiewicz-ICiMB wynik A1–A3 obliczono jako sumę wyników modułów A1, A2 i A3.",
       "value": 2.41,
       "cpr_family_ids": [
         18
@@ -4108,7 +4108,7 @@
       "year_type": "publication",
       "status_id": "reference",
       "status_label": "Wartość referencyjna",
-      "description": "Mediana wyników A1–A3 z deklaracji środowiskowych stalowych grzejników płytowych czterech producentów, w tym Purmo z zakładu w Rybniku. Wyniki wynoszą od 2,66 do 2,90 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+      "description": "Mediana wyników A1–A3 z deklaracji środowiskowych stalowych grzejników płytowych czterech producentów, w tym z deklaracji Purmo dla zakładu w Rybniku. Wyniki wynoszą od 2,66 do 2,90 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
       "href": "/dane/polca-steel-panel-radiator-eu-median-2026.html",
       "unit": "kg CO₂e/kg",
       "boundary": "A1–A3",
@@ -4187,7 +4187,7 @@
         {
           "name": "EPD-IES-0028477",
           "type": "manufacturer_epd",
-          "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Grzejnik łazienkowy, inny wyrób.",
+          "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Dotyczy grzejnika łazienkowego, nie płytowego.",
           "manufacturer": "Zehnder, Bolesławiec",
           "product": "grzejnik łazienkowy malowany",
           "source_valid_until": "2031-03-02",
@@ -4197,7 +4197,7 @@
       ],
       "limitations": "Dane zastępcze: trzy z czterech deklaracji dotyczą zakładów spoza Polski. Wynik deklaracji Purmo z zakładu w Rybniku (2,80 kg CO₂e/kg) różni się od mediany o mniej niż 1%. Deklaracje nie podają wyniku na sztukę ani na 1 kW mocy cieplnej.",
       "publication_year": 2026,
-      "methodology_note": "W Polsce jest jedna deklaracja stalowych grzejników płytowych, dlatego przyjęto medianę deklaracji czterech producentów, po jednej deklaracji na producenta. Stelrad ma siedem deklaracji dla odmian grzejników; przyjęto deklarację, której wynik równa się medianie tych siedmiu wyników. Wszystkie deklaracje podają wynik na 1 kg.",
+      "methodology_note": "Dla zakładów w Polsce dostępna jest jedna deklaracja stalowych grzejników płytowych, dlatego wartość wyznaczono jako medianę deklaracji czterech producentów, po jednej deklaracji na producenta. Stelrad opublikował siedem deklaracji dla różnych odmian grzejników; przyjęto deklarację, której wynik jest równy medianie tych siedmiu wyników. Wszystkie deklaracje podają wynik na 1 kg.",
       "value": 2.82,
       "cpr_family_ids": [
         27
@@ -4215,12 +4215,12 @@
       "year_type": "publication",
       "status_id": "reference",
       "status_label": "Wartość referencyjna",
-      "description": "Mediana wyników A1–A3 z sześciu europejskich deklaracji środowiskowych klap przeciwpożarowych według EN 15650, pięciu producentów. Wyniki wynoszą od 2,42 do 5,10 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+      "description": "Mediana wyników A1–A3 z sześciu deklaracji środowiskowych klap przeciwpożarowych według EN 15650 z zakładów pięciu producentów w Niemczech, Szwecji, Chorwacji i Hiszpanii. Wyniki wynoszą od 2,42 do 5,10 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
       "href": "/dane/polca-fire-damper-eu-median-2026.html",
       "unit": "kg CO₂e/kg",
       "boundary": "A1–A3",
       "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
-      "source_name": "Mediana sześciu EPD: TROX, Bevent Rasch (dwie), Swegon (Klimaoprema), Ekovent, Koolair",
+      "source_name": "Mediana sześciu EPD: TROX, Bevent Rasch (dwie deklaracje), Klimaoprema (Swegon), Ekovent, Koolair",
       "source_url": "https://epd-global.com/getfile.php/1350669-1704208407/EPDer/Byggevarer/NEPD-5678-4958_FKR-EU.pdf#page=8",
       "formats": [
         "JSON"
@@ -4332,9 +4332,9 @@
           "url": "https://www.itb.pl/wp-content/uploads/2025/03/ITB-EPD_687_Fabryka-Armatur-JAFAR-S.A.-Water-supply-sewage-industrial-gas-and-fire-protection-fittings.pdf#page=20"
         }
       ],
-      "limitations": "Wartość wyznaczono na podstawie deklaracji zakładów spoza Polski; przy energii elektrycznej z polskiej sieci wynik modułu A3 może być wyższy. Wynik zależy od udziału napędu w masie klapy. Wartość nie dotyczy czujek, tryskaczy, hydrantów ani kurtyn dymowych.",
+      "limitations": "Wartość wyznaczono na podstawie deklaracji zakładów spoza Polski. Przy zasilaniu zakładu energią elektryczną z polskiej sieci wynik modułu A3 może być wyższy. Wynik zależy od udziału napędu w masie klapy. Wartość nie dotyczy czujek, tryskaczy, hydrantów ani kurtyn dymowych.",
       "publication_year": 2026,
-      "methodology_note": "W dniu opracowania nie były dostępne deklaracje środowiskowe klap przeciwpożarowych z zakładów w Polsce. Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze sześciu deklaracji. Wyniki deklarowane na sztukę przeliczono na 1 kg na podstawie masy podanej w deklaracji.",
+      "methodology_note": "W dniu opracowania nie były dostępne deklaracje środowiskowe klap przeciwpożarowych z zakładów w Polsce. Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze sześciu deklaracji. Wyniki deklarowane na sztukę przeliczono na 1 kg na podstawie masy klapy podanej w deklaracji.",
       "value": 3.96,
       "cpr_family_ids": [
         10
@@ -4344,7 +4344,7 @@
     },
     {
       "id": "POLCA-CU-PVC-CABLE-PL-MEDIAN-2026",
-      "title": "Kable z żyłami miedzianymi w izolacji PVC — mediana EPD zakładu w Polsce",
+      "title": "Kable i przewody z żyłami miedzianymi w izolacji PVC — mediana EPD zakładu w Polsce",
       "kind": "dataset",
       "category_id": "materialy",
       "category_label": "Materiały",
@@ -4352,12 +4352,12 @@
       "year_type": "publication",
       "status_id": "reference",
       "status_label": "Wartość referencyjna",
-      "description": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych kabli z żyłami miedzianymi w izolacji PVC 5×10 mm² z zakładu NKT w Warszowicach. Wartość dotyczy 1 kg kabla. Moduł D nie jest uwzględniony.",
+      "description": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych kabli i przewodów 5×10 mm² z żyłami miedzianymi w izolacji PVC z zakładu NKT w Warszowicach. Wyniki wynoszą od 5,70 do 6,03 kg CO₂e/kg kabla. Moduł D nie jest uwzględniony.",
       "href": "/dane/polca-cu-pvc-cable-pl-median-2026.html",
       "unit": "kg CO₂e/kg",
       "boundary": "A1–A3",
       "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
-      "source_name": "Mediana trzech EPD NKT (Warszowice)",
+      "source_name": "Mediana trzech EPD: NKT (Warszowice)",
       "source_url": "https://www.epd-global.com/getfile.php/13270251-1787437445/EPDer/Byggevarer/Elektronisk/NEPD-5083-4420_YKY-zo--0-6-1-kV-5x10.pdf#page=6",
       "formats": [
         "JSON"
@@ -4422,7 +4422,7 @@
         {
           "name": "NEPD-17460-21847",
           "type": "manufacturer_epd",
-          "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Miedź według deklaracji dostawcy walcówki.",
+          "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Dla miedzi przyjęto wskaźnik z deklaracji dostawcy walcówki.",
           "manufacturer": "NKT, Warszowice",
           "product": "kabel bezhalogenowy 3G2,5",
           "source_valid_until": "2031-08-25",
@@ -4430,9 +4430,9 @@
           "url": "https://www.epd-global.com/getfile.php/13280615-1787662428/EPDer/Byggevarer/Elektronisk/NEPD-17460-21847_HXJ-NOIKLX-Xtra-NHXMH-J-3G2-5.pdf#page=7"
         }
       ],
-      "limitations": "Deklaracje pochodzą od jednego producenta. Wynik zależy głównie od udziału i pochodzenia miedzi. Nowsze deklaracje NKT z 2026 r., w których przyjęto miedź według deklaracji dostawcy walcówki, dają 2,0–2,4 kg CO₂e na 1 kg kabla. Wartość nie dotyczy kabli z żyłami aluminiowymi ani kabli światłowodowych.",
+      "limitations": "Deklaracje pochodzą od jednego producenta. Wynik zależy głównie od udziału i pochodzenia miedzi. W deklaracjach NKT z 2026 r. dla kabli bezhalogenowych przyjęto dla miedzi wskaźnik z deklaracji dostawcy walcówki; wyniki wynoszą w nich od 2,0 do 2,4 kg CO₂e/kg kabla. Wartość 5,90 kg CO₂e/kg dotyczy kabli, dla których dostawca nie wykazał miedzi o obniżonym śladzie węglowym. Wartość nie dotyczy kabli z żyłami aluminiowymi ani kabli światłowodowych.",
       "publication_year": 2026,
-      "methodology_note": "Deklaracje podają wynik na 1 m kabla. Wynik przeliczono na 1 kg na podstawie masy kabla podanej w deklaracji (0,70–0,74 kg/m). Dla kabla 5×10 mm² wynik na 1 m wynosi 4,22–4,31 kg CO₂e/m.",
+      "methodology_note": "Wartość jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji. Deklaracje podają wynik na 1 m kabla; wyniki przeliczono na 1 kg na podstawie masy kabla podanej w deklaracji (0,70–0,74 kg/m). Dla kabla 5×10 mm² wyniki na 1 m wynoszą od 4,22 do 4,31 kg CO₂e/m.",
       "value": 5.9,
       "cpr_family_ids": [
         31
@@ -4450,7 +4450,7 @@
       "year_type": "publication",
       "status_id": "reference",
       "status_label": "Wartość referencyjna",
-      "description": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych łączników ze stali węglowej (wkręty i kotwy) z zakładów Wkręt-met i Rawlplug w Polsce. Wyniki wynoszą od 2,39 do 2,74 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+      "description": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych łączników ze stali węglowej (wkrętów i kotew) z zakładów Wkręt-met i Rawlplug w Polsce. Wyniki wynoszą od 2,39 do 2,74 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
       "href": "/dane/polca-steel-fastener-pl-median-2026.html",
       "unit": "kg CO₂e/kg",
       "boundary": "A1–A3",
@@ -4520,17 +4520,27 @@
         {
           "name": "ITB-EPD nr 922/2026",
           "type": "manufacturer_epd",
-          "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Kotwy ze stali węglowej, nierdzewnej i mosiądzu.",
+          "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Kotwy ze stali węglowej, ze stali nierdzewnej i z mosiądzu.",
           "manufacturer": "Wkręt-met, Kuźnica Kiedrzyńska i Wanaty",
           "product": "kotwy średnionośne i łączniki rozporowe",
           "source_valid_until": "2031-02-27",
           "gwp_total_kg_co2e": 3.08,
           "url": "https://www.itb.pl/wp-content/uploads/2026/05/ITB-EPD_922_Wkret-met-Sp.-z-o.o.-Medium-load-anchors-and-expansion-fasteners.pdf#page=7"
+        },
+        {
+          "name": "02-10/2025 (Łukasiewicz-ICiMB)",
+          "type": "manufacturer_epd",
+          "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Kotwa ze stali nierdzewnej.",
+          "manufacturer": "Rawlplug, Łańcut",
+          "product": "kotwa mechaniczna R-HPTIII-A4",
+          "source_valid_until": "2030-10-02",
+          "gwp_total_kg_co2e": 5.43,
+          "url": "https://lukasiewicz.gov.pl/wp-content/uploads/sites/46/2026/07/EPD_02-10-2025_Rawlplug-S.A._Mechanical-anchor-R-HPTIII-A4_02.10.2025.pdf#page=12"
         }
       ],
-      "limitations": "Deklaracje pochodzą od dwóch producentów. Wartość nie dotyczy łączników ze stali nierdzewnej, łączników z tworzywem ani kotew chemicznych; ich wyniki są wyższe (3,0–5,4 kg CO₂e/kg). Deklaracji ITB 661/2024 (zestawy śrub HV) i ITB 651/2024 (gwoździe) nie uwzględniono, ponieważ wynik GWP-total różni się w nich od sumy GWP-fossil, GWP-biogenic i GWP-luluc o ponad 2,5%.",
+      "limitations": "Deklaracje pochodzą od dwóch producentów. Wartość nie dotyczy łączników ze stali nierdzewnej, łączników z elementami z tworzywa sztucznego ani kotew chemicznych. Wyniki deklaracji tych wyrobów są wyższe (3,0–5,4 kg CO₂e/kg). Deklaracji ITB-EPD nr 661/2024 (zestawy śrub HV) i ITB-EPD nr 651/2024 (gwoździe) nie uwzględniono, ponieważ wynik GWP-total różni się w nich od sumy GWP-fossil, GWP-biogenic i GWP-luluc o ponad 2,5%.",
       "publication_year": 2026,
-      "methodology_note": "Wartość jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji. Wszystkie deklaracje podają wynik na 1 kg. Dla deklaracji Łukasiewicz-ICiMB wynik obliczono jako sumę wyników modułów A1, A2 i A3.",
+      "methodology_note": "Wartość jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji. Wszystkie deklaracje podają wynik na 1 kg. Dla deklaracji wydanych przez Łukasiewicz-ICiMB wynik A1–A3 obliczono jako sumę wyników modułów A1, A2 i A3.",
       "value": 2.43,
       "cpr_family_ids": [
         33
@@ -4548,7 +4558,7 @@
       "year_type": "publication",
       "status_id": "reference",
       "status_label": "Wartość referencyjna",
-      "description": "Mediana wyników A1–A3 z trzech deklaracji środowiskowych stalowych drabin i wyrobów bezpieczeństwa dachowego producentów z Finlandii i Szwecji. Wyniki wynoszą od 2,66 do 4,16 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+      "description": "Mediana wyników A1–A3 z trzech deklaracji środowiskowych stalowych drabin i wyrobów bezpieczeństwa dachowego z zakładów w Finlandii i Szwecji. Wyniki wynoszą od 2,66 do 4,16 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
       "href": "/dane/polca-steel-ladder-eu-median-2026.html",
       "unit": "kg CO₂e/kg",
       "boundary": "A1–A3",
@@ -4589,7 +4599,7 @@
           "type": "manufacturer_epd",
           "role": "Wynik A1–A3 uwzględniony w medianie.",
           "manufacturer": "Eltel Networks, Salo (Finlandia)",
-          "product": "stalowe drabiny bezpieczeństwa ocynkowane, średnio 21,1 kg/szt.; 56,2 kg CO₂e/szt.",
+          "product": "ocynkowane stalowe drabiny bezpieczeństwa, średnio 21,1 kg/szt.; 56,2 kg CO₂e/szt.",
           "source_valid_until": "2028-12-13",
           "gwp_total_kg_co2e": 2.66,
           "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/a7d2695b-3a02-4241-7b47-08db9241f6b6/Documents#page=12"
@@ -4615,9 +4625,9 @@
           "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/f146f6d7-8cf2-4ca7-230a-08dc685f6882/Documents#page=8"
         }
       ],
-      "limitations": "Dane zastępcze spoza Polski. Tylko deklaracja Eltel dotyczy wyłącznie drabin; deklaracje Piristeel i CW Lundberg podają średni wynik grupy wyrobów bezpieczeństwa dachowego o zbliżonym składzie, w tym drabin, ław kominiarskich i płotków przeciwśniegowych. Wartość nie dotyczy drabin aluminiowych ani schodów strychowych.",
+      "limitations": "Dane zastępcze: deklaracje dotyczą zakładów spoza Polski. Deklaracja Eltel dotyczy wyłącznie drabin. Deklaracje Piristeel i CW Lundberg podają średni wynik dla grupy wyrobów bezpieczeństwa dachowego o zbliżonym składzie materiałowym, w tym drabin, ław kominiarskich i płotków przeciwśniegowych. Wartość nie dotyczy drabin aluminiowych ani schodów strychowych.",
       "publication_year": 2026,
-      "methodology_note": "W dniu opracowania nie były dostępne deklaracje środowiskowe drabin mocowanych na stałe z zakładów w Polsce. Przyjęto jedną deklarację na producenta. Wynik deklaracji Eltel, podany na sztukę, przeliczono na 1 kg na podstawie średniej masy 21,1 kg.",
+      "methodology_note": "W dniu opracowania nie były dostępne deklaracje środowiskowe drabin mocowanych na stałe z zakładów w Polsce. Przyjęto jedną deklarację na producenta. Wynik deklaracji Eltel, podany na sztukę, przeliczono na 1 kg na podstawie średniej masy drabiny 21,1 kg.",
       "value": 2.89,
       "cpr_family_ids": [
         36

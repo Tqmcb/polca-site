@@ -1112,7 +1112,7 @@
       "status_id": "reference",
       "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
       "boundary": "A1–A3",
-      "description": "Mediana wyników A1–A3 z deklaracji środowiskowych stalowych grzejników płytowych czterech producentów, w tym Purmo z zakładu w Rybniku. Wyniki wynoszą od 2,66 do 2,90 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+      "description": "Mediana wyników A1–A3 z deklaracji środowiskowych stalowych grzejników płytowych czterech producentów, w tym z deklaracji Purmo dla zakładu w Rybniku. Wyniki wynoszą od 2,66 do 2,90 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
       "methodology_href": "/wyroby/27.html",
       "keywords": [
         "POLCA-STEEL-PANEL-RADIATOR-EU-MEDIAN-2026",
@@ -1131,7 +1131,7 @@
       "status_id": "reference",
       "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
       "boundary": "A1–A3",
-      "description": "Mediana wyników A1–A3 z sześciu europejskich deklaracji środowiskowych klap przeciwpożarowych według EN 15650, pięciu producentów. Wyniki wynoszą od 2,42 do 5,10 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+      "description": "Mediana wyników A1–A3 z sześciu deklaracji środowiskowych klap przeciwpożarowych według EN 15650 z zakładów pięciu producentów w Niemczech, Szwecji, Chorwacji i Hiszpanii. Wyniki wynoszą od 2,42 do 5,10 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
       "methodology_href": "/wyroby/10.html",
       "keywords": [
         "POLCA-FIRE-DAMPER-EU-MEDIAN-2026",
@@ -1144,13 +1144,13 @@
       "include_source_trace": true
     },
     "POLCA-CU-PVC-CABLE-PL-MEDIAN-2026": {
-      "title": "Kable z żyłami miedzianymi w izolacji PVC — mediana EPD zakładu w Polsce",
+      "title": "Kable i przewody z żyłami miedzianymi w izolacji PVC — mediana EPD zakładu w Polsce",
       "category_id": "materialy",
       "year_type": "publication",
       "status_id": "reference",
       "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
       "boundary": "A1–A3",
-      "description": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych kabli z żyłami miedzianymi w izolacji PVC 5×10 mm² z zakładu NKT w Warszowicach. Wartość dotyczy 1 kg kabla. Moduł D nie jest uwzględniony.",
+      "description": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych kabli i przewodów 5×10 mm² z żyłami miedzianymi w izolacji PVC z zakładu NKT w Warszowicach. Wyniki wynoszą od 5,70 do 6,03 kg CO₂e/kg kabla. Moduł D nie jest uwzględniony.",
       "methodology_href": "/wyroby/31.html",
       "keywords": [
         "POLCA-CU-PVC-CABLE-PL-MEDIAN-2026",
@@ -1170,7 +1170,7 @@
       "status_id": "reference",
       "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
       "boundary": "A1–A3",
-      "description": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych łączników ze stali węglowej (wkręty i kotwy) z zakładów Wkręt-met i Rawlplug w Polsce. Wyniki wynoszą od 2,39 do 2,74 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+      "description": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych łączników ze stali węglowej (wkrętów i kotew) z zakładów Wkręt-met i Rawlplug w Polsce. Wyniki wynoszą od 2,39 do 2,74 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
       "methodology_href": "/wyroby/33.html",
       "keywords": [
         "POLCA-STEEL-FASTENER-PL-MEDIAN-2026",
@@ -1190,7 +1190,7 @@
       "status_id": "reference",
       "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
       "boundary": "A1–A3",
-      "description": "Mediana wyników A1–A3 z trzech deklaracji środowiskowych stalowych drabin i wyrobów bezpieczeństwa dachowego producentów z Finlandii i Szwecji. Wyniki wynoszą od 2,66 do 4,16 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+      "description": "Mediana wyników A1–A3 z trzech deklaracji środowiskowych stalowych drabin i wyrobów bezpieczeństwa dachowego z zakładów w Finlandii i Szwecji. Wyniki wynoszą od 2,66 do 4,16 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
       "methodology_href": "/wyroby/36.html",
       "keywords": [
         "POLCA-STEEL-LADDER-EU-MEDIAN-2026",

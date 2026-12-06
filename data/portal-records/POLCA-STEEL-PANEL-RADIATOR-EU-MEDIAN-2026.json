@@ -11,7 +11,7 @@
     "year_type": "publication",
     "status_id": "reference",
     "status_label": "Wartość referencyjna",
-    "description": "Mediana wyników A1–A3 z deklaracji środowiskowych stalowych grzejników płytowych czterech producentów, w tym Purmo z zakładu w Rybniku. Wyniki wynoszą od 2,66 do 2,90 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+    "description": "Mediana wyników A1–A3 z deklaracji środowiskowych stalowych grzejników płytowych czterech producentów, w tym z deklaracji Purmo dla zakładu w Rybniku. Wyniki wynoszą od 2,66 do 2,90 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
     "href": "/dane/polca-steel-panel-radiator-eu-median-2026.html",
     "unit": "kg CO₂e/kg",
     "boundary": "A1–A3",
@@ -90,7 +90,7 @@
       {
         "name": "EPD-IES-0028477",
         "type": "manufacturer_epd",
-        "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Grzejnik łazienkowy, inny wyrób.",
+        "role": "Do porównania; nie użyto jej do wyznaczenia wartości. Dotyczy grzejnika łazienkowego, nie płytowego.",
         "manufacturer": "Zehnder, Bolesławiec",
         "product": "grzejnik łazienkowy malowany",
         "source_valid_until": "2031-03-02",
@@ -100,7 +100,7 @@
     ],
     "limitations": "Dane zastępcze: trzy z czterech deklaracji dotyczą zakładów spoza Polski. Wynik deklaracji Purmo z zakładu w Rybniku (2,80 kg CO₂e/kg) różni się od mediany o mniej niż 1%. Deklaracje nie podają wyniku na sztukę ani na 1 kW mocy cieplnej.",
     "publication_year": 2026,
-    "methodology_note": "W Polsce jest jedna deklaracja stalowych grzejników płytowych, dlatego przyjęto medianę deklaracji czterech producentów, po jednej deklaracji na producenta. Stelrad ma siedem deklaracji dla odmian grzejników; przyjęto deklarację, której wynik równa się medianie tych siedmiu wyników. Wszystkie deklaracje podają wynik na 1 kg.",
+    "methodology_note": "Dla zakładów w Polsce dostępna jest jedna deklaracja stalowych grzejników płytowych, dlatego wartość wyznaczono jako medianę deklaracji czterech producentów, po jednej deklaracji na producenta. Stelrad opublikował siedem deklaracji dla różnych odmian grzejników; przyjęto deklarację, której wynik jest równy medianie tych siedmiu wyników. Wszystkie deklaracje podają wynik na 1 kg.",
     "value": 2.82,
     "cpr_family_ids": [
       27

@@ -109,9 +109,9 @@
         "url": "https://icimb.lukasiewicz.gov.pl/wp-content/uploads/sites/46/2025/12/pdf51.pdf#page=9"
       }
     ],
-    "limitations": "Deklaracje pochodzą od dwóch producentów. Mediana czterech deklaracji rur z PP również wynosi 2,41 kg CO₂e/kg. Deklaracje nie podają masy rury na 1 m, dlatego wartości na 1 m nie wyznaczono. Wartość nie dotyczy studzienek i komór.",
+    "limitations": "Deklaracje pochodzą od dwóch producentów. Mediana czterech deklaracji rur z PP również wynosi 2,41 kg CO₂e/kg. Deklaracje nie podają masy 1 m rury, dlatego wartości na 1 m nie wyznaczono. Wartość nie dotyczy studzienek ani komór. Deklaracje ITB-EPD nr 803/2025 i 805/2025 obejmują łącznie rury i kształtki.",
     "publication_year": 2026,
-    "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze sześciu deklaracji. Wszystkie deklaracje podają wynik na 1 kg. Dla deklaracji Łukasiewicz-ICiMB wynik obliczono jako sumę wyników modułów A1, A2 i A3.",
+    "methodology_note": "Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze sześciu deklaracji. Wszystkie deklaracje podają wynik na 1 kg. Dla deklaracji wydanych przez Łukasiewicz-ICiMB wynik A1–A3 obliczono jako sumę wyników modułów A1, A2 i A3.",
     "value": 2.41,
     "cpr_family_ids": [
       18

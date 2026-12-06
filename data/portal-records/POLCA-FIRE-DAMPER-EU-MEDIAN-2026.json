@@ -11,12 +11,12 @@
     "year_type": "publication",
     "status_id": "reference",
     "status_label": "Wartość referencyjna",
-    "description": "Mediana wyników A1–A3 z sześciu europejskich deklaracji środowiskowych klap przeciwpożarowych według EN 15650, pięciu producentów. Wyniki wynoszą od 2,42 do 5,10 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+    "description": "Mediana wyników A1–A3 z sześciu deklaracji środowiskowych klap przeciwpożarowych według EN 15650 z zakładów pięciu producentów w Niemczech, Szwecji, Chorwacji i Hiszpanii. Wyniki wynoszą od 2,42 do 5,10 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
     "href": "/dane/polca-fire-damper-eu-median-2026.html",
     "unit": "kg CO₂e/kg",
     "boundary": "A1–A3",
     "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
-    "source_name": "Mediana sześciu EPD: TROX, Bevent Rasch (dwie), Swegon (Klimaoprema), Ekovent, Koolair",
+    "source_name": "Mediana sześciu EPD: TROX, Bevent Rasch (dwie deklaracje), Klimaoprema (Swegon), Ekovent, Koolair",
     "source_url": "https://epd-global.com/getfile.php/1350669-1704208407/EPDer/Byggevarer/NEPD-5678-4958_FKR-EU.pdf#page=8",
     "formats": [
       "JSON"
@@ -128,9 +128,9 @@
         "url": "https://www.itb.pl/wp-content/uploads/2025/03/ITB-EPD_687_Fabryka-Armatur-JAFAR-S.A.-Water-supply-sewage-industrial-gas-and-fire-protection-fittings.pdf#page=20"
       }
     ],
-    "limitations": "Wartość wyznaczono na podstawie deklaracji zakładów spoza Polski; przy energii elektrycznej z polskiej sieci wynik modułu A3 może być wyższy. Wynik zależy od udziału napędu w masie klapy. Wartość nie dotyczy czujek, tryskaczy, hydrantów ani kurtyn dymowych.",
+    "limitations": "Wartość wyznaczono na podstawie deklaracji zakładów spoza Polski. Przy zasilaniu zakładu energią elektryczną z polskiej sieci wynik modułu A3 może być wyższy. Wynik zależy od udziału napędu w masie klapy. Wartość nie dotyczy czujek, tryskaczy, hydrantów ani kurtyn dymowych.",
     "publication_year": 2026,
-    "methodology_note": "W dniu opracowania nie były dostępne deklaracje środowiskowe klap przeciwpożarowych z zakładów w Polsce. Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze sześciu deklaracji. Wyniki deklarowane na sztukę przeliczono na 1 kg na podstawie masy podanej w deklaracji.",
+    "methodology_note": "W dniu opracowania nie były dostępne deklaracje środowiskowe klap przeciwpożarowych z zakładów w Polsce. Wartość jest średnią dwóch środkowych wyników w uporządkowanym zbiorze sześciu deklaracji. Wyniki deklarowane na sztukę przeliczono na 1 kg na podstawie masy klapy podanej w deklaracji.",
     "value": 3.96,
     "cpr_family_ids": [
       10
