@@ -972,7 +972,7 @@
       "status_id": "reference",
       "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
       "boundary": "A1–A3",
-      "description": "Mediana wyników A1–A3 z czterech ważnych deklaracji środowiskowych płytek ceramicznych z zakładów w Polsce. Wyniki wynoszą od 528 do 624 kg CO₂e/t; dla gresu o masie 19,1 kg/m² wartość odpowiada 10,8 kg CO₂e/m². Moduł D nie jest uwzględniony.",
+      "description": "Mediana wyników A1–A3 z czterech ważnych deklaracji środowiskowych płytek ceramicznych z zakładów w Polsce. Wyniki wynoszą od 528 do 624 kg CO₂e/t; dla gresu o masie 19,1 kg/m² mediana odpowiada 10,8 kg CO₂e/m². Moduł D nie jest uwzględniony.",
       "methodology_href": "/wyroby/19.html",
       "keywords": [
         "POLCA-CERAMIC-TILE-PL-MEDIAN-2026",
@@ -992,7 +992,7 @@
       "status_id": "reference",
       "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
       "boundary": "A1–A3",
-      "description": "Wynik A1–A3 deklaracji środowiskowej Geberit dla ceramiki sanitarnej, średnia z dziesięciu zakładów, w tym w Kole i Włocławku. Dla miski ustępowej wiszącej o masie 19 kg wartość odpowiada 23,8 kg CO₂e. Moduł D nie jest uwzględniony.",
+      "description": "Wynik A1–A3 deklaracji środowiskowej Geberit dla 1 kg ceramiki sanitarnej: średnia z dziesięciu zakładów, w tym w Kole i we Włocławku. Dla miski ustępowej wiszącej o masie 19 kg wartość odpowiada 23,8 kg CO₂e. Moduł D nie jest uwzględniony.",
       "methodology_href": "/wyroby/11.html",
       "keywords": [
         "POLCA-SANITARY-CERAMIC-GEBERIT-PROXY-2026",
@@ -1012,7 +1012,7 @@
       "status_id": "reference",
       "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
       "boundary": "A1–A3",
-      "description": "Mediana wyników A1–A3 z trzech europejskich deklaracji wzorcowych dla silikonowych mas uszczelniających do złączy. Deklaracje podają wynik najmniej korzystnego wyrobu w grupie. Moduł D nie jest uwzględniony.",
+      "description": "Mediana wyników A1–A3 z trzech europejskich deklaracji wzorcowych dla silikonowych mas uszczelniających do złączy. Deklaracje podają wynik najmniej korzystnego wyrobu w grupie. Wyniki wynoszą od 5,31 do 7,48 kg CO₂e/kg.",
       "methodology_href": "/wyroby/32.html",
       "keywords": [
         "POLCA-SILICONE-SEALANT-EU-MODEL-2026",

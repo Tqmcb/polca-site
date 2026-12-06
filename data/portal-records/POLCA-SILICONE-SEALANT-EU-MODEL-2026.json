@@ -11,7 +11,7 @@
     "year_type": "publication",
     "status_id": "reference",
     "status_label": "Wartość referencyjna",
-    "description": "Mediana wyników A1–A3 z trzech europejskich deklaracji wzorcowych dla silikonowych mas uszczelniających do złączy. Deklaracje podają wynik najmniej korzystnego wyrobu w grupie. Moduł D nie jest uwzględniony.",
+    "description": "Mediana wyników A1–A3 z trzech europejskich deklaracji wzorcowych dla silikonowych mas uszczelniających do złączy. Deklaracje podają wynik najmniej korzystnego wyrobu w grupie. Wyniki wynoszą od 5,31 do 7,48 kg CO₂e/kg.",
     "href": "/dane/polca-silicone-sealant-eu-model-2026.html",
     "unit": "kg CO₂e/kg",
     "boundary": "A1–A3",
@@ -79,9 +79,9 @@
         "url": "https://epd-online.com/Epd/PdfDownload?id=15722&stat=true#page=7"
       }
     ],
-    "limitations": "Dane zastępcze: deklaracje wzorcowe podają wynik najmniej korzystnego wyrobu w grupie, więc dla typowego wyrobu wartość jest zawyżona. Masy akrylowe mają wyraźnie niższy wynik, a masy hybrydowe zbliżony, dlatego wartości nie należy stosować do innych typów mas. Deklaracje tracą ważność 30.08.2027.",
+    "limitations": "Dane zastępcze: deklaracje wzorcowe podają wynik najmniej korzystnego wyrobu w grupie, dlatego dla typowego wyrobu wartość jest zawyżona. Masy akrylowe mają wyraźnie niższy wynik, a masy hybrydowe wynik zbliżony. Wartości nie należy jednak stosować do mas innych niż silikonowe. Deklaracje są ważne do 30 sierpnia 2027 r.",
     "publication_year": 2026,
-    "methodology_note": "Nie ma deklaracji środowiskowych mas uszczelniających z zakładów w Polsce. Wartość jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji wzorcowych, które różnią się zawartością lotnych związków organicznych. Wszystkie deklaracje podają wynik na 1 kg.",
+    "methodology_note": "Nie ma deklaracji środowiskowych mas uszczelniających z zakładów w Polsce. Wartość jest środkowym wynikiem w uporządkowanym zbiorze trzech deklaracji wzorcowych dla grup 1, 2 i 3 mas silikonowych. Wszystkie deklaracje podają wynik na 1 kg.",
     "value": 6.82,
     "cpr_family_ids": [
       32
