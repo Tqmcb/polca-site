@@ -4,7 +4,7 @@ from html import escape
 
 from atlas_projection import WIDTH, HEIGHT, project, projection
 
-ATLAS_HEAD = ('<link rel="stylesheet" href="/assets/atlas.css?v=20261206c">'
+ATLAS_HEAD = ('<link rel="stylesheet" href="/assets/atlas.css?v=20261206d">'
               '<script src="/js/atlas.js?v=20261203" defer></script>')
 # These offsets position type only. Points always use the source coordinates.
 CITY_LABELS = {
@@ -44,7 +44,7 @@ THEMES = (
 def draw_map(geography, topics):
     params = projection(geography['country']['coordinates'][0])
     items = {item['id']: item for item in topics['items']}
-    drawing = [f'<image href="/images/polca-atlas-fizyczny.webp" width="{WIDTH}" height="{HEIGHT}"/>']
+    drawing = [f'<image href="/images/polca-atlas-fizyczny.webp?v=20261206d" width="{WIDTH}" height="{HEIGHT}"/>']
     grid = []
     for lon in (16, 20, 24):
         x, _ = project(lon, 52, params)
