@@ -94,7 +94,7 @@
     "independent_comparison": [
       {
         "source": "ÖKOBAUDAT",
-        "type": "association",
+        "type": "template",
         "dataset_name": "Floatglas",
         "data_provider": "Bundesverband Flachglas, Europa 2024 (EF 3.0)",
         "uuid": "e94dbfcc-56f2-4e55-8e0e-c2e8a2b576ae",

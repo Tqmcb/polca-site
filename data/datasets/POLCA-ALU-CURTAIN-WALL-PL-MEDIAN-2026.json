@@ -60,19 +60,6 @@
     "independent_comparison": [
       {
         "source": "ÖKOBAUDAT",
-        "type": "generic",
-        "dataset_name": "Pfosten-Riegel-Konstruktion aus Aluminium",
-        "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
-        "uuid": "f18ac191-cfcc-4068-a6c5-38ba25442d9b",
-        "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/f18ac191-cfcc-4068-a6c5-38ba25442d9b?format=html",
-        "declared_result": "1 m (5,7 kg): 56,11 kg CO₂e",
-        "gwp_total_kg_co2e": 9.84,
-        "difference_pct": 28,
-        "note": "Zbiór obejmuje sam profil aluminiowy.",
-        "retrieved_at": "2026-12-07"
-      },
-      {
-        "source": "ÖKOBAUDAT",
         "type": "association",
         "dataset_name": "Vorhangfassade Aluminium",
         "data_provider": "VFF (niemieckie stowarzyszenie producentów okien i fasad), Europa 2025",

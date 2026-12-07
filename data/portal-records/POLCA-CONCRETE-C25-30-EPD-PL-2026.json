@@ -127,7 +127,7 @@
         "source": "ÖKOBAUDAT",
         "type": "generic",
         "dataset_name": "Transportbeton C25/30",
-        "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+        "data_provider": "Sphera Solutions, wersja 20.26.070, DE",
         "uuid": "a71e60a5-b64b-4715-ae8a-c8c8819149d2",
         "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/a71e60a5-b64b-4715-ae8a-c8c8819149d2?format=html",
         "declared_result": "1 m³: 221,66 kg CO₂e",

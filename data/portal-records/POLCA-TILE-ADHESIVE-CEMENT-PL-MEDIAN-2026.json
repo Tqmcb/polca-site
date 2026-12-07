@@ -108,7 +108,7 @@
         "source": "ÖKOBAUDAT",
         "type": "generic",
         "dataset_name": "Fliesenkleber (klej do płytek)",
-        "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+        "data_provider": "Sphera Solutions, wersja 20.26.070, DE",
         "uuid": "8a115164-6717-4aec-84b1-f79b0b1a947b",
         "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/8a115164-6717-4aec-84b1-f79b0b1a947b?format=html",
         "declared_result": "1 kg: 0,358 kg CO₂e",

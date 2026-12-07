@@ -97,13 +97,13 @@
         "source": "ÖKOBAUDAT",
         "type": "generic",
         "dataset_name": "Kabel, 3-adrig",
-        "data_provider": "Sphera dla BMWSB, DE 2024",
+        "data_provider": "Sphera Solutions, DE 2024",
         "uuid": "d917dbf2-7d19-4916-93de-769b87260098",
         "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/d917dbf2-7d19-4916-93de-769b87260098?format=html",
         "declared_result": "1 m (0,121 kg): 0,462 kg CO₂e",
         "gwp_total_kg_co2e": 3.82,
         "difference_pct": -35,
-        "note": "Wynik na 1 kg zależy głównie od udziału miedzi w masie przewodu.",
+        "note": "Zbiór dotyczy przewodu o masie 121 g/m, w tym 45 g/m miedzi.",
         "retrieved_at": "2026-12-07"
       }
     ],

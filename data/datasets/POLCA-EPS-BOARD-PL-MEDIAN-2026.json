@@ -75,13 +75,13 @@
         "source": "ÖKOBAUDAT",
         "type": "association",
         "dataset_name": "EPS-Hartschaum, 20 kg/m³",
-        "data_provider": "IVH, DE 2022",
+        "data_provider": "BFA QS EPS (niemiecka branżowa sekcja zapewnienia jakości płyt EPS), DE 2022",
         "uuid": "757297f1-9325-4df4-af51-96510be76bf3",
         "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/757297f1-9325-4df4-af51-96510be76bf3?format=html",
         "declared_result": "1 m³: 59,81 kg CO₂e",
         "gwp_total_kg_co2e": 59.8,
         "difference_pct": 16,
-        "note": "Wynik na 1 m³ zależy głównie od gęstości płyty.",
+        "note": "",
         "retrieved_at": "2026-12-07"
       }
     ],

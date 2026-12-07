@@ -16,7 +16,7 @@
     "unit": "kg CO₂e/m²",
     "boundary": "A1–A3",
     "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
-    "source_name": "ÖKOBAUDAT, zbiór generyczny „Betonfertigteil Wand, Dicke 12cm”, wersja 20.26.070 (Sphera dla BMWSB)",
+    "source_name": "ÖKOBAUDAT, zbiór generyczny „Betonfertigteil Wand, Dicke 12cm”, wersja 20.26.070 (Sphera Solutions)",
     "source_url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/97b971c7-8d43-4650-bfd6-75fdcf9a2101?format=html",
     "formats": [
       "JSON"
@@ -54,7 +54,7 @@
         "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/97b971c7-8d43-4650-bfd6-75fdcf9a2101?format=html"
       }
     ],
-    "limitations": "Wartość dotyczy wyłącznie prefabrykatów betonowych. Nie dotyczy drewnianych elementów szkieletowych, modułów przestrzennych ani zestawów budowlanych. Wynik zależy głównie od klasy betonu, rodzaju cementu i ilości stali zbrojeniowej.",
+    "limitations": "Wartość dotyczy wyłącznie prefabrykatów betonowych. Nie dotyczy drewnianych elementów szkieletowych, modułów przestrzennych ani zestawów budowlanych. Zbiór opisuje ścianę z betonu klasy C20/25.",
     "publication_year": 2026,
     "methodology_note": "W dniu opracowania nie znaleziono deklaracji środowiskowych prefabrykatów betonowych opracowanych przez stowarzyszenia branżowe ani zestawu deklaracji kilku niezależnych producentów. Przyjęto zbiór generyczny z publicznej bazy niemieckiego ministerstwa budownictwa.",
     "data_transfer": "Zbiór generyczny opracowany dla warunków produkcji w Niemczech i przyjęty dla Polski bez przeliczenia na polski miks energii elektrycznej.",

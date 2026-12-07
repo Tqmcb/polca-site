@@ -59,9 +59,9 @@
       "kategoria": "doprecyzowanie",
       "status": "zakonczony",
       "dotyczy": "Rodziny wyrobów 02, 03, 04, 07, 09, 19, 21 i 30",
-      "tytul": "Uzupełnienie wykazu norm określających zasady kategorii wyrobów",
-      "opis": "Do wykazów dokumentów na stronach rodzin wyrobów dodaliśmy 10 opublikowanych norm uzupełniających EN 15804, w tym PN-EN 17213+A1:2026-03 dla okien i drzwi oraz EN 17074:2026 dla szkła. Zakres każdej normy opisaliśmy na podstawie jej rozdziału 1. Wartości zbiorów poLCA nie zmieniły się.",
-      "podstawa": "Katalog PKN oraz rozdział 1 każdej normy w podglądach iTeh i w katalogu EVS, odczyt 7.12.2026.",
+      "tytul": "Uzupełnienie wykazu norm określających zasady dotyczące kategorii wyrobów",
+      "opis": "Do wykazów dokumentów na stronach rodzin wyrobów dodaliśmy 10 opublikowanych norm określających zasady dotyczące kategorii wyrobów dla deklaracji środowiskowych typu III, w tym PN-EN 17213+A1:2026-03 dla okien i drzwi oraz EN 17074:2026 dla szkła. Zakres PN-EN 16810 opisaliśmy na podstawie opisu zakresu w katalogach EVS i PKN, a zakres pozostałych norm na podstawie rozdziału 1 każdej z nich. Wartości zbiorów poLCA nie zmieniły się.",
+      "podstawa": "Katalog PKN, rozdziały 1 norm w podglądach iTeh i opisy zakresu w katalogu EVS; odczyt 7.12.2026.",
       "link": "/c-pcr/"
     },
     {
@@ -80,8 +80,8 @@
       "status": "zakonczony",
       "dotyczy": "19 zbiorów wyrobów oraz 11 zbiorów opartych na danych spoza Polski",
       "tytul": "Porównanie z niezależnymi danymi i oznaczenie przeniesienia danych",
-      "opis": "Na kartach 19 zbiorów dodaliśmy porównanie z 27 zbiorami ÖKOBAUDAT wraz z różnicą w procentach. Wartości zbiorów poLCA nie zmieniły się. Na kartach 11 zbiorów opartych na danych spoza Polski dodaliśmy pole „Przeniesienie danych”.",
-      "podstawa": "Opisy zbiorów ÖKOBAUDAT odczytane 7.12.2026.",
+      "opis": "Na kartach 19 zbiorów dodaliśmy porównanie z 25 zbiorami ÖKOBAUDAT wraz z różnicą w procentach. Wartości zbiorów poLCA nie zmieniły się. Na kartach 11 zbiorów opartych na danych spoza Polski dodaliśmy pole „Przeniesienie danych”.",
+      "podstawa": "Opisy zbiorów ÖKOBAUDAT i ich przepływów odniesienia odczytane 7.12.2026.",
       "link": "/metodyka.html#sekcja-porownanie"
     },
     {
