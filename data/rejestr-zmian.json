@@ -56,6 +56,16 @@
   "wpisy": [
     {
       "data": "2026-12-07",
+      "kategoria": "doprecyzowanie",
+      "status": "zakonczony",
+      "dotyczy": "Rodziny wyrobów 02, 03, 04, 07, 09, 19, 21 i 30",
+      "tytul": "Uzupełnienie wykazu norm z zasadami dla kategorii wyrobów",
+      "opis": "Do wykazu dokumentów przy rodzinach wyrobów dodaliśmy 10 wydanych norm uzupełniających EN 15804, w tym PN-EN 17213+A1:2026-03 dla okien i drzwi oraz EN 17074:2026 dla szkła. Opis zakresu każdej normy oparliśmy na jej rozdziale 1. Wartości zbiorów poLCA nie zmieniły się.",
+      "podstawa": "Katalog PKN oraz rozdziały 1 norm w podglądach iTeh i katalogu EVS, odczyt 7.12.2026.",
+      "link": "/c-pcr/"
+    },
+    {
+      "data": "2026-12-07",
       "kategoria": "nowe_dane",
       "status": "zakonczony",
       "dotyczy": "Rodziny wyrobów 34 i 35",
