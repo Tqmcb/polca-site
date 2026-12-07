@@ -62,7 +62,7 @@
         "source": "ÖKOBAUDAT",
         "type": "generic",
         "dataset_name": "Befestigungsmittel, Schrauben verzinkt",
-        "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+        "data_provider": "Sphera Solutions, wersja 20.26.070, DE",
         "uuid": "889e2819-01be-4aa4-b7d3-d19e01e75c02",
         "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/889e2819-01be-4aa4-b7d3-d19e01e75c02?format=html",
         "declared_result": "1 kg: 3,461 kg CO₂e",

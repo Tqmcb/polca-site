@@ -16,7 +16,7 @@
     "unit": "kg CO₂e/m²",
     "boundary": "A1–A3",
     "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
-    "source_name": "ÖKOBAUDAT, zbiór generyczny „Gipsbauplatte (Feuerschutz; 12,5mm)”, wersja 20.26.070 (Sphera dla BMWSB)",
+    "source_name": "ÖKOBAUDAT, zbiór generyczny „Gipsbauplatte (Feuerschutz; 12,5mm)”, wersja 20.26.070 (Sphera Solutions)",
     "source_url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/46c055f0-84a2-423b-ae82-5264886e51ad?format=html",
     "formats": [
       "JSON"
@@ -56,7 +56,7 @@
     ],
     "limitations": "Wartość nie dotyczy płyt krzemianowo-wapniowych, farb pęczniejących, mas i kołnierzy ogniochronnych ani klap przeciwpożarowych.",
     "publication_year": 2026,
-    "methodology_note": "Dla płyt krzemianowo-wapniowych, farb pęczniejących i mas uszczelniających są dostępne wyłącznie deklaracje pojedynczych producentów. Wartość rodziny podano tylko dla płyt gipsowo-kartonowych ogniochronnych, dla których istnieje zbiór generyczny w publicznej bazie niemieckiego ministerstwa budownictwa.",
+    "methodology_note": "W dniu opracowania znaleźliśmy dla płyt krzemianowo-wapniowych, farb pęczniejących i mas uszczelniających wyłącznie deklaracje pojedynczych producentów. Wartość rodziny podajemy tylko dla płyt gipsowo-kartonowych ogniochronnych, dla których istnieje zbiór generyczny w publicznej bazie niemieckiego ministerstwa budownictwa.",
     "data_transfer": "Zbiór generyczny opracowany dla warunków produkcji w Niemczech i przyjęty dla Polski bez przeliczenia na polski miks energii elektrycznej.",
     "value": 1.708,
     "cpr_family_ids": [

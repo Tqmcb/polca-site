@@ -85,22 +85,9 @@
     "independent_comparison": [
       {
         "source": "ÖKOBAUDAT",
-        "type": "association",
-        "dataset_name": "Silikon-Dichtstoffe, grupa 1",
-        "data_provider": "FEICA (europejskie stowarzyszenie producentów klejów i uszczelniaczy), Europa 2022",
-        "uuid": "ebacaeb0-8fa2-48c9-bba4-bd290f1a681d",
-        "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/ebacaeb0-8fa2-48c9-bba4-bd290f1a681d?format=html",
-        "declared_result": "1 kg: 5,305 kg CO₂e",
-        "gwp_total_kg_co2e": 5.31,
-        "difference_pct": -22,
-        "note": "",
-        "retrieved_at": "2026-12-07"
-      },
-      {
-        "source": "ÖKOBAUDAT",
         "type": "generic",
         "dataset_name": "Silikon-Dichtmasse",
-        "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+        "data_provider": "Sphera Solutions, wersja 20.26.070, DE",
         "uuid": "c5a154b1-c5af-4c43-a1a8-51113f608131",
         "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/c5a154b1-c5af-4c43-a1a8-51113f608131?format=html",
         "declared_result": "1 kg: 9,548 kg CO₂e",

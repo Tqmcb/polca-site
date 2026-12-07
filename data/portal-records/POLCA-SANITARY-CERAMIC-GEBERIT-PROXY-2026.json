@@ -87,11 +87,11 @@
         "source": "ÖKOBAUDAT",
         "type": "generic",
         "dataset_name": "Sanitärkeramik",
-        "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+        "data_provider": "Sphera Solutions, wersja 20.26.070, DE",
         "uuid": "f1974493-0668-4b34-880b-21c3f27345bc",
         "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/f1974493-0668-4b34-880b-21c3f27345bc?format=html",
         "declared_result": "1 kg: 2,865 kg CO₂e",
-        "gwp_total_kg_co2e": 2.87,
+        "gwp_total_kg_co2e": 2.86,
         "difference_pct": 129,
         "note": "Zbiór dotyczy przeciętnego wyrobu ceramiki sanitarnej. Wartość rekordu pochodzi z deklaracji jednego producenta.",
         "retrieved_at": "2026-12-07"

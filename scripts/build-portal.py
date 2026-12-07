@@ -174,7 +174,7 @@ def build_copy():
 def independent_comparison(r):
  items = r.get('independent_comparison')
  if not items:return ''
- types = {'generic':'zbiór generyczny', 'association':'średnia stowarzyszenia branżowego'}
+ types = {'generic':'zbiór generyczny', 'association':'średnia stowarzyszenia branżowego', 'template':'deklaracja wzorcowa stowarzyszenia branżowego'}
  caption = 'Porównanie z danymi ÖKOBAUDAT'
  headings = ('Zbiór danych', f'GWP-total A1–A3 [{r["unit"]}]', 'Różnica', 'Rodzaj danych', 'Uwagi')
  headers = ''.join(f'<th scope="col">{e(title)}</th>' for title in headings)

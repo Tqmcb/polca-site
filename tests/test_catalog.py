@@ -157,7 +157,7 @@ class CatalogTests(unittest.TestCase):
                 with self.subTest(code=code, dataset=item.get('dataset_name')):
                     self.assertTrue(required.issubset(item), required.difference(item))
                     self.assertEqual(item['source'], 'ÖKOBAUDAT')
-                    self.assertIn(item['type'], ('generic', 'association'))
+                    self.assertIn(item['type'], ('generic', 'association', 'template'))
                     self.assertEqual(str(UUID(item['uuid'])), item['uuid'])
                     self.assertEqual(item['url'], f'https://oekobaudat.de/OEKOBAU.DAT/resource/processes/{item["uuid"]}?format=html')
                     value = item['gwp_total_kg_co2e']

@@ -199,7 +199,7 @@
         {
           "title": "Jak porównujemy wartości z niezależnymi danymi?",
           "paragraphs": [
-            "Wartości wyznaczone z deklaracji producentów porównujemy z danymi opracowanymi niezależnie od tych producentów: ze zbiorami generycznymi oraz z danymi średnimi stowarzyszeń branżowych z bazy ÖKOBAUDAT. Bazę prowadzi Federalne Ministerstwo Mieszkalnictwa, Rozwoju Miast i Budownictwa Niemiec (BMWSB) i udostępnia ją bezpłatnie pod warunkiem podania źródła.",
+            "Wartości wyznaczone z deklaracji producentów porównujemy z danymi z innych źródeł: ze zbiorami generycznymi oraz z deklaracjami stowarzyszeń branżowych z bazy ÖKOBAUDAT. Do porównania nie używamy deklaracji, z których wyznaczono wartość poLCA. Bazę udostępnia bezpłatnie niemieckie Federalne Ministerstwo Mieszkalnictwa, Rozwoju Miast i Budownictwa (BMWSB). Niezmienione dane można rozpowszechniać bezpłatnie pod warunkiem podania źródła.",
             "Na karcie zbioru podajemy wartość porównawczą przeliczoną na jednostkę zbioru poLCA oraz różnicę w procentach. Przyczynę różnicy opisujemy tylko wtedy, gdy wynika ona z opisu zbioru porównawczego albo z deklaracji źródłowych. Porównanie nie zmienia wartości zbioru poLCA.",
             "Jeżeli dla rodziny wyrobów nie ma deklaracji kilku producentów ani deklaracji branżowej, przyjmujemy zbiór generyczny z bazy publicznej i oznaczamy go jako dane zastępcze.",
             "Pole „Przeniesienie danych” wskazuje, że wartość wyznaczono dla obszaru innego niż Polska i przyjęto ją bez przeliczenia na polski miks energii elektrycznej."

@@ -87,7 +87,7 @@
         "source": "ÖKOBAUDAT",
         "type": "generic",
         "dataset_name": "Stahlprofil verzinkt (wielki piec)",
-        "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+        "data_provider": "Sphera Solutions, wersja 20.26.070, DE",
         "uuid": "755a481d-a74b-4ba0-b417-cc26767b2d50",
         "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/755a481d-a74b-4ba0-b417-cc26767b2d50?format=html",
         "declared_result": "1 kg: 2,922 kg CO₂e",

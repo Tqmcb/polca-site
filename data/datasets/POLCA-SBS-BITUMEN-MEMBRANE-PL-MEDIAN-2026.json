@@ -62,7 +62,7 @@
         "source": "ÖKOBAUDAT",
         "type": "generic",
         "dataset_name": "Bitumenbahnen PYE PV 200 S5",
-        "data_provider": "Sphera dla BMWSB, wersja 20.26.070, DE",
+        "data_provider": "Sphera Solutions, wersja 20.26.070, DE",
         "uuid": "c984526a-18b5-45c1-a2eb-7b95466e8426",
         "url": "https://oekobaudat.de/OEKOBAU.DAT/resource/processes/c984526a-18b5-45c1-a2eb-7b95466e8426?format=html",
         "declared_result": "1 m² (5,21 kg): 5,80 kg CO₂e",
