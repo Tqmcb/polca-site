@@ -105,6 +105,20 @@
         "difference_pct": -19,
         "note": "",
         "retrieved_at": "2026-12-07"
+      },
+      {
+        "source": "KBOB",
+        "type": "market_average",
+        "dataset_name": "Armierungsstahl — stal zbrojeniowa, KBOB 06.003",
+        "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+        "uuid": "1f33844f-91d2-4363-b328-904e15110a1c",
+        "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+        "declared_result": "1 kg: 0,773 kg CO₂e",
+        "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+        "comparison_value_kg_co2e": 773,
+        "difference_pct": -2,
+        "note": "",
+        "retrieved_at": "2026-12-09"
       }
     ],
     "value": 790,

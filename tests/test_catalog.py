@@ -141,7 +141,7 @@ class CatalogTests(unittest.TestCase):
 
     def test_independent_comparison_sources_and_differences(self):
         required = {'source', 'type', 'dataset_name', 'data_provider', 'uuid', 'url',
-                    'declared_result', 'gwp_total_kg_co2e', 'difference_pct', 'note', 'retrieved_at'}
+                    'declared_result', 'difference_pct', 'note', 'retrieved_at'}
         records = [r for r in self.legacy.values() if 'independent_comparison' in r]
         self.assertIn('POLCA-STEEL-REBAR-PL-MEDIAN-2026', {r['code'] for r in records})
         for record in records:
@@ -155,12 +155,17 @@ class CatalogTests(unittest.TestCase):
                 self.assertEqual(items, read(f'data/portal-records/{code}.json')['record']['independent_comparison'])
             for item in items:
                 with self.subTest(code=code, dataset=item.get('dataset_name')):
-                    self.assertTrue(required.issubset(item), required.difference(item))
-                    self.assertEqual(item['source'], 'ÖKOBAUDAT')
-                    self.assertIn(item['type'], ('generic', 'association', 'template'))
+                    value_key = 'comparison_value_kg_co2e' if item['source'] == 'KBOB' else 'gwp_total_kg_co2e'
+                    self.assertTrue((required | {value_key}).issubset(item), (required | {value_key}).difference(item))
+                    self.assertIn(item['source'], ('ÖKOBAUDAT', 'KBOB'))
                     self.assertEqual(str(UUID(item['uuid'])), item['uuid'])
-                    self.assertEqual(item['url'], f'https://oekobaudat.de/OEKOBAU.DAT/resource/processes/{item["uuid"]}?format=html')
-                    value = item['gwp_total_kg_co2e']
+                    if item['source'] == 'KBOB':
+                        self.assertEqual(item['type'], 'market_average')
+                        self.assertEqual(item['url'], 'https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx')
+                    else:
+                        self.assertIn(item['type'], ('generic', 'association', 'template'))
+                        self.assertEqual(item['url'], f'https://oekobaudat.de/OEKOBAU.DAT/resource/processes/{item["uuid"]}?format=html')
+                    value = item[value_key]
                     self.assertIn(type(value), (int, Decimal))
                     self.assertIs(type(item['difference_pct']), int)
                     expected = round((Decimal(value) / record['gwp_total_kg_co2e'] - 1) * 100)

@@ -55,6 +55,16 @@
   ],
   "wpisy": [
     {
+      "data": "2026-12-09",
+      "kategoria": "doprecyzowanie",
+      "status": "zakonczony",
+      "dotyczy": "Zbiory dla stali zbrojeniowej, betonu C25/30 i C30/37, szkła float, płytek ceramicznych, ceramiki sanitarnej, silikonowych mas uszczelniających, rur kanalizacyjnych, wełny mineralnej, płyt gipsowo-kartonowych oraz piasku i żwiru",
+      "tytul": "Porównanie z danymi szwajcarskiej listy KBOB",
+      "opis": "Na 11 kartach zbiorów dodaliśmy 14 porównań z listą „Ökobilanzdaten im Baubereich” 2022 w wersji 9.0, wydawaną przez KBOB, ecobau i IPB. Lista podaje średnie emisje gazów cieplarnianych na etapie wytwarzania dla materiałów sprzedawanych na rynku szwajcarskim. W obliczeniach przyjęto zerowy wpływ biogenicznego CO₂ na klimat. Nie jest to wskaźnik GWP-total według EN 15804+A2. Wyniki podane na 1 kg przeliczyliśmy na jednostkę zbioru poLCA. Wartości zbiorów poLCA nie zmieniły się.",
+      "podstawa": "Lista KBOB „Ökobilanzdaten im Baubereich” 2022, wersja 9.0 (plik XLSX), oraz zasady obliczeń w wersji 9.0; odczyt 9.12.2026.",
+      "link": "/metodyka.html#sekcja-porownanie"
+    },
+    {
       "data": "2026-12-07",
       "kategoria": "doprecyzowanie",
       "status": "zakonczony",

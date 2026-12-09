@@ -174,23 +174,26 @@ def build_copy():
 def independent_comparison(r):
  items = r.get('independent_comparison')
  if not items:return ''
- types = {'generic':'zbiór generyczny', 'association':'średnia stowarzyszenia branżowego', 'template':'deklaracja wzorcowa stowarzyszenia branżowego'}
- caption = 'Porównanie z danymi ÖKOBAUDAT'
- headings = ('Zbiór danych', f'GWP-total A1–A3 [{r["unit"]}]', 'Różnica', 'Rodzaj danych', 'Uwagi')
+ types = {'generic':'zbiór generyczny', 'association':'średnia stowarzyszenia branżowego', 'template':'deklaracja wzorcowa stowarzyszenia branżowego', 'market_average':'średnia dla rynku szwajcarskiego'}
+ sources = [s for s in ('ÖKOBAUDAT', 'KBOB') if any(i['source'] == s for i in items)]
+ caption = 'Porównanie z danymi ' + ' i '.join(sources)
+ headings = ('Zbiór danych', f'Wpływ na klimat [{r["unit"]}]', 'Różnica', 'Rodzaj danych', 'Uwagi')
  headers = ''.join(f'<th scope="col">{e(title)}</th>' for title in headings)
  rows = []
  for item in items:
   pct = item['difference_pct']
   difference = f'{pct:+d}'.replace('-', '−') if pct else '0'
   rows.append(f'<tr><th scope="row">{a(item["dataset_name"], item["url"])}<br><small>{e(item["data_provider"])}; wynik w zbiorze: {e(item["declared_result"])}</small></th>'
-              f'<td>{num(item["gwp_total_kg_co2e"])}</td><td>{difference}%</td>'
+              f'<td>{num(item.get("gwp_total_kg_co2e", item.get("comparison_value_kg_co2e")))}</td><td>{difference}%</td>'
               f'<td>{e(types[item["type"]])}</td><td>{e(item["note"])}</td></tr>')
+ notes = {'ÖKOBAUDAT': '<p>ÖKOBAUDAT: wartości to GWP-total w modułach A1–A3 według EN 15804+A2. Bazę prowadzi niemieckie Federalne Ministerstwo Mieszkalnictwa, Rozwoju Miast i Budownictwa (BMWSB). Dostęp do bazy jest bezpłatny. Niezmienione dane można bezpłatnie rozpowszechniać pod warunkiem podania źródła. Odczyt 7.12.2026.</p>',
+          'KBOB': '<p>KBOB: wartości pochodzą z listy „Ökobilanzdaten im Baubereich” 2022 w wersji 9.0. Listę wydają KBOB, ecobau i IPB, a szwajcarska administracja federalna udostępnia ją bezpłatnie na swojej stronie. Lista podaje średnie dla materiałów sprzedawanych na rynku szwajcarskim. Wartości to emisje gazów cieplarnianych na etapie wytwarzania (Herstellung), obliczone na podstawie współczynników IPCC z 2013 r. W obliczeniach przyjęto zerowy wpływ biogenicznego CO₂ na klimat. Nie jest to wskaźnik GWP-total według EN 15804+A2. Wynik podany w liście KBOB na 1 kg przeliczyliśmy na jednostkę zbioru poLCA. Odczyt 9.12.2026.</p>'}
  return ('<section class="portal-prose"><h2>Jak wartość wypada na tle niezależnych danych?</h2>'
          f'<div class="portal-table-wrap" role="region" aria-label="{caption}" tabindex="0">'
          f'<table><caption>{caption}</caption><thead><tr>{headers}</tr></thead>'
          f'<tbody>{"".join(rows)}</tbody></table></div>'
          '<p>Różnica to stosunek wartości porównawczej do wartości rekordu, pomniejszony o 1. Różnica nie oznacza błędu żadnej z wartości: wynika zwykle z innej technologii, innego obszaru albo innych założeń zbioru.</p>'
-         '<p>Źródło: ÖKOBAUDAT, baza danych Federalnego Ministerstwa Mieszkalnictwa, Rozwoju Miast i Budownictwa Niemiec (BMWSB). Dane udostępniono bezpłatnie z obowiązkiem podania źródła. Odczyt 7.12.2026.</p></section>')
+         + ''.join(notes[s] for s in sources) + '</section>')
 def build_cards():
  current = {r['id']: r for r in CAT['datasets']}
  for r in [*CAT['datasets'], *CAT['withdrawn_datasets']]:

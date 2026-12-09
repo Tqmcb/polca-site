@@ -115,6 +115,34 @@
         "difference_pct": 20,
         "note": "Przeliczenie na 1 kg na podstawie gęstości podanej w zbiorze.",
         "retrieved_at": "2026-12-07"
+      },
+      {
+        "source": "KBOB",
+        "type": "market_average",
+        "dataset_name": "Glaswolle — wełna szklana, KBOB 10.001",
+        "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+        "uuid": "43b03f61-91a1-438e-b958-6e274f13b241",
+        "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+        "declared_result": "1 kg: 1,04 kg CO₂e",
+        "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+        "comparison_value_kg_co2e": 1.04,
+        "difference_pct": -14,
+        "note": "",
+        "retrieved_at": "2026-12-09"
+      },
+      {
+        "source": "KBOB",
+        "type": "market_average",
+        "dataset_name": "Steinwolle — wełna kamienna, KBOB 10.008",
+        "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+        "uuid": "a3bba042-97af-4b5c-af00-e049cef1a557",
+        "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+        "declared_result": "1 kg: 0,757 kg CO₂e",
+        "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+        "comparison_value_kg_co2e": 0.757,
+        "difference_pct": -37,
+        "note": "",
+        "retrieved_at": "2026-12-09"
       }
     ],
     "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",

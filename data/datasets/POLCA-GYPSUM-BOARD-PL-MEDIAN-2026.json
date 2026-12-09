@@ -70,6 +70,20 @@
         "difference_pct": -11,
         "note": "Porównanie dotyczy płyty o grubości 12,5 mm.",
         "retrieved_at": "2026-12-07"
+      },
+      {
+        "source": "KBOB",
+        "type": "market_average",
+        "dataset_name": "Gipskartonplatte — płyta gipsowo-kartonowa, KBOB 03.008",
+        "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+        "uuid": "38a83c73-92bd-492b-b435-97332a84863e",
+        "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+        "declared_result": "1 kg: 0,283 kg CO₂e",
+        "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+        "comparison_value_kg_co2e": 3.01,
+        "difference_pct": 164,
+        "note": "Przeliczono na 1 m² płyty o grubości 12,5 mm przy gęstości 850 kg/m³ podanej w zbiorze, co odpowiada masie 10,6 kg/m².",
+        "retrieved_at": "2026-12-09"
       }
     ],
     "source_trace": [

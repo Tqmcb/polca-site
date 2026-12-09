@@ -95,6 +95,20 @@
         "difference_pct": 40,
         "note": "Zbiór nie podaje składu uszczelniacza.",
         "retrieved_at": "2026-12-07"
+      },
+      {
+        "source": "KBOB",
+        "type": "market_average",
+        "dataset_name": "Silicon-Fugenmasse — silikonowa masa uszczelniająca, KBOB 08.005",
+        "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+        "uuid": "85e73ca0-f8d0-4f4d-ba4f-074e3bbd8a31",
+        "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+        "declared_result": "1 kg: 2,72 kg CO₂e",
+        "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+        "comparison_value_kg_co2e": 2.72,
+        "difference_pct": -60,
+        "note": "",
+        "retrieved_at": "2026-12-09"
       }
     ],
     "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",

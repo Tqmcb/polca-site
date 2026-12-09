@@ -135,6 +135,20 @@
         "difference_pct": 2,
         "note": "",
         "retrieved_at": "2026-12-07"
+      },
+      {
+        "source": "KBOB",
+        "type": "market_average",
+        "dataset_name": "Hochbaubeton (ohne Bewehrung) — beton do budownictwa kubaturowego, bez zbrojenia, KBOB 01.002",
+        "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+        "uuid": "e13ee05e-fd34-4fb5-a178-0fc4164a96f2",
+        "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+        "declared_result": "1 kg: 0,0887 kg CO₂e",
+        "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+        "comparison_value_kg_co2e": 204,
+        "difference_pct": -6,
+        "note": "KBOB nie podaje klasy wytrzymałości betonu. Przeliczono na 1 m³ przy gęstości 2300 kg/m³ podanej w zbiorze.",
+        "retrieved_at": "2026-12-09"
       }
     ],
     "value": 216.5,
