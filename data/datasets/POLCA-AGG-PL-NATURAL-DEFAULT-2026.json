@@ -121,7 +121,37 @@
     "material_role": "kruszywo",
     "record_use_status": "reference_requires_assessment",
     "epd_use_status": "requires_context_specific_assessment",
-    "data_level": "aggregated_indicators_and_parameters"
+    "data_level": "aggregated_indicators_and_parameters",
+    "independent_comparison": [
+      {
+        "source": "KBOB",
+        "type": "market_average",
+        "dataset_name": "Rundkies — żwir otoczakowy, KBOB 03.012",
+        "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+        "uuid": "1a0d933d-b136-4441-b98f-6e6ffd1dfdd8",
+        "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+        "declared_result": "1 kg: 0,00305 kg CO₂e",
+        "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+        "comparison_value_kg_co2e": 3.05,
+        "difference_pct": -21,
+        "note": "",
+        "retrieved_at": "2026-12-09"
+      },
+      {
+        "source": "KBOB",
+        "type": "market_average",
+        "dataset_name": "Sand — piasek, KBOB 03.013",
+        "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+        "uuid": "b6f7b71d-25ce-45f6-ba5a-1a786ac69e0b",
+        "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+        "declared_result": "1 kg: 0,00305 kg CO₂e",
+        "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+        "comparison_value_kg_co2e": 3.05,
+        "difference_pct": -21,
+        "note": "",
+        "retrieved_at": "2026-12-09"
+      }
+    ]
   },
   "metadata_revision": "2026-11-23",
   "current_catalog_url": "/data/portal-catalog.json"

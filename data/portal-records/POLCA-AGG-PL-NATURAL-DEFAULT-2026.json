@@ -85,6 +85,36 @@
     ],
     "limitations": "Deklaracja CEMEX powołuje EN 15804+A2. Tabela wyników podaje wpływ na klimat brutto, bez rozbicia na składowe. Mediana dwóch deklaracji nie uwzględnia wielkości produkcji zakładów.",
     "methodology_note": "Mediana dwóch deklaracji o dużym rozrzucie (1,03 i 6,69); wynik zależy od płukania i zużycia energii w zakładzie. Produkty suszone termicznie (np. 29,3 kg CO₂e/t w tej samej deklaracji Eurokrusz) nie są objęte. W deklaracji CEMEX przyjęto wynik oznaczony jako wpływ na klimat brutto. Wynik Eurokrusz 6,69 × 10⁻³ kg CO₂e/kg przeliczono na tonę. Wskaźnik obejmuje całkowity wpływ na klimat (GWP-total) w modułach A1–A3 według deklaracji środowiskowych zgodnych z EN 15804+A2. W deklaracji środowiskowej wyrobu należy stosować deklarację dostawcy użytego materiału.",
+    "independent_comparison": [
+      {
+        "source": "KBOB",
+        "type": "market_average",
+        "dataset_name": "Rundkies — żwir otoczakowy, KBOB 03.012",
+        "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+        "uuid": "1a0d933d-b136-4441-b98f-6e6ffd1dfdd8",
+        "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+        "declared_result": "1 kg: 0,00305 kg CO₂e",
+        "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+        "comparison_value_kg_co2e": 3.05,
+        "difference_pct": -21,
+        "note": "",
+        "retrieved_at": "2026-12-09"
+      },
+      {
+        "source": "KBOB",
+        "type": "market_average",
+        "dataset_name": "Sand — piasek, KBOB 03.013",
+        "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+        "uuid": "b6f7b71d-25ce-45f6-ba5a-1a786ac69e0b",
+        "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+        "declared_result": "1 kg: 0,00305 kg CO₂e",
+        "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+        "comparison_value_kg_co2e": 3.05,
+        "difference_pct": -21,
+        "note": "",
+        "retrieved_at": "2026-12-09"
+      }
+    ],
     "value": 3.86,
     "cpr_family_ids": [
       24

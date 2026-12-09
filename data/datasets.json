@@ -834,7 +834,37 @@
       "material_role": "kruszywo",
       "record_use_status": "reference_requires_assessment",
       "epd_use_status": "requires_context_specific_assessment",
-      "data_level": "aggregated_indicators_and_parameters"
+      "data_level": "aggregated_indicators_and_parameters",
+      "independent_comparison": [
+        {
+          "source": "KBOB",
+          "type": "market_average",
+          "dataset_name": "Rundkies — żwir otoczakowy, KBOB 03.012",
+          "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+          "uuid": "1a0d933d-b136-4441-b98f-6e6ffd1dfdd8",
+          "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+          "declared_result": "1 kg: 0,00305 kg CO₂e",
+          "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+          "comparison_value_kg_co2e": 3.05,
+          "difference_pct": -21,
+          "note": "",
+          "retrieved_at": "2026-12-09"
+        },
+        {
+          "source": "KBOB",
+          "type": "market_average",
+          "dataset_name": "Sand — piasek, KBOB 03.013",
+          "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+          "uuid": "b6f7b71d-25ce-45f6-ba5a-1a786ac69e0b",
+          "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+          "declared_result": "1 kg: 0,00305 kg CO₂e",
+          "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+          "comparison_value_kg_co2e": 3.05,
+          "difference_pct": -21,
+          "note": "",
+          "retrieved_at": "2026-12-09"
+        }
+      ]
     },
     {
       "code": "POLCA-BITUMEN-ROAD-DEFAULT-2026",
@@ -3819,6 +3849,20 @@
           "difference_pct": -19,
           "note": "",
           "retrieved_at": "2026-12-07"
+        },
+        {
+          "source": "KBOB",
+          "type": "market_average",
+          "dataset_name": "Armierungsstahl — stal zbrojeniowa, KBOB 06.003",
+          "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+          "uuid": "1f33844f-91d2-4363-b328-904e15110a1c",
+          "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+          "declared_result": "1 kg: 0,773 kg CO₂e",
+          "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+          "comparison_value_kg_co2e": 773,
+          "difference_pct": -2,
+          "note": "",
+          "retrieved_at": "2026-12-09"
         }
       ],
       "source_trace": [
@@ -3930,6 +3974,20 @@
           "difference_pct": 2,
           "note": "",
           "retrieved_at": "2026-12-07"
+        },
+        {
+          "source": "KBOB",
+          "type": "market_average",
+          "dataset_name": "Hochbaubeton (ohne Bewehrung) — beton do budownictwa kubaturowego, bez zbrojenia, KBOB 01.002",
+          "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+          "uuid": "e13ee05e-fd34-4fb5-a178-0fc4164a96f2",
+          "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+          "declared_result": "1 kg: 0,0887 kg CO₂e",
+          "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+          "comparison_value_kg_co2e": 204,
+          "difference_pct": -6,
+          "note": "KBOB nie podaje klasy wytrzymałości betonu. Przeliczono na 1 m³ przy gęstości 2300 kg/m³ podanej w zbiorze.",
+          "retrieved_at": "2026-12-09"
         }
       ],
       "source_trace": [
@@ -4058,6 +4116,20 @@
           "difference_pct": 22,
           "note": "",
           "retrieved_at": "2026-12-07"
+        },
+        {
+          "source": "KBOB",
+          "type": "market_average",
+          "dataset_name": "Hochbaubeton (ohne Bewehrung) — beton do budownictwa kubaturowego, bez zbrojenia, KBOB 01.002",
+          "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+          "uuid": "e13ee05e-fd34-4fb5-a178-0fc4164a96f2",
+          "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+          "declared_result": "1 kg: 0,0887 kg CO₂e",
+          "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+          "comparison_value_kg_co2e": 204,
+          "difference_pct": -3,
+          "note": "KBOB nie podaje klasy wytrzymałości betonu. Przeliczono na 1 m³ przy gęstości 2300 kg/m³ podanej w zbiorze.",
+          "retrieved_at": "2026-12-09"
         }
       ],
       "source_trace": [
@@ -4493,6 +4565,34 @@
           "difference_pct": 20,
           "note": "Przeliczenie na 1 kg na podstawie gęstości podanej w zbiorze.",
           "retrieved_at": "2026-12-07"
+        },
+        {
+          "source": "KBOB",
+          "type": "market_average",
+          "dataset_name": "Glaswolle — wełna szklana, KBOB 10.001",
+          "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+          "uuid": "43b03f61-91a1-438e-b958-6e274f13b241",
+          "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+          "declared_result": "1 kg: 1,04 kg CO₂e",
+          "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+          "comparison_value_kg_co2e": 1.04,
+          "difference_pct": -14,
+          "note": "",
+          "retrieved_at": "2026-12-09"
+        },
+        {
+          "source": "KBOB",
+          "type": "market_average",
+          "dataset_name": "Steinwolle — wełna kamienna, KBOB 10.008",
+          "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+          "uuid": "a3bba042-97af-4b5c-af00-e049cef1a557",
+          "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+          "declared_result": "1 kg: 0,757 kg CO₂e",
+          "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+          "comparison_value_kg_co2e": 0.757,
+          "difference_pct": -37,
+          "note": "",
+          "retrieved_at": "2026-12-09"
         }
       ],
       "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
@@ -4601,6 +4701,20 @@
           "difference_pct": 26,
           "note": "Przeliczenie na 1 t na podstawie masy podanej w zbiorze.",
           "retrieved_at": "2026-12-07"
+        },
+        {
+          "source": "KBOB",
+          "type": "market_average",
+          "dataset_name": "Flachglas unbeschichtet — szkło płaskie niepowlekane, KBOB 03.006",
+          "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+          "uuid": "8a03a7d4-fb51-48d0-ba86-9d13ee70a0d9",
+          "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+          "declared_result": "1 kg: 1,12 kg CO₂e",
+          "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+          "comparison_value_kg_co2e": 1120,
+          "difference_pct": 15,
+          "note": "",
+          "retrieved_at": "2026-12-09"
         }
       ],
       "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
@@ -4806,6 +4920,20 @@
           "difference_pct": -11,
           "note": "Porównanie dotyczy płyty o grubości 12,5 mm.",
           "retrieved_at": "2026-12-07"
+        },
+        {
+          "source": "KBOB",
+          "type": "market_average",
+          "dataset_name": "Gipskartonplatte — płyta gipsowo-kartonowa, KBOB 03.008",
+          "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+          "uuid": "38a83c73-92bd-492b-b435-97332a84863e",
+          "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+          "declared_result": "1 kg: 0,283 kg CO₂e",
+          "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+          "comparison_value_kg_co2e": 3.01,
+          "difference_pct": 164,
+          "note": "Przeliczono na 1 m² płyty o grubości 12,5 mm przy gęstości 850 kg/m³ podanej w zbiorze, co odpowiada masie 10,6 kg/m².",
+          "retrieved_at": "2026-12-09"
         }
       ],
       "source_trace": [
@@ -4916,6 +5044,20 @@
           "difference_pct": 72,
           "note": "Zbiór dotyczy płytek o niskiej nasiąkliwości, szkliwionych i wypalanych w piecu rolkowym.",
           "retrieved_at": "2026-12-07"
+        },
+        {
+          "source": "KBOB",
+          "type": "market_average",
+          "dataset_name": "Keramik-/Steinzeugplatte — płytki ceramiczne i kamionkowe, KBOB 03.010",
+          "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+          "uuid": "8b49329a-8573-47fc-8d1a-9f2e4640c4e6",
+          "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+          "declared_result": "1 kg: 0,78 kg CO₂e",
+          "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+          "comparison_value_kg_co2e": 780,
+          "difference_pct": 38,
+          "note": "",
+          "retrieved_at": "2026-12-09"
         }
       ],
       "source_trace": [
@@ -5013,6 +5155,20 @@
           "difference_pct": 129,
           "note": "Zbiór dotyczy przeciętnego wyrobu ceramiki sanitarnej. Wartość rekordu pochodzi z deklaracji jednego producenta.",
           "retrieved_at": "2026-12-07"
+        },
+        {
+          "source": "KBOB",
+          "type": "market_average",
+          "dataset_name": "Sanitärkeramik — ceramika sanitarna, KBOB 03.014",
+          "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+          "uuid": "a5a3ba1d-7f7f-4677-9e1c-3545b9df79ba",
+          "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+          "declared_result": "1 kg: 2,37 kg CO₂e",
+          "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+          "comparison_value_kg_co2e": 2.37,
+          "difference_pct": 90,
+          "note": "",
+          "retrieved_at": "2026-12-09"
         }
       ],
       "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
@@ -5101,6 +5257,20 @@
           "difference_pct": 40,
           "note": "Zbiór nie podaje składu uszczelniacza.",
           "retrieved_at": "2026-12-07"
+        },
+        {
+          "source": "KBOB",
+          "type": "market_average",
+          "dataset_name": "Silicon-Fugenmasse — silikonowa masa uszczelniająca, KBOB 08.005",
+          "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+          "uuid": "85e73ca0-f8d0-4f4d-ba4f-074e3bbd8a31",
+          "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+          "declared_result": "1 kg: 2,72 kg CO₂e",
+          "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+          "comparison_value_kg_co2e": 2.72,
+          "difference_pct": -60,
+          "note": "",
+          "retrieved_at": "2026-12-09"
         }
       ],
       "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
@@ -5599,6 +5769,34 @@
           "difference_pct": 15,
           "note": "",
           "retrieved_at": "2026-12-07"
+        },
+        {
+          "source": "KBOB",
+          "type": "market_average",
+          "dataset_name": "Polypropylen (PP) — rury z polipropylenu, KBOB 13.003",
+          "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+          "uuid": "92b2efb8-9f95-47ec-963d-114cbe430246",
+          "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+          "declared_result": "1 kg: 2,4 kg CO₂e",
+          "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+          "comparison_value_kg_co2e": 2.4,
+          "difference_pct": 0,
+          "note": "",
+          "retrieved_at": "2026-12-09"
+        },
+        {
+          "source": "KBOB",
+          "type": "market_average",
+          "dataset_name": "Polyvinylchlorid (PVC) — rury z polichlorku winylu, KBOB 13.004",
+          "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+          "uuid": "5a6449c2-62a0-4a42-bf6d-f1e33f5f9480",
+          "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+          "declared_result": "1 kg: 2,38 kg CO₂e",
+          "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+          "comparison_value_kg_co2e": 2.38,
+          "difference_pct": -1,
+          "note": "",
+          "retrieved_at": "2026-12-09"
         }
       ],
       "source_trace": [

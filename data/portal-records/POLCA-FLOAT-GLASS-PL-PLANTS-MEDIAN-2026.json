@@ -104,6 +104,20 @@
         "difference_pct": 26,
         "note": "Przeliczenie na 1 t na podstawie masy podanej w zbiorze.",
         "retrieved_at": "2026-12-07"
+      },
+      {
+        "source": "KBOB",
+        "type": "market_average",
+        "dataset_name": "Flachglas unbeschichtet — szkło płaskie niepowlekane, KBOB 03.006",
+        "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+        "uuid": "8a03a7d4-fb51-48d0-ba86-9d13ee70a0d9",
+        "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+        "declared_result": "1 kg: 1,12 kg CO₂e",
+        "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+        "comparison_value_kg_co2e": 1120,
+        "difference_pct": 15,
+        "note": "",
+        "retrieved_at": "2026-12-09"
       }
     ],
     "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",

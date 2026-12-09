@@ -200,6 +200,7 @@
           "title": "Jak porównujemy wartości z niezależnymi danymi?",
           "paragraphs": [
             "Wartości wyznaczone z deklaracji producentów porównujemy z danymi z innych źródeł: ze zbiorami generycznymi oraz z deklaracjami stowarzyszeń branżowych z bazy ÖKOBAUDAT. Do porównania nie używamy deklaracji, z których wyznaczono wartość poLCA. Bazę udostępnia bezpłatnie niemieckie Federalne Ministerstwo Mieszkalnictwa, Rozwoju Miast i Budownictwa (BMWSB). Niezmienione dane można rozpowszechniać bezpłatnie pod warunkiem podania źródła.",
+            "Drugim źródłem porównawczym jest szwajcarska lista „Ökobilanzdaten im Baubereich” 2022 w wersji 9.0. Listę wydają KBOB, ecobau i IPB, a szwajcarska administracja federalna udostępnia ją bezpłatnie. Lista podaje średnie dla materiałów sprzedawanych na rynku szwajcarskim. Wskaźnik emisji gazów cieplarnianych w liście obejmuje etap wytwarzania i opiera się na współczynnikach IPCC z 2013 r. W obliczeniach przyjęto zerowy wpływ biogenicznego CO₂ na klimat. Nie jest więc wskaźnikiem GWP-total według EN 15804+A2. Wyniki podane na 1 kg przeliczamy na jednostkę zbioru poLCA i podajemy gęstość przyjętą do przeliczenia.",
             "Na karcie zbioru podajemy wartość porównawczą przeliczoną na jednostkę zbioru poLCA oraz różnicę w procentach. Przyczynę różnicy opisujemy tylko wtedy, gdy wynika ona z opisu zbioru porównawczego albo z deklaracji źródłowych. Porównanie nie zmienia wartości zbioru poLCA.",
             "Jeżeli dla rodziny wyrobów nie ma deklaracji kilku producentów ani deklaracji branżowej, przyjmujemy zbiór generyczny z bazy publicznej i oznaczamy go jako dane zastępcze.",
             "Pole „Przeniesienie danych” wskazuje, że wartość wyznaczono dla obszaru innego niż Polska i przyjęto ją bez przeliczenia na polski miks energii elektrycznej."
@@ -214,6 +215,11 @@
               "label": "ÖKOBAUDAT",
               "href": "https://www.oekobaudat.de/",
               "note": "Publiczna baza danych o wpływie wyrobów budowlanych na środowisko."
+            },
+            {
+              "label": "Lista KBOB „Ökobilanzdaten im Baubereich”",
+              "href": "https://www.kbob.admin.ch/de/oekobilanzdaten-im-baubereich",
+              "note": "Szwajcarska publiczna lista danych o wpływie materiałów budowlanych na środowisko."
             }
           ],
           "id": "sekcja-porownanie",

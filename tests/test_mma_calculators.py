@@ -139,7 +139,7 @@ class CalculatorTests(unittest.TestCase):
                 self.assertEqual(defaults[code], single['default_methodology'])
                 declared = defaults[code]['declared_value'].split()[0]
                 self.assertEqual(float(declared.replace(',', '.')), expected)
-                self.assertEqual(len(card.xpath('//main//table/tbody/tr')), len(trace))
+                self.assertEqual(len(card.xpath('//main//table[not(starts-with(caption,"Porównanie z danymi"))]/tbody/tr')), len(trace))
                 for entry in trace:
                     self.assertRegex(entry['url'], r'#page=\d+$')
                     row, = card.xpath('//main//table/tbody/tr[th/a[@href=$url]]', url=entry['url'])

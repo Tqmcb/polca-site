@@ -95,6 +95,20 @@
         "difference_pct": 129,
         "note": "Zbiór dotyczy przeciętnego wyrobu ceramiki sanitarnej. Wartość rekordu pochodzi z deklaracji jednego producenta.",
         "retrieved_at": "2026-12-07"
+      },
+      {
+        "source": "KBOB",
+        "type": "market_average",
+        "dataset_name": "Sanitärkeramik — ceramika sanitarna, KBOB 03.014",
+        "data_provider": "KBOB, ecobau i IPB, lista 2022, wersja 9.0, CH",
+        "uuid": "a5a3ba1d-7f7f-4677-9e1c-3545b9df79ba",
+        "url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+        "declared_result": "1 kg: 2,37 kg CO₂e",
+        "indicator": "emisje gazów cieplarnianych na etapie wytwarzania (Herstellung) według współczynników IPCC 2013, przy zerowym wpływie biogenicznego CO₂ na klimat; nie jest to wskaźnik GWP-total według EN 15804+A2",
+        "comparison_value_kg_co2e": 2.37,
+        "difference_pct": 90,
+        "note": "",
+        "retrieved_at": "2026-12-09"
       }
     ],
     "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
