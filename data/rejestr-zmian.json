@@ -56,6 +56,16 @@
   "wpisy": [
     {
       "data": "2026-12-09",
+      "kategoria": "nowe_dane",
+      "status": "zakonczony",
+      "dotyczy": "Rodzina wyrobów 05",
+      "tytul": "Wartość dla łożysk sferycznych",
+      "opis": "Dodaliśmy zbiór dla łożysk sferycznych (3,86 kg CO₂e/kg). Wartość jest medianą wyników A1–A3 z trzech deklaracji środowiskowych łożysk RESTON-SPHERICAL z zakładów producenta na Węgrzech, w Chinach i w Turcji. Oznaczyliśmy ją jako dane zastępcze. Dla trzpieni do złączy konstrukcyjnych nie znaleźliśmy deklaracji środowiskowych.",
+      "podstawa": "Deklaracje EPD Hub HUB-2481, HUB-6358 i HUB-6117; odczyt 9.12.2026.",
+      "link": "/wyroby/05.html"
+    },
+    {
+      "data": "2026-12-09",
       "kategoria": "doprecyzowanie",
       "status": "zakonczony",
       "dotyczy": "Zbiory dla stali zbrojeniowej, betonu C25/30 i C30/37, szkła float, płytek ceramicznych, ceramiki sanitarnej, silikonowych mas uszczelniających, rur kanalizacyjnych, wełny mineralnej, płyt gipsowo-kartonowych oraz piasku i żwiru",

@@ -1,0 +1,106 @@
+{
+  "registry": {
+    "id": "POLCA-REF-MMA-2026-MVP",
+    "name": "poLCA — katalog źródłowy wskaźników i parametrów modeli",
+    "version": "2026.11-cement-netto",
+    "status": "legacy_metadata",
+    "published_at": "2026-11-24",
+    "operator": "Multicert Sp. z o.o. / EPD Polska",
+    "methodology_basis": [
+      "EN 15804+A2",
+      "ISO 14040",
+      "ISO 14044",
+      "ISO 14025",
+      "CPR 2024/3110 — historyczne odniesienie"
+    ],
+    "use_rule": "Dobór danych wymaga oceny rodzaju wskaźnika, granicy systemu, reprezentatywności i zasad właściwego programu EPD. Sam wpis w katalogu nie rozstrzyga zastosowania.",
+    "default_value_rule": "Wartość referencyjną można rozważyć przy luce danych po uzasadnieniu jej doboru. Katalog nie ustanawia obowiązku użycia poLCA ani zakazu innych właściwych źródeł.",
+    "producer_data_rule": "Dane kluczowe dla wyniku, w szczególności lepiszcze, cement, energia, paliwa, główne surowce i transport, mają pochodzić od producenta, dostawcy, EPD albo zweryfikowanych dokumentów klienta, jeżeli są dostępne.",
+    "ready_dataset_rule": "Plik zachowano dla odczytu starszego schematu. Bieżące opisy, metryki i statusy są w current_catalog_url; zastosowanie w EPD wymaga oceny konkretnego przypadku.",
+    "dpp_readiness": {
+      "status": "not_implemented",
+      "format": "JSON",
+      "export_formats": [
+        "JSON"
+      ],
+      "note": "Własny schemat JSON; brak zwalidowanego eksportu ILCD+EPD i wdrożonego paszportu cyfrowego.",
+      "documentation_url": "/o-polca/gotowosc-dpp.html"
+    },
+    "methodology_basis_status": "references_not_conformity_assessment"
+  },
+  "dataset": {
+    "code": "POLCA-SPHERICAL-BEARING-MEDIAN-2026",
+    "name": "Łożyska sferyczne — mediana EPD zakładów jednego producenta (dane zastępcze)",
+    "category": "materiał",
+    "module_default": "A1-A3",
+    "unit": "kg",
+    "gwp_total_kg_co2e": 3.86,
+    "year": 2026,
+    "publication_year": 2026,
+    "last_reviewed_at": "2026-12-09",
+    "next_review_due": "2027-12-09",
+    "review_cycle": "annual",
+    "geography": "HU/CN/TR",
+    "technology": "Wytwarzanie łożysk sferycznych do mostów i budynków. Łożyska wykonuje się ze stali, stali nierdzewnej i materiału ślizgowego z polietylenu. Metale stanowią 98,2% masy wyrobu.",
+    "data_quality": "verified_sector_epd_reference",
+    "status": "published_sector_dataset",
+    "source_name": "Mediana trzech EPD łożysk sferycznych RESTON-SPHERICAL (mageba): zakłady w Nyírteleku, Szanghaju i Kocaeli",
+    "source_url": "https://www.mageba-group.com/cz/data/docs/en_CZ/54575/EPD-RESTON-SPHERICAL-bearing-MaCN-2026-05-26.pdf#page=10",
+    "scope": "Mediana wyników A1–A3 z trzech ważnych deklaracji środowiskowych łożysk sferycznych RESTON-SPHERICAL z zakładów producenta na Węgrzech, w Chinach i w Turcji. Wyniki wynoszą od 2,77 do 3,90 kg CO₂e/kg. Moduł D nie jest uwzględniony. W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy łożysk.",
+    "methodology_note": "W dniu opracowania nie były dostępne deklaracje środowiskowe łożysk konstrukcyjnych z zakładów w Polsce. Dla łożysk sferycznych znaleźliśmy trzy deklaracje jednego producenta, po jednej dla każdego zakładu. Wszystkie deklaracje podają wynik na 1 kg łożyska, dlatego nie przeliczaliśmy wyników. Deklaracja łożysk garnkowych RESTON-POT z zakładu na Węgrzech (HUB-7194) podaje 4,38 kg CO₂e/kg; nie uwzględniliśmy jej w medianie, ponieważ dotyczy innego rodzaju łożysk.",
+    "limitations": "Dane zastępcze: deklaracje dotyczą zakładów spoza Polski. Wszystkie deklaracje pochodzą od jednego producenta. Wartość nie dotyczy łożysk elastomerowych, garnkowych ani trzpieni do złączy konstrukcyjnych.",
+    "preferred_replacement": "W deklaracji wyrobu należy stosować wskaźnik z deklaracji dostawcy łożysk.",
+    "publication_status": "published_sector_dataset",
+    "review_required": false,
+    "use_allowed_for": [
+      "screening",
+      "internal_report",
+      "epd_preparation"
+    ],
+    "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
+    "source_trace": [
+      {
+        "name": "HUB-2481",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "mageba, Nyírtelek (Węgry)",
+        "product": "łożyska sferyczne RESTON-SPHERICAL",
+        "source_valid_until": "2029-12-27",
+        "gwp_total_kg_co2e": 3.9,
+        "url": "https://www.mageba-group.com/cz/data/docs/en_CZ/53782/EPD-RESTON-SPHERICAL-bearing-2025-01-06.pdf#page=8"
+      },
+      {
+        "name": "HUB-6358",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "mageba, Szanghaj (Chiny)",
+        "product": "łożyska sferyczne RESTON-SPHERICAL",
+        "source_valid_until": "2031-05-17",
+        "gwp_total_kg_co2e": 3.86,
+        "url": "https://www.mageba-group.com/cz/data/docs/en_CZ/54575/EPD-RESTON-SPHERICAL-bearing-MaCN-2026-05-26.pdf#page=10"
+      },
+      {
+        "name": "HUB-6117",
+        "type": "manufacturer_epd",
+        "role": "Wynik A1–A3 uwzględniony w medianie.",
+        "manufacturer": "mageba, Kocaeli (Turcja)",
+        "product": "łożyska sferyczne RESTON-SPHERICAL",
+        "source_valid_until": "2031-04-23",
+        "gwp_total_kg_co2e": 2.77,
+        "url": "https://www.mageba-group.com/cz/data/docs/en_CZ/54678/MaHU-RESTON-SPHERICAL-EPD-HUB-6117-2026-05.pdf#page=10"
+      }
+    ],
+    "methodology_url": "/wyroby/05.html",
+    "evidence_level": "sector_proxy",
+    "selection_mode": "context_specific_assessment",
+    "product_groups": [
+      "ogolne-epd"
+    ],
+    "material_role": "łożyska konstrukcyjne, stal",
+    "record_use_status": "reference_requires_assessment",
+    "epd_use_status": "requires_context_specific_assessment",
+    "data_level": "aggregated_indicators_and_parameters"
+  },
+  "metadata_revision": "2026-11-23",
+  "current_catalog_url": "/data/portal-catalog.json"
+}
