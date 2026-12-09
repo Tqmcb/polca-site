@@ -237,3 +237,37 @@ body.portal .home-products-list a { align-items: center; }
 @media print, (forced-colors: active) {
   .home-atlas-band::before { display: none; }
 }
+/* Pas liczb pod pierwszym ekranem */
+.home-figures{background:var(--home-navy);color:#fff;position:relative}
+.home-figures::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--home-red)}
+.home-figures ul{list-style:none;margin:0;padding:clamp(28px,3.4vw,44px) 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.home-figures li+li{border-left:1px solid rgba(255,255,255,.18)}
+body.portal .home-figures a{display:block;padding:4px clamp(14px,2vw,30px);color:#fff;text-decoration:none}
+.home-figures li:first-child a{padding-left:0}
+.home-figures strong{display:block;font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(2.6rem,4.6vw,4rem);line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.home-figures strong small{font-family:var(--portal-font);font-size:.32em;font-weight:600;letter-spacing:0;margin-left:.2em;color:#f3b7c4}
+.home-figures span{display:block;margin-top:10px;font-size:var(--text-sm);line-height:1.4;color:#c9d4e6;max-width:26ch}
+body.portal .home-figures a:hover strong,body.portal .home-figures a:focus-visible strong{color:#f3b7c4}
+.home-figures a:focus-visible{outline:2px solid #fff;outline-offset:4px}
+@media(max-width:860px){.home-figures ul{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:26px}.home-figures li:nth-child(3){border-left:0}.home-figures li:nth-child(3) a{padding-left:0}}
+/* Przepływy energii na mapie (import 2025) */
+.ea-flow-b{fill:none;stroke:#bd183d;stroke-opacity:.14;stroke-linecap:round}
+.ea-flow{fill:none;stroke:#bd183d;stroke-linecap:round;stroke-dasharray:1 14;animation:ea-flow 1.6s linear infinite}
+.ea-flow-end{fill:#bd183d}
+.ea-flow-l{fill:#bd183d;font-size:15px;font-weight:700;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.home-intro .ea-flow-l{font-size:clamp(13px,30px - 2.8cqw,19px)}
+.ea-pulse{fill:none;stroke:#bd183d;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:ea-pulse 2.4s ease-out infinite}
+@keyframes ea-flow{to{stroke-dashoffset:-15}}
+@keyframes ea-pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(3.2);opacity:0}}
+@media(prefers-reduced-motion:reduce){.ea-flow,.ea-pulse{animation:none}.ea-pulse{display:none}.ea-flow{stroke-dasharray:none;stroke-opacity:.6}}
+.ea-flow{stroke-dasharray:0 16;animation-duration:1.1s}
+.ea-flow-b{stroke-opacity:.18}
+/* Import w kolorze odnośników portalu; czerwień zostaje dla przykładów danych */
+.ea-flow-b{stroke:#184ac6}.ea-flow{stroke:#184ac6}.ea-flow-end{fill:#184ac6}.ea-flow-l{fill:#184ac6}
+.ea-pulse{stroke:#bd183d}
+.ea-key-import::before{content:"";display:inline-block;width:22px;height:0;border-top:3px dotted #184ac6;vertical-align:middle;margin-right:6px}
+.environment-atlas:not(:has([value="wszystkie"]:checked)):not(:has([value="energia"]:checked)) .ea-key-import{display:none}
+.ea-legend > span.ea-key-import::before{width:22px;height:0;background:none;border-radius:0;transform:none;border-top:3px dotted #184ac6;margin:0}
+@media(max-width:640px){.ea-flow-l{display:none}}
+.ea-fl{pointer-events:visibleStroke;cursor:help}.ea-fl:hover .ea-flow-b{stroke-opacity:.45}
+.home-routes-wrap .home-routes{border-bottom:1px solid var(--portal-line)}
