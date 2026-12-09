@@ -1259,6 +1259,25 @@
         "dane zastępcze"
       ],
       "include_source_trace": true
+    },
+    "POLCA-SPHERICAL-BEARING-MEDIAN-2026": {
+      "title": "Łożyska sferyczne — mediana EPD zakładów jednego producenta (dane zastępcze)",
+      "category_id": "materialy",
+      "year_type": "publication",
+      "status_id": "reference",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "boundary": "A1–A3",
+      "description": "Mediana wyników A1–A3 z trzech deklaracji środowiskowych łożysk sferycznych jednego producenta z zakładów na Węgrzech, w Chinach i w Turcji. Wyniki wynoszą od 2,77 do 3,90 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+      "methodology_href": "/wyroby/05.html",
+      "keywords": [
+        "POLCA-SPHERICAL-BEARING-MEDIAN-2026",
+        "łożyska konstrukcyjne",
+        "łożyska sferyczne",
+        "łożyska mostowe",
+        "EN 1337",
+        "dane zastępcze"
+      ],
+      "include_source_trace": true
     }
   },
   "residual_energy_2025": {

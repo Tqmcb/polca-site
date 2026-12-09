@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "catalog_version": "2026-12-06.1",
   "counts": {
-    "data_positions": 57,
+    "data_positions": 58,
     "withdrawn_positions": 12,
     "parameter_sets": 1,
     "control_references": 8,
@@ -5417,6 +5417,94 @@
       "value": 1.708,
       "cpr_family_ids": [
         35
+      ],
+      "cpr_related": [],
+      "cpr_scope_note": null
+    },
+    {
+      "id": "POLCA-SPHERICAL-BEARING-MEDIAN-2026",
+      "title": "Łożyska sferyczne — mediana EPD zakładów jednego producenta (dane zastępcze)",
+      "kind": "dataset",
+      "category_id": "materialy",
+      "category_label": "Materiały",
+      "year": 2026,
+      "year_type": "publication",
+      "status_id": "reference",
+      "status_label": "Wartość referencyjna",
+      "description": "Mediana wyników A1–A3 z trzech deklaracji środowiskowych łożysk sferycznych jednego producenta z zakładów na Węgrzech, w Chinach i w Turcji. Wyniki wynoszą od 2,77 do 3,90 kg CO₂e/kg. Moduł D nie jest uwzględniony.",
+      "href": "/dane/polca-spherical-bearing-median-2026.html",
+      "unit": "kg CO₂e/kg",
+      "boundary": "A1–A3",
+      "indicator_label": "Całkowity wpływ na klimat (GWP-total)",
+      "source_name": "Mediana trzech EPD łożysk sferycznych RESTON-SPHERICAL (mageba): zakłady w Nyírteleku, Szanghaju i Kocaeli",
+      "source_url": "https://www.mageba-group.com/cz/data/docs/en_CZ/54575/EPD-RESTON-SPHERICAL-bearing-MaCN-2026-05-26.pdf#page=10",
+      "formats": [
+        "JSON"
+      ],
+      "downloads": [
+        {
+          "label": "Rekord z metryką — JSON",
+          "format": "JSON",
+          "href": "/data/portal-records/POLCA-SPHERICAL-BEARING-MEDIAN-2026.json"
+        }
+      ],
+      "methodology_href": "/wyroby/05.html",
+      "related_ids": [],
+      "keywords": [
+        "POLCA-SPHERICAL-BEARING-MEDIAN-2026",
+        "łożyska konstrukcyjne",
+        "łożyska sferyczne",
+        "łożyska mostowe",
+        "EN 1337",
+        "dane zastępcze",
+        "ślad węglowy",
+        "wpływ na klimat",
+        "wyrób",
+        "produkt"
+      ],
+      "record_type": "indicator_value",
+      "geography": "HU/CN/TR",
+      "reference_unit": "kg",
+      "source_record_href": "/data/datasets/POLCA-SPHERICAL-BEARING-MEDIAN-2026.json",
+      "source_trace": [
+        {
+          "name": "HUB-2481",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "mageba, Nyírtelek (Węgry)",
+          "product": "łożyska sferyczne RESTON-SPHERICAL",
+          "source_valid_until": "2029-12-27",
+          "gwp_total_kg_co2e": 3.9,
+          "url": "https://www.mageba-group.com/cz/data/docs/en_CZ/53782/EPD-RESTON-SPHERICAL-bearing-2025-01-06.pdf#page=8"
+        },
+        {
+          "name": "HUB-6358",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "mageba, Szanghaj (Chiny)",
+          "product": "łożyska sferyczne RESTON-SPHERICAL",
+          "source_valid_until": "2031-05-17",
+          "gwp_total_kg_co2e": 3.86,
+          "url": "https://www.mageba-group.com/cz/data/docs/en_CZ/54575/EPD-RESTON-SPHERICAL-bearing-MaCN-2026-05-26.pdf#page=10"
+        },
+        {
+          "name": "HUB-6117",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "mageba, Kocaeli (Turcja)",
+          "product": "łożyska sferyczne RESTON-SPHERICAL",
+          "source_valid_until": "2031-04-23",
+          "gwp_total_kg_co2e": 2.77,
+          "url": "https://www.mageba-group.com/cz/data/docs/en_CZ/54678/MaHU-RESTON-SPHERICAL-EPD-HUB-6117-2026-05.pdf#page=10"
+        }
+      ],
+      "limitations": "Dane zastępcze: deklaracje dotyczą zakładów spoza Polski. Wszystkie deklaracje pochodzą od jednego producenta. Wartość nie dotyczy łożysk elastomerowych, garnkowych ani trzpieni do złączy konstrukcyjnych.",
+      "publication_year": 2026,
+      "methodology_note": "W dniu opracowania nie były dostępne deklaracje środowiskowe łożysk konstrukcyjnych z zakładów w Polsce. Dla łożysk sferycznych znaleźliśmy trzy deklaracje jednego producenta, po jednej dla każdego zakładu. Wszystkie deklaracje podają wynik na 1 kg łożyska, dlatego nie przeliczaliśmy wyników. Deklaracja łożysk garnkowych RESTON-POT z zakładu na Węgrzech (HUB-7194) podaje 4,38 kg CO₂e/kg; nie uwzględniliśmy jej w medianie, ponieważ dotyczy innego rodzaju łożysk.",
+      "data_transfer": "Wartość wyznaczona na podstawie danych z zakładów położonych poza Polską lub danych europejskich i przyjęta dla Polski bez przeliczenia na polski miks energii elektrycznej.",
+      "value": 3.86,
+      "cpr_family_ids": [
+        5
       ],
       "cpr_related": [],
       "cpr_scope_note": null
