@@ -1,10 +1,10 @@
 {
   "registry": {
     "id": "POLCA-REF-MMA-2026-MVP",
-    "name": "poLCA — historyczny katalog wskaźników i parametrów modeli",
-    "version": "2026.6-mma",
+    "name": "poLCA — katalog źródłowy wskaźników i parametrów modeli",
+    "version": "2026.12-wypelniacz",
     "status": "legacy_metadata",
-    "published_at": "2026-05-11",
+    "published_at": "2026-12-10",
     "operator": "Multicert Sp. z o.o. / EPD Polska",
     "methodology_basis": [
       "EN 15804+A2",
@@ -17,6 +17,15 @@
     "default_value_rule": "Wartość referencyjną można rozważyć przy luce danych po uzasadnieniu jej doboru. Katalog nie ustanawia obowiązku użycia poLCA ani zakazu innych właściwych źródeł.",
     "producer_data_rule": "Dane kluczowe dla wyniku, w szczególności lepiszcze, cement, energia, paliwa, główne surowce i transport, mają pochodzić od producenta, dostawcy, EPD albo zweryfikowanych dokumentów klienta, jeżeli są dostępne.",
     "ready_dataset_rule": "Plik zachowano dla odczytu starszego schematu. Bieżące opisy, metryki i statusy są w current_catalog_url; zastosowanie w EPD wymaga oceny konkretnego przypadku.",
+    "dpp_readiness": {
+      "status": "not_implemented",
+      "format": "JSON",
+      "export_formats": [
+        "JSON"
+      ],
+      "note": "Własny schemat JSON; brak zwalidowanego eksportu ILCD+EPD i wdrożonego paszportu cyfrowego.",
+      "documentation_url": "/o-polca/gotowosc-dpp.html"
+    },
     "methodology_basis_status": "references_not_conformity_assessment"
   },
   "dataset": {
@@ -27,8 +36,8 @@
     "unit": "t",
     "gwp_total_kg_co2e": null,
     "year": 2026,
-    "last_reviewed_at": "2026-11-23",
-    "next_review_due": "2027-11-23",
+    "last_reviewed_at": "2026-12-10",
+    "next_review_due": "2027-12-10",
     "review_cycle": "annual",
     "geography": "PL",
     "technology": "Wytwarzanie mieszanek mineralno-asfaltowych w wytwórni cyklicznej lub ciągłej; technologia na gorąco (HMA) i na ciepło (WMA), z opcjonalnym udziałem granulatu asfaltowego (RA).",
@@ -202,7 +211,7 @@
         {
           "code": "FILLER-LIMESTONE",
           "name": "Wypełniacz wapienny",
-          "value_kg_co2e_per_t": 72,
+          "value_kg_co2e_per_t": 28.4,
           "source": "POLCA-FILLER-LIMESTONE-DEFAULT-2026"
         },
         {
@@ -321,7 +330,7 @@
         "actual_production_mt_per_year": "20-25 mln ton/rok",
         "source": "Ammann (2022), PSAW"
       },
-      "key_finding": "W recepturze AC 16 W zawierającej 46 kg lepiszcza na tonę wkład asfaltu drogowego wynosi 24,38 kg CO₂e/t, czyli 77,6% wyniku A1."
+      "key_finding": "W recepturze AC 16 W zawierającej 46 kg lepiszcza na tonę wkład asfaltu drogowego wynosi 24,38 kg CO₂e/t, czyli 83,3% wyniku A1."
     },
     "data_quality_rating": {
       "system": "EN 15804+A2 / EF 3.1 pedigree matrix",
@@ -345,6 +354,6 @@
     "data_level": "aggregated_indicators_and_parameters",
     "model_variant_status": "catalog_factors_and_historical_parameters"
   },
-  "metadata_revision": "2026-11-23",
+  "metadata_revision": "2026-12-10",
   "current_catalog_url": "/data/portal-catalog.json"
 }
