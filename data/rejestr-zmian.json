@@ -58,6 +58,23 @@
       "data": "2026-12-10",
       "kategoria": "aktualizacja_danych",
       "status": "zakonczony",
+      "dotyczy": "POLCA-MMA-CLIENT-EXAMPLE-AC16W-20RAP-2026",
+      "tytul": "Nowe wyniki modułów C1–C4 i D dla mieszanki AC 16 W z 20% granulatu asfaltowego",
+      "opis": "Przeliczyliśmy moduły C1–C4 i D w przykładowym profilu klienta (mieszanka AC 16 W z 20% granulatu asfaltowego). Przyjęliśmy zużycie 0,40 l/t oleju napędowego przy frezowaniu, transport destruktu na odległość 35 km oraz zużycie 0,37 l/t oleju napędowego przy ładowaniu i kruszeniu. Przyjęliśmy, że 85% destruktu zastępuje składniki nowych mieszanek mineralno-asfaltowych, a 15% zastępuje kruszywo naturalne w warstwach niezwiązanych. Wynik modułów C1–C4 wynosi 5,815 kg CO₂e/t (poprzednio 4,921 kg CO₂e/t). Wynik modułu D wynosi −25,253 kg CO₂e/t (poprzednio −6,400 kg CO₂e/t). Korzyść w module D obliczyliśmy dla zastąpionych składników pierwotnych nowych mieszanek oraz dla zastąpionego kruszywa naturalnego. Granulatowi asfaltowemu zawartemu w recepturze nie przypisaliśmy korzyści.",
+      "podstawa": "CEN/TS 18301, pkt 6.3.9 d); TNO 2020 R10987, tabela 13; deklaracje środowiskowe mieszanek mineralno-asfaltowych z Czech, Danii, Niemiec, Norwegii, Polski, Słowacji i Szwecji; EAPA, Asphalt in Figures 2024.",
+      "link": "/data/mma-client-example.json",
+      "zastapione_wydania": [
+        {
+          "wersja": "2026.6",
+          "status": "superseded",
+          "plik": "/data/archiwum/2026.6/mma-client-example.json"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-10",
+      "kategoria": "aktualizacja_danych",
+      "status": "zakonczony",
       "dotyczy": "POLCA-FILLER-LIMESTONE-DEFAULT-2026 oraz modele mieszanek mineralno-asfaltowych",
       "tytul": "Nowa wartość domyślna dla wypełniacza wapiennego: 28,4 kg CO₂e/t",
       "opis": "Zmieniliśmy wartość domyślną dla wypełniacza wapiennego z 72 na 28,4 kg CO₂e/t. Nowa wartość jest medianą wyników A1–A3 z trzech deklaracji. Wyniki te wynoszą od 23 do 72 kg CO₂e/t. Deklaracja sektorowa CCA-Europe dla odmiany GCC-Dry Coarse wygasła 30.11.2026 r. W medianie uwzględniliśmy dane z tej deklaracji za 2020 r. Po przeliczeniu wyniki A1–A3 mieszanek mineralno-asfaltowych wynoszą: AC 11 S – 66,77 kg CO₂e/t, AC 16 W – 59,76 kg CO₂e/t, SMA 11 S – 74,22 kg CO₂e/t. Nowe wyniki podaliśmy w tabeli wskaźników POLCA-GWP-2026.8 i w zestawieniu głównych źródeł wpływu mieszanek mineralno-asfaltowych w wersji 2026.7.",
