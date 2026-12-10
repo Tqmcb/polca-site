@@ -5,7 +5,7 @@
     /* ---- Stałe wartości obliczeniowe (default data) ---- */
     var GWP = {
         aggFine: 3.86,        // kruszywo naturalne: piasek / żwir
-        filler: 72,          // wypełniacz wapienny
+        filler: 28.4,         // wypełniacz wapienny
         fiber: 800,           // włókno celulozowe (stabilizator SMA)
         ra: 0,                // granulat asfaltowy RA — cut-off (A1 = 0)
         addWma: 1200          // dodatek WMA chemiczny
@@ -336,7 +336,7 @@
         var presetName = presetSel.value;
         var pLabel = PRESETS[presetName] ? PRESETS[presetName].label : 'Własna receptura';
         var lines = [];
-        lines.push('Kalkulator MMA — poLCA;Własny format poLCA 2.0;Założenia z 23.11.2026');
+        lines.push('Kalkulator MMA — poLCA;Własny format poLCA 2.0;Założenia z 10.12.2026');
         lines.push('Preset;' + pLabel);
         lines.push('Technologia;' + r.tech);
         lines.push('Paliwo wytwórni;' + (r.fuel === 'gaz' ? 'gaz ziemny' : 'olej opałowy'));
@@ -354,7 +354,7 @@
         lines.push('A3 — produkcja (paliwo ' + num6(r.fuelEm) + ' + energia el. ' + num6(r.el) + ');' + num6(r.a3) + ';' + num6(p.share.a3));
         lines.push('Oszacowanie A1-A3 — łącznie;' + num6(r.total) + ';100');
         lines.push('');
-        lines.push('Zakres;Założenia MMA z 23.11.2026. Energia Polska 2025 v5 (GWP-total). Suma orientacyjnych współczynników o różnych zakresach; zastosowanie w EPD wymaga odrębnej oceny danych i metody.');
+        lines.push('Zakres;Założenia MMA z 10.12.2026. Energia Polska 2025 v5 (GWP-total). Suma orientacyjnych współczynników o różnych zakresach; zastosowanie w EPD wymaga odrębnej oceny danych i metody.');
         copyText(lines.join('\n'), el('mmaExportCsv'), 'Kopiuj CSV');
     }
 
@@ -366,7 +366,7 @@
         var obj = {
             tool: 'poLCA — Kalkulator MMA',
             schema: 'polca-mma-calculation/2.0',
-            assumptions_version: 'MMA 2026-11-23, WT-2 2014 cz. I, PL2025_PHYSICAL_DELIVERED_v5',
+            assumptions_version: 'MMA 2026-12-10, WT-2 2014 cz. I, PL2025_PHYSICAL_DELIVERED_v5',
             indicator: 'Orientacyjne oszacowanie klimatyczne ze współczynników o różnych zakresach',
             note: 'Energia Polska 2025 v5 (GWP-total). Wynik służy do analizy scenariuszy. Zastosowanie w deklaracji EPD wymaga oceny danych i metody przez jej autora i weryfikatora.',
             preset: PRESETS[presetName] ? PRESETS[presetName].label : 'Własna receptura',

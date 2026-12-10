@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026-12-06.1",
+  "catalog_version": "2026-12-10.1",
   "categories": {
     "energia": "Energia",
     "paliwa": "Paliwa",
@@ -274,7 +274,7 @@
       "category_id": "mma",
       "year_type": "publication",
       "status_id": "default",
-      "description": "Wartość dla 1 t wypełniacza stosowanego w mieszankach asfaltowych.",
+      "description": "Wartość domyślna dla 1 t wypełniacza do mieszanek mineralno-asfaltowych. Jest to mediana wyników z trzech deklaracji środowiskowych: dwóch deklaracji producentów i jednej deklaracji sektorowej.",
       "methodology_href": "/c-pcr/mma.html",
       "keywords": [
         "POLCA-FILLER-LIMESTONE-DEFAULT-2026",
@@ -3416,18 +3416,26 @@
     },
     {
       "id": "collection-gwp-table",
-      "title": "Wcześniejsza tabela wskaźników",
+      "title": "Tabela wskaźników POLCA-GWP i wydania archiwalne",
       "kind": "collection",
-      "description": "Wydanie POLCA-GWP-2026.7 podaje dla cementu wartości netto i brutto. Obejmuje również współczynniki dla pozostałych materiałów i energii oraz wyniki dla mieszanek asfaltowych.",
+      "description": "Wydanie POLCA-GWP-2026.8 uwzględnia nową wartość domyślną dla wypełniacza wapiennego i przeliczone wyniki mieszanek asfaltowych. Tabela zawiera również wskaźniki dla energii i pozostałych materiałów, w tym wartości netto i brutto dla cementu.",
       "href": "/data/polca-gwp-v2026-1.json",
       "downloads": [
         {
-          "label": "POLCA-GWP-2026.7",
+          "label": "POLCA-GWP-2026.8",
           "href": "/data/polca-gwp-v2026-1.json"
         },
         {
-          "label": "POLCA-GWP-2026.7",
+          "label": "POLCA-GWP-2026.8",
           "href": "/data/polca-gwp-v2026-1.csv"
+        },
+        {
+          "label": "Archiwum POLCA-GWP-2026.7",
+          "href": "/data/archiwum/POLCA-GWP-2026.7/polca-gwp-v2026-1.json"
+        },
+        {
+          "label": "Archiwum POLCA-GWP-2026.7",
+          "href": "/data/archiwum/POLCA-GWP-2026.7/polca-gwp-v2026-1.csv"
         },
         {
           "label": "Archiwum POLCA-GWP-2026.6",
@@ -3451,7 +3459,7 @@
       "id": "collection-mma",
       "title": "Trzy przykładowe mieszanki asfaltowe",
       "kind": "collection",
-      "description": "Rekordy AC 11 S, AC 16 W i SMA 11 S po korekcie z 23.11.2026 r. Plik zawiera również osiem wyników archiwalnych.",
+      "description": "Rekordy AC 11 S, AC 16 W i SMA 11 S przeliczone 10.12.2026 r. po zmianie wartości domyślnej dla wypełniacza wapiennego. Plik zawiera również osiem wyników archiwalnych.",
       "href": "/data/datasets/POLCA-MMA-MIXES-2026.json",
       "member_ids": [
         "POLCA-MMA-AC11S-2026",

@@ -2,7 +2,7 @@
   "meta": {
     "title": "poLCA — rejestr przeglądów i zmian bazy referencyjnej",
     "version": "2026.12",
-    "updated_at": "2026-12-07",
+    "updated_at": "2026-12-10",
     "operator": "Multicert Sp. z o.o. / EPD Polska",
     "purpose": "Publiczny zapis przeglądów okresowych, aktualizacji danych i zmian metodycznych w bazie poLCA. Rejestr realizuje zasadę audytowalności z polityki aktualizacji: każde wydanie ma numer wersji, datę przeglądu i opis zmian.",
     "policy_url": "data/update-policy.json",
@@ -54,6 +54,33 @@
     }
   ],
   "wpisy": [
+    {
+      "data": "2026-12-10",
+      "kategoria": "aktualizacja_danych",
+      "status": "zakonczony",
+      "dotyczy": "POLCA-FILLER-LIMESTONE-DEFAULT-2026 oraz modele mieszanek mineralno-asfaltowych",
+      "tytul": "Nowa wartość domyślna dla wypełniacza wapiennego: 28,4 kg CO₂e/t",
+      "opis": "Zmieniliśmy wartość domyślną dla wypełniacza wapiennego z 72 na 28,4 kg CO₂e/t. Nowa wartość jest medianą wyników A1–A3 z trzech deklaracji. Wyniki te wynoszą od 23 do 72 kg CO₂e/t. Deklaracja sektorowa CCA-Europe dla odmiany GCC-Dry Coarse wygasła 30.11.2026 r. W medianie uwzględniliśmy dane z tej deklaracji za 2020 r. Po przeliczeniu wyniki A1–A3 mieszanek mineralno-asfaltowych wynoszą: AC 11 S – 66,77 kg CO₂e/t, AC 16 W – 59,76 kg CO₂e/t, SMA 11 S – 74,22 kg CO₂e/t. Nowe wyniki podaliśmy w tabeli wskaźników POLCA-GWP-2026.8 i w zestawieniu głównych źródeł wpływu mieszanek mineralno-asfaltowych w wersji 2026.7.",
+      "podstawa": "CCA-Europe (EPD-IES-0002919:001), GDR Mineraria (EPD-IES-0024474:001) i Naujasis kalcitas (EPD-IES-0012771:001).",
+      "link": "/dane/polca-filler-limestone-default-2026.html",
+      "zastapione_wydania": [
+        {
+          "wersja": "POLCA-GWP-2026.7",
+          "status": "superseded",
+          "plik": "/data/archiwum/POLCA-GWP-2026.7/polca-gwp-v2026-1.json"
+        },
+        {
+          "wersja": "2026.6",
+          "status": "superseded",
+          "plik": "/data/archiwum/2026.6/mma-hotspots.json"
+        },
+        {
+          "wersja": "2026.11-cement-netto",
+          "status": "superseded",
+          "plik": "/data/archiwum/2026.11-cement-netto/datasets.json"
+        }
+      ]
+    },
     {
       "data": "2026-12-09",
       "kategoria": "nowe_dane",
@@ -392,6 +419,6 @@
       "podstawa": "Polityka aktualizacji poLCA — audytowalność"
     }
   ],
-  "metadata_revision": "2026-12-06",
+  "metadata_revision": "2026-12-10",
   "current_catalog_url": "/data/portal-catalog.json"
 }

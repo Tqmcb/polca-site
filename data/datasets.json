@@ -2,9 +2,9 @@
   "registry": {
     "id": "POLCA-REF-MMA-2026-MVP",
     "name": "poLCA — katalog źródłowy wskaźników i parametrów modeli",
-    "version": "2026.11-cement-netto",
+    "version": "2026.12-wypelniacz",
     "status": "legacy_metadata",
-    "published_at": "2026-11-24",
+    "published_at": "2026-12-10",
     "operator": "Multicert Sp. z o.o. / EPD Polska",
     "methodology_basis": [
       "EN 15804+A2",
@@ -1006,20 +1006,20 @@
       "category": "materiał",
       "module_default": "A1-A3",
       "unit": "t",
-      "gwp_total_kg_co2e": 72,
+      "gwp_total_kg_co2e": 28.4,
       "year": 2026,
-      "last_reviewed_at": "2026-11-23",
-      "next_review_due": "2027-11-23",
+      "last_reviewed_at": "2026-12-10",
+      "next_review_due": "2027-12-10",
       "review_cycle": "annual",
-      "geography": "PL/LT",
+      "geography": "Europa: Litwa, Włochy, UE-28 z Norwegią i Turcją; dane zastępcze dla Polski",
       "technology": "Produkcja wypełniacza wapiennego przed transportem",
-      "data_quality": "manufacturer_epd_reference",
+      "data_quality": "epd_median_default_proxy",
       "status": "published_sector_dataset",
-      "source_name": "Naujasis kalcitas, EPD-IES-0012771 (EPD International)",
-      "source_url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/80d4505c-5b4d-4c0f-3865-08dc2e3a4f3f/Documents#page=10",
+      "source_name": "CCA-Europe (EPD-IES-0002919:001), GDR Mineraria (EPD-IES-0024474:001) i Naujasis kalcitas (EPD-IES-0012771:001)",
+      "source_url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/adb08729-b173-4e34-a84c-08d9a99d445e/Documents#page=6",
       "scope": "Produkcja do bramy zakładu (A1–A3). Dostawę do odbiorcy rozlicza się oddzielnie.",
-      "methodology_note": "Brak ważnej polskiej deklaracji dla wypełniacza wapiennego; przyjęto jedyną znalezioną deklarację z regionu (Litwa). Wcześniejszy opis rekordu powoływał się na wartość 0,023 kg CO₂e/kg, której ta deklaracja nie zawiera. Wskaźnik obejmuje całkowity wpływ na klimat (GWP-total) w modułach A1–A3 według deklaracji środowiskowych zgodnych z EN 15804+A2. W deklaracji środowiskowej wyrobu należy stosować deklarację dostawcy użytego materiału.",
-      "limitations": "Nie rozróżnia technologii mielenia, suszenia, pochodzenia surowca ani transportu.",
+      "methodology_note": "Przy braku danych dostawcy przyjęto medianę trzech wyników A1–A3 według EN 15804+A2. Wynoszą one: 23 kg CO₂e/t, 28,4 kg CO₂e/t i 72 kg CO₂e/t. Deklaracja sektorowa CCA-Europe dla odmiany GCC-Dry Coarse (d₅₀ 25–100 µm) wygasła 30.11.2026 r. W medianie uwzględniono pochodzące z niej dane sektorowe za 2020 r. dla 28 państw Unii Europejskiej, Norwegii i Turcji. Wynik 44,1 kg CO₂e/t dla drobniej mielonej odmiany GCC-Dry Fine (d₅₀ 5–25 µm) podano wyłącznie do porównania.",
+      "limitations": "Wyniki trzech deklaracji mieszczą się w przedziale 23–72 kg CO₂e/t. Przy wyborze danych dla konkretnego zakładu należy uwzględnić zużycie energii do suszenia i mielenia wypełniacza.",
       "preferred_replacement": "W deklaracji środowiskowej wyrobu należy stosować deklarację dostawcy użytego materiału.",
       "publication_status": "published_sector_dataset",
       "review_required": false,
@@ -1031,18 +1031,48 @@
       "quality_rule": "Rekord otrzymuje status pozycji istotnej dla jakości danych i wskazuje lepsze źródło: dane pierwotne, EPD lub audyt.",
       "source_trace": [
         {
-          "name": "EPD-IES-0012771 (EPD International)",
+          "name": "EPD-IES-0002919:001",
+          "type": "sector_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie. Dane sektorowe za 2020 r. Deklaracja wygasła 30.11.2026 r.",
+          "declaration_owner": "CCA-Europe",
+          "product": "Dry ground calcium carbonate (GCC-Dry) Coarse",
+          "source_valid_until": "2026-11-30",
+          "gwp_total_kg_co2e": 28.4,
+          "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/adb08729-b173-4e34-a84c-08d9a99d445e/Documents#page=6"
+        },
+        {
+          "name": "EPD-IES-0024474:001",
           "type": "manufacturer_epd",
-          "role": "Wynik A1–A3 wykorzystany w rekordzie.",
-          "manufacturer": "Naujasis kalcitas",
-          "product": "mączka wapienna, Litwa",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Gola della Rossa Mineraria (GDR Mineraria), Włochy",
+          "product": "Micronized Limestone from quarry",
+          "source_valid_until": "2031-07-01",
+          "gwp_total_kg_co2e": 23,
+          "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/ed5e7143-a12c-46ea-4663-08ded69dccbb/Documents#page=12"
+        },
+        {
+          "name": "EPD-IES-0012771:001",
+          "type": "manufacturer_epd",
+          "role": "Wynik A1–A3 uwzględniony w medianie.",
+          "manufacturer": "Naujasis kalcitas, Litwa",
+          "product": "Calcium carbonate filler",
           "source_valid_until": "2029-02-27",
           "gwp_total_kg_co2e": 72,
           "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/80d4505c-5b4d-4c0f-3865-08dc2e3a4f3f/Documents#page=10"
+        },
+        {
+          "name": "EPD-IES-0005192:001",
+          "type": "sector_epd",
+          "role": "Wynik dla odmiany drobniej mielonej podano do porównania i nie uwzględniono go w medianie. Deklaracja wygasła 30.11.2026 r.",
+          "declaration_owner": "CCA-Europe",
+          "product": "Dry ground calcium carbonate (GCC-Dry) Fine",
+          "source_valid_until": "2026-11-30",
+          "gwp_total_kg_co2e": 44.1,
+          "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/89c7f123-1dc0-4352-fcce-08d9b0a7bf57/Documents#page=6"
         }
       ],
       "methodology_url": "https://polca.org.pl/metodyka.html",
-      "open_data_note": "Wskaźnik referencyjny na podstawie deklaracji producentów. W deklaracji środowiskowej wyrobu należy stosować deklarację dostawcy użytego materiału.",
+      "open_data_note": "Mediana jest wartością zastępczą dla Polski. Do obliczenia wyniku dla wypełniacza z konkretnego polskiego zakładu potrzebne są dane o produkcji w tym zakładzie. W deklaracji środowiskowej wyrobu należy stosować deklarację dostawcy użytego materiału.",
       "evidence_level": "sector_proxy",
       "source_policy": {
         "priority": "dane kopalni lub EPD > regionalny dataset poLCA > proxy publiczne",
@@ -1052,7 +1082,7 @@
       "selection_mode": "context_specific_assessment",
       "user_choice_policy": "Dobór źródła uzasadnia się produktem, dostawcą, geografią, rokiem, rodzajem wskaźnika i zakresem obliczenia. Rekord nie jest wybierany automatycznie jako obowiązkowy.",
       "default_methodology": {
-        "declared_value": "72 kg CO2e/t",
+        "declared_value": "28,4 kg CO2e/t",
         "module": "A1–A3 u producenta, A1 jako składnik wyrobu",
         "system_boundary": "Produkcja do bramy zakładu (A1–A3). Dostawę do odbiorcy rozlicza się oddzielnie.",
         "process_model": [
@@ -1064,12 +1094,27 @@
         ],
         "source_basis": [
           {
-            "name": "EPD-IES-0012771 (EPD International)",
+            "name": "EPD-IES-0002919:001",
+            "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/adb08729-b173-4e34-a84c-08d9a99d445e/Documents#page=6",
+            "role": "Wynik A1–A3 uwzględniony w medianie. Dane sektorowe za 2020 r. Deklaracja wygasła 30.11.2026 r."
+          },
+          {
+            "name": "EPD-IES-0024474:001",
+            "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/ed5e7143-a12c-46ea-4663-08ded69dccbb/Documents#page=12",
+            "role": "Wynik A1–A3 uwzględniony w medianie."
+          },
+          {
+            "name": "EPD-IES-0012771:001",
             "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/80d4505c-5b4d-4c0f-3865-08dc2e3a4f3f/Documents#page=10",
-            "role": "Wynik A1–A3 wykorzystany w rekordzie."
+            "role": "Wynik A1–A3 uwzględniony w medianie."
+          },
+          {
+            "name": "EPD-IES-0005192:001",
+            "url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/89c7f123-1dc0-4352-fcce-08d9b0a7bf57/Documents#page=6",
+            "role": "Wynik dla odmiany drobniej mielonej podano do porównania i nie uwzględniono go w medianie. Deklaracja wygasła 30.11.2026 r."
           }
         ],
-        "rationale": "Brak ważnej polskiej deklaracji dla wypełniacza wapiennego; przyjęto jedyną znalezioną deklarację z regionu (Litwa). Wcześniejszy opis rekordu powoływał się na wartość 0,023 kg CO₂e/kg, której ta deklaracja nie zawiera.",
+        "rationale": "Przy braku danych dostawcy przyjęto medianę trzech wyników A1–A3 według EN 15804+A2. Wynoszą one: 23 kg CO₂e/t, 28,4 kg CO₂e/t i 72 kg CO₂e/t. Deklaracja sektorowa CCA-Europe dla odmiany GCC-Dry Coarse (d₅₀ 25–100 µm) wygasła 30.11.2026 r. W medianie uwzględniono pochodzące z niej dane sektorowe za 2020 r. dla 28 państw Unii Europejskiej, Norwegii i Turcji. Mediana jest wartością zastępczą dla Polski. Do obliczenia wyniku dla wypełniacza z konkretnego polskiego zakładu potrzebne są dane o produkcji w tym zakładzie. Przy wyborze danych dla konkretnego zakładu należy uwzględnić zużycie energii do suszenia i mielenia wypełniacza.",
         "required_replacement": "W deklaracji środowiskowej wyrobu należy stosować deklarację dostawcy użytego materiału.",
         "audit_checks": [
           "czy produkt jest wypełniaczem wapiennym/CaCO3, a nie wapnem palonym lub hydratyzowanym",
@@ -1084,7 +1129,8 @@
       "material_role": "wypełniacz",
       "record_use_status": "reference_requires_assessment",
       "epd_use_status": "requires_context_specific_assessment",
-      "data_level": "aggregated_indicators_and_parameters"
+      "data_level": "aggregated_indicators_and_parameters",
+      "data_transfer": "Mediana jest wartością zastępczą dla Polski. Do obliczenia wyniku dla wypełniacza z konkretnego polskiego zakładu potrzebne są dane o produkcji w tym zakładzie."
     },
     {
       "code": "POLCA-RAP-PROCESSING-DEFAULT-2026",
@@ -1176,8 +1222,8 @@
       "unit": "t",
       "gwp_total_kg_co2e": null,
       "year": 2026,
-      "last_reviewed_at": "2026-11-23",
-      "next_review_due": "2027-11-23",
+      "last_reviewed_at": "2026-12-10",
+      "next_review_due": "2027-12-10",
       "review_cycle": "annual",
       "geography": "PL",
       "technology": "Wytwarzanie mieszanek mineralno-asfaltowych w wytwórni cyklicznej lub ciągłej; technologia na gorąco (HMA) i na ciepło (WMA), z opcjonalnym udziałem granulatu asfaltowego (RA).",
@@ -1285,10 +1331,10 @@
       "category": "materiał",
       "module_default": "A1-A3",
       "unit": "t",
-      "gwp_total_kg_co2e": 68.94619,
+      "gwp_total_kg_co2e": 66.76619,
       "year": 2026,
-      "last_reviewed_at": "2026-11-23",
-      "next_review_due": "2027-11-23",
+      "last_reviewed_at": "2026-12-10",
+      "next_review_due": "2027-12-10",
       "review_cycle": "annual",
       "geography": "PL",
       "technology": "Wytwarzanie mieszanki AC 11 S w wytwórni MMA — technologia na gorąco (HMA), temperatura procesu ok. 165°C.",
@@ -1296,7 +1342,7 @@
       "status": "published_sector_dataset",
       "source_name": "Model poLCA dla mieszanek mineralno-asfaltowych, WT-2 2014 cz. I, Eurobitume LCA 4.0 (2025), Energia Polska 2025 v5",
       "source_url": "https://polca.org.pl/c-pcr/mma.html",
-      "scope": "AC 11 S, 1 t mieszanki. A1 (surowce) 37,74, A2 (transport) 4,83, A3 (wytwarzanie) 26,38 kg CO₂e/t.",
+      "scope": "AC 11 S, 1 t mieszanki. A1 (surowce) 35,56, A2 (transport) 4,83, A3 (wytwarzanie) 26,38 kg CO₂e/t.",
       "methodology_note": "Wynik modelu poLCA dla receptury z minimalną zawartością lepiszcza Bmin według WT-2 2014 cz. I. Do 23.11.2026 rekord podawał wynik dla receptury z ok. 15% lepiszcza (AC 11 S), co zawyżało wynik. W obliczeniu przyjęto 58 kg świeżego lepiszcza na 1 t mieszanki przy gęstości kruszywa 2,650 Mg/m³ oraz domyślne odległości dostaw kalkulatora MMA.",
       "limitations": "Wartości domyślne dla recepty referencyjnej. Nie zastępują rzeczywistej recepty wytwórni, dostawcy lepiszcza, składu kruszyw, struktury paliwowej ani zweryfikowanego zużycia energii.",
       "preferred_replacement": "Recepta i bilans masowy mieszanki producenta, EPD lepiszcza i kruszyw, faktury paliw i energii, zweryfikowane dane transportowe oraz pomierzone zużycie energii wytwórni.",
@@ -1361,10 +1407,10 @@
       "data_level": "aggregated_indicators_and_parameters",
       "binder_content_pct_m_m": 5.8,
       "gwp_modules_kg_co2e_per_t": {
-        "A1": 37.7383,
+        "A1": 35.5583,
         "A2": 4.83039,
         "A3": 26.3775,
-        "A1_A3": 68.94619
+        "A1_A3": 66.76619
       }
     },
     {
@@ -1373,10 +1419,10 @@
       "category": "materiał",
       "module_default": "A1-A3",
       "unit": "t",
-      "gwp_total_kg_co2e": 61.93929,
+      "gwp_total_kg_co2e": 59.75929,
       "year": 2026,
-      "last_reviewed_at": "2026-11-23",
-      "next_review_due": "2027-11-23",
+      "last_reviewed_at": "2026-12-10",
+      "next_review_due": "2027-12-10",
       "review_cycle": "annual",
       "geography": "PL",
       "technology": "Wytwarzanie mieszanki AC 16 W w wytwórni MMA — technologia na gorąco (HMA), temperatura procesu ok. 160°C.",
@@ -1384,7 +1430,7 @@
       "status": "published_sector_dataset",
       "source_name": "Model poLCA dla mieszanek mineralno-asfaltowych, WT-2 2014 cz. I, Eurobitume LCA 4.0 (2025), Energia Polska 2025 v5",
       "source_url": "https://polca.org.pl/c-pcr/mma.html",
-      "scope": "AC 16 W, 1 t mieszanki. A1 (surowce) 31,44, A2 (transport) 4,73, A3 (wytwarzanie) 25,78 kg CO₂e/t.",
+      "scope": "AC 16 W, 1 t mieszanki. A1 (surowce) 29,26, A2 (transport) 4,73, A3 (wytwarzanie) 25,78 kg CO₂e/t.",
       "methodology_note": "Wynik modelu poLCA dla receptury z minimalną zawartością lepiszcza Bmin według WT-2 2014 cz. I. Do 23.11.2026 rekord podawał wynik dla receptury z ok. 8% lepiszcza (AC 16 W), co zawyżało wynik. W obliczeniu przyjęto 46 kg świeżego lepiszcza na 1 t mieszanki przy gęstości kruszywa 2,650 Mg/m³ oraz domyślne odległości dostaw kalkulatora MMA.",
       "limitations": "Wartości domyślne dla recepty referencyjnej. Nie zastępują rzeczywistej recepty wytwórni, dostawcy lepiszcza, składu kruszyw, struktury paliwowej ani zweryfikowanego zużycia energii.",
       "preferred_replacement": "Recepta i bilans masowy mieszanki producenta, EPD lepiszcza i kruszyw, faktury paliw i energii, zweryfikowane dane transportowe oraz pomierzone zużycie energii wytwórni.",
@@ -1449,10 +1495,10 @@
       "data_level": "aggregated_indicators_and_parameters",
       "binder_content_pct_m_m": 4.6,
       "gwp_modules_kg_co2e_per_t": {
-        "A1": 31.43506,
+        "A1": 29.25506,
         "A2": 4.72923,
         "A3": 25.775,
-        "A1_A3": 61.93929
+        "A1_A3": 59.75929
       }
     },
     {
@@ -1461,10 +1507,10 @@
       "category": "materiał",
       "module_default": "A1-A3",
       "unit": "t",
-      "gwp_total_kg_co2e": 76.395745,
+      "gwp_total_kg_co2e": 74.215745,
       "year": 2026,
-      "last_reviewed_at": "2026-11-23",
-      "next_review_due": "2027-11-23",
+      "last_reviewed_at": "2026-12-10",
+      "next_review_due": "2027-12-10",
       "review_cycle": "annual",
       "geography": "PL",
       "technology": "Wytwarzanie mieszanki SMA 11 S w wytwórni MMA — technologia na gorąco (HMA), temperatura procesu ok. 170°C.",
@@ -1472,7 +1518,7 @@
       "status": "published_sector_dataset",
       "source_name": "Model poLCA dla mieszanek mineralno-asfaltowych, WT-2 2014 cz. I, Eurobitume LCA 4.0 (2025), Energia Polska 2025 v5",
       "source_url": "https://polca.org.pl/c-pcr/mma.html",
-      "scope": "SMA 11 S, 1 t mieszanki. A1 (surowce) 44,48, A2 (transport) 4,94, A3 (wytwarzanie) 26,98 kg CO₂e/t.",
+      "scope": "SMA 11 S, 1 t mieszanki. A1 (surowce) 42,30, A2 (transport) 4,94, A3 (wytwarzanie) 26,98 kg CO₂e/t.",
       "methodology_note": "Wynik modelu poLCA dla receptury z minimalną zawartością lepiszcza Bmin według WT-2 2014 cz. I. Do 23.11.2026 rekord podawał wynik dla receptury z ok. 14% lepiszcza (SMA 11 S), co zawyżało wynik. W obliczeniu przyjęto 66 kg świeżego lepiszcza na 1 t mieszanki przy gęstości kruszywa 2,650 Mg/m³ oraz domyślne odległości dostaw kalkulatora MMA.",
       "limitations": "Wartości domyślne dla recepty referencyjnej. Nie zastępują rzeczywistej recepty wytwórni, dostawcy lepiszcza, składu kruszyw, struktury paliwowej ani zweryfikowanego zużycia energii.",
       "preferred_replacement": "Recepta i bilans masowy mieszanki producenta, EPD lepiszcza i kruszyw, faktury paliw i energii, zweryfikowane dane transportowe oraz pomierzone zużycie energii wytwórni.",
@@ -1537,10 +1583,10 @@
       "data_level": "aggregated_indicators_and_parameters",
       "binder_content_pct_m_m": 6.6,
       "gwp_modules_kg_co2e_per_t": {
-        "A1": 44.47998,
+        "A1": 42.29998,
         "A2": 4.935765,
         "A3": 26.98,
-        "A1_A3": 76.395745
+        "A1_A3": 74.215745
       }
     },
     {
@@ -6654,8 +6700,8 @@
   ],
   "meta": {
     "registry_code": "POLCA-REF-MMA-2026-MVP",
-    "version": "2026.11-cement-netto",
-    "updated_at": "2026-11-24",
+    "version": "2026.12-wypelniacz",
+    "updated_at": "2026-12-10",
     "status": "legacy_metadata",
     "methodology_note": "Katalog źródłowy obejmuje bieżące i wycofane rekordy w starszym schemacie danych. W eksporcie portal-catalog.json rekordy wycofane znajdują się w polu withdrawn_datasets.",
     "evidence_levels": {
@@ -6689,6 +6735,6 @@
       "status": "context_specific_selection"
     }
   },
-  "metadata_revision": "2026-11-24",
+  "metadata_revision": "2026-12-10",
   "current_catalog_url": "/data/portal-catalog.json"
 }

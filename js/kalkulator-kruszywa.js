@@ -105,7 +105,7 @@
         if (['simple', 'advanced'].indexOf(mode) < 0) return ['Wybierz tryb obliczeń'];
         [sType, sA4, sEf, aRock, aEnergy, aDiesel, aExpl, aA2, aRc, aA4].forEach(function (input) { input.setAttribute('aria-invalid', 'false'); });
         if (mode === 'simple') {
-            checkChoice(sType, ['3.99', '4.50', '3.27', '3.91', '3.86', '3.80', '72', '2.50'], 'Typ kruszywa', errors);
+            checkChoice(sType, ['3.99', '4.50', '3.27', '3.91', '3.86', '3.80', '28.4', '2.50'], 'Typ kruszywa', errors);
             checkChoice(sEf, ['0.0843'], 'Współczynnik transportu', errors);
             checkNumber(sA4, 'Transport A4 [km]', 0, 500, errors);
         } else {
@@ -339,7 +339,7 @@
         var fixed = r.mode === 'advanced' && r.rcPct === 100;
         var data = {
             schema: 'polca-aggregate-calculation/2.0', tool: 'poLCA — Kalkulator kruszyw',
-            assumptions_version: 'Kruszywa 2026-11-23, PL2025_PHYSICAL_DELIVERED_v5',
+            assumptions_version: 'Kruszywa 2026-12-10, PL2025_PHYSICAL_DELIVERED_v5',
             indicator: 'Orientacyjne oszacowanie klimatyczne ze współczynników o różnych zakresach',
             note: 'Energia Polska 2025 v5 (GWP-total). Zastosowanie w EPD wymaga oceny danych i metody przez jej autora i weryfikatora.',
             reference_unit: '1 t kruszywa', mode: r.mode,
@@ -365,7 +365,7 @@
         if (!data) return;
         var r = data.results_kg_CO2e_per_t;
         var quote = function (v) { return '"' + String(v).replace(/"/g, '""') + '"'; };
-        var lines = ['Kalkulator kruszyw poLCA;Własny format 2.0;Założenia z 23.11.2026',
+        var lines = ['Kalkulator kruszyw poLCA;Własny format 2.0;Założenia z 10.12.2026',
             'Zakres;' + quote(data.indicator), 'Tryb;' + data.mode,
             'Stały wariant RC 100%;' + data.fixed_recycled_variant,
             'Dane zastosowane;' + quote(JSON.stringify(data.inputs)),

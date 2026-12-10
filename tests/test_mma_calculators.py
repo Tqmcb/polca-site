@@ -33,26 +33,45 @@ def pl(value, decimals):
 
 class CalculatorTests(unittest.TestCase):
     def test_release_versions_for_recalculated_mix_data(self):
-        hotspot_version = read('data/mma-hotspots.json')['meta']['version']
+        hotspot_meta = read('data/mma-hotspots.json')['meta']
         catalog = read('data/datasets.json')
         registry = catalog['registry']
-        self.assertEqual(hotspot_version, '2026.6')
-        self.assertEqual(registry['version'], '2026.11-cement-netto')
+        self.assertEqual(hotspot_meta['version'], '2026.7')
+        self.assertEqual(hotspot_meta['updated_at'], '2026-12-10')
+        self.assertEqual(registry['version'], '2026.12-wypelniacz')
+        self.assertEqual(registry['published_at'], '2026-12-10')
         self.assertEqual(catalog['meta']['version'], registry['version'])
+        methodology = read('data/default-methodology.json')['meta']
+        self.assertEqual((methodology['version'], methodology['updated_at']), ('2026.2-draft', '2026-12-10'))
         for code in ('POLCA-TRUCK-40T-DEFAULT-2026', 'POLCA-STEEL-REBAR-PL-MEDIAN-2026'):
             with self.subTest(code=code):
                 self.assertEqual(read(f'data/datasets/{code}.json')['registry'], registry)
-        release = next(row for row in read('data/rejestr-zmian.json')['wpisy'] if ENERGY in row['dotyczy'])
+        changes = read('data/rejestr-zmian.json')['wpisy']
+        release = next(row for row in changes if ENERGY in row['dotyczy'])
         self.assertEqual({item['wersja'] for item in release['zastapione_wydania']},
                          {'2026.5', '2026.8-prefabrykaty'})
         for item in release['zastapione_wydania']:
             self.assertEqual(item['status'], 'superseded')
             self.assertEqual(read(item['plik'].lstrip('/'))['meta']['version'], item['wersja'])
+        filler_release = next(row for row in changes if row['data'] == '2026-12-10'
+                              and 'POLCA-FILLER-LIMESTONE-DEFAULT-2026' in row['dotyczy'])
+        archived = by_id(filler_release['zastapione_wydania'], 'wersja')
+        registry_archive = archived['2026.11-cement-netto']
+        self.assertEqual(registry_archive['status'], 'superseded')
+        previous = read(registry_archive['plik'].lstrip('/'))
+        self.assertEqual(previous['registry']['version'], registry_archive['wersja'])
+        self.assertEqual(by_id(previous['datasets'], 'code')['POLCA-FILLER-LIMESTONE-DEFAULT-2026']['gwp_total_kg_co2e'], 72)
+        self.assertEqual(archived['2026.6']['status'], 'superseded')
+        old_hotspots = read(archived['2026.6']['plik'].lstrip('/'))
+        self.assertEqual(old_hotspots['meta']['version'], '2026.6')
+        filler = by_id(old_hotspots['kluczowe źródło wpływus'])['filler']
+        self.assertEqual(filler['values'][0]['value'], '72 kg CO2e/t')
 
     def test_short_table_release_and_previous_downloads(self):
         table = read('data/polca-gwp-v2026-1.json')
         csv_rows = read_csv('data/polca-gwp-v2026-1.csv', 'id', ';')
-        self.assertEqual(table['version'], 'POLCA-GWP-2026.7')
+        self.assertEqual(table['version'], 'POLCA-GWP-2026.8')
+        self.assertEqual(table['published_at'], '2026-12-10')
         self.assertEqual({r['wersja_tabeli'] for r in csv_rows.values()}, {table['version']})
         self.assertEqual(set(csv_rows), set(by_id(table['records'])))
         kobize_id = 'KOBIZE-EN-PL-ENDUSER-2024'
@@ -64,6 +83,12 @@ class CalculatorTests(unittest.TestCase):
         older = read(archive['json'].lstrip('/'))
         self.assertEqual(archive['status'], 'superseded')
         self.assertEqual(older['version'], table['supersedes'])
+        self.assertEqual(older['version'], 'POLCA-GWP-2026.7')
+        filler_id = 'POLCA-GWP-FILLER-LIMESTONE-2026'
+        self.assertEqual(by_id(older['records'])[filler_id]['value'], 72)
+        self.assertEqual(read_csv(archive['csv'].lstrip('/'), 'id', ';')[filler_id]['wartosc'], '72')
+        archive = older['previous_release']
+        older = read(archive['json'].lstrip('/'))
         self.assertEqual(older['version'], 'POLCA-GWP-2026.6')
         self.assertEqual(by_id(older['records'])[ENERGY]['value'], 0.6700)
         self.assertEqual(read_csv(archive['csv'].lstrip('/'), 'id', ';')[ENERGY]['wartosc'], '0,6700')
@@ -95,7 +120,12 @@ class CalculatorTests(unittest.TestCase):
             ('AGG-PL-LIMESTONE', 'AGG-LIMESTONE', 3.27, ['707_Trzuskawica']),
             ('AGG-PL-DOLOMITE', 'AGG-DOLOMITE', 3.91, ['EPD_03-05-2025']),
             ('AGG-PL-NATURAL', 'AGG-NATURAL', 3.86, ['674_CEMEX', 'pdf31.pdf']),
-            ('FILLER-LIMESTONE', 'FILLER-LIMESTONE', 72, ['environdec.com/']),
+            ('FILLER-LIMESTONE', 'FILLER-LIMESTONE', 28.4, [
+                'adb08729-b173-4e34-a84c-08d9a99d445e/Documents#page=6',
+                'ed5e7143-a12c-46ea-4663-08ded69dccbb/Documents#page=12',
+                '80d4505c-5b4d-4c0f-3865-08dc2e3a4f3f/Documents#page=10',
+                '89c7f123-1dc0-4352-fcce-08d9b0a7bf57/Documents#page=6',
+            ]),
             ('FUEL-DIESEL', 'DIESEL', 3.72, ['135.WO_i_WE_', '32022R0996', 'D2015000168001',
                                                'Mobile_Combustion', 'ar6/wg1', '32023R1185']),
             ('FUEL-NATURAL-GAS', 'NATURAL-GAS', 2.46, ['135.WO_i_WE_', 'Stationary_Combustion',
@@ -145,11 +175,26 @@ class CalculatorTests(unittest.TestCase):
                     row, = card.xpath('//main//table/tbody/tr[th/a[@href=$url]]', url=entry['url'])
                     self.assertEqual(row.xpath('string(th)'), entry['name'])
                     self.assertEqual(row.xpath('td/text()')[:3], [
-                        entry['manufacturer'], entry['product'],
+                        entry.get('declaration_owner') or entry['manufacturer'], entry['product'],
                         date.fromisoformat(entry['source_valid_until']).strftime('%d.%m.%Y')])
                     self.assertEqual(float(row.xpath('string(td[4])').replace(',', '.')),
                                      entry['gwp_total_kg_co2e'])
-                self.assertEqual(round(median(s['gwp_total_kg_co2e'] for s in trace), 2), expected)
+                inputs = [s for s in trace if 'do porównania' not in s['role'].lower()]
+                if name == 'FILLER-LIMESTONE':
+                    self.assertEqual(card.xpath('string(//main//table/thead/tr/th[2])'), 'Właściciel deklaracji')
+                    self.assertEqual({s['name']: s['gwp_total_kg_co2e'] for s in inputs}, {
+                        'EPD-IES-0002919:001': 28.4, 'EPD-IES-0024474:001': 23,
+                        'EPD-IES-0012771:001': 72,
+                    })
+                    fine = next(s for s in trace if s['name'] == 'EPD-IES-0005192:001')
+                    self.assertEqual(fine['gwp_total_kg_co2e'], 44.1)
+                    for entry in trace:
+                        if entry['type'] == 'sector_epd':
+                            self.assertEqual(entry['declaration_owner'], 'CCA-Europe')
+                            self.assertNotIn('manufacturer', entry)
+                            self.assertEqual(entry['source_valid_until'], '2026-11-30')
+                    self.assertEqual(single['data_quality'], 'epd_median_default_proxy')
+                self.assertEqual(round(median(s['gwp_total_kg_co2e'] for s in inputs), 2), expected)
 
     def test_fuels_from_heating_values_and_emission_factors(self):
         def non_co2(methane, nitrous_oxide):
