@@ -55,6 +55,23 @@
   ],
   "wpisy": [
     {
+      "data": "2026-12-13",
+      "kategoria": "aktualizacja_danych",
+      "status": "zakonczony",
+      "dotyczy": "POLCA-MMA-CLIENT-EXAMPLE-AC16W-20RAP-2026",
+      "tytul": "Nowe wartości modułów C1 i C2 dla mieszanki AC 16 W z 20% granulatu asfaltowego",
+      "opis": "W przykładowym profilu klienta zmieniliśmy dwa założenia dotyczące etapu końca życia. Przyjęliśmy zużycie oleju napędowego przy frezowaniu 0,60 l/t (poprzednio 0,40 l/t) na podstawie pomiarów na budowach w Austrii. Przyjęliśmy odległość transportu destruktu 20 km (poprzednio 35 km). W dokumentacji 17 polskich przetargów na roboty drogowe mediana odległości wywozu destruktu wynosi 10 km. W żadnym z tych dokumentów nie wskazano wytwórni mieszanek jako miejsca wywozu destruktu, dlatego przyjęliśmy wartość wyższą od mediany. Wynik modułu C1 wynosi 2,232 kg CO₂e/t, a modułu C2 – 1,686 kg CO₂e/t. Łączny wynik modułów C1–C4 wynosi 5,294 kg CO₂e/t (poprzednio 5,815 kg CO₂e/t). Wynik modułu D się nie zmienił.",
+      "podstawa": "Gruber M.R., Hofko B., Life Cycle Assessment of Greenhouse Gas Emissions from Recycled Asphalt Pavement Production, Sustainability 2023, tabela 11; dokumentacja 17 polskich przetargów na roboty drogowe z lat 2008–2022.",
+      "link": "/data/mma-client-example.json",
+      "zastapione_wydania": [
+        {
+          "wersja": "2026.7",
+          "status": "superseded",
+          "plik": "/data/archiwum/2026.7/mma-client-example.json"
+        }
+      ]
+    },
+    {
       "data": "2026-12-10",
       "kategoria": "aktualizacja_danych",
       "status": "zakonczony",

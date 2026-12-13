@@ -1,0 +1,293 @@
+{
+  "meta": {
+    "id": "POLCA-MMA-CLIENT-EXAMPLE-AC16W-20RAP-2026",
+    "name": "Przykładowy profil danych klienta dla MMA AC 16 W HMA z 20% RAP",
+    "version": "2026.7",
+    "status": "example_profile",
+    "published_at": "2026-05-04",
+    "declared_unit": "1 Mg mieszanki mineralno-asfaltowej",
+    "standards": ["EN 13108-1", "EN 15804+A2", "ISO 14040", "ISO 14044", "cPCR MMA EPD Polska - profil roboczy"],
+    "scope_note": "Profil przykładowy do pokazania przepływu danych EPD+. Nie jest deklaracją konkretnego producenta i nie zastępuje EPD wyrobu.",
+    "updated_at": "2026-12-10"
+  },
+  "client_example": {
+    "owner": "Przykładowy producent MMA",
+    "plant": "Wytwórnia stacjonarna, Polska centralna",
+    "product": "AC 16 W 35/50",
+    "technology": "HMA, mieszanka na gorąco",
+    "declared_unit_mass_kg": 1000,
+    "reference_epd_profile": "AC 16 W HMA z 20% RAP, zakres typowy A1-A3 38-55 kg CO2e/Mg według benchmarku generatora EPD+ MMA"
+  },
+  "activity_data": {
+    "recipe_kg_per_mg": {
+      "virgin_aggregate": 720,
+      "rap": 200,
+      "road_bitumen_35_50": 48,
+      "limestone_filler": 30,
+      "additives": 2
+    },
+    "transport_km": {
+      "virgin_aggregate_to_plant": 50,
+      "rap_to_plant": 25,
+      "bitumen_to_plant": 180,
+      "filler_to_plant": 60,
+      "additives_to_plant": 200,
+      "plant_to_site_a4": 25,
+      "rap_to_processing_c2": 35
+    },
+    "production_a3": {
+      "natural_gas_m3_per_mg": 5.9,
+      "electricity_kwh_per_mg": 7.2,
+      "diesel_l_per_mg": 0.05
+    },
+    "scenario_a5_c_d": {
+      "paving_diesel_l_per_mg": 0.35,
+      "tack_coat_emulsion_kg_per_mg": 0.3,
+      "installation_waste_percent": 0.5,
+      "milling_diesel_l_per_mg": 0.40,
+      "rap_processing_electricity_kwh_per_mg": 0,
+      "rap_processing_diesel_l_per_mg": 0.37,
+      "landfill_share_percent": 0,
+      "recycling_share_percent": 85,
+      "module_d_credit_kg_co2e_per_mg": -25.253,
+      "unbound_use_share_percent": 15
+    }
+  },
+  "background_factors": [
+    {
+      "dataset_code": "POLCA-AGG-PL-CRUSHED-DEFAULT-2026",
+      "name": "Kruszywo łamane twarde",
+      "value": 3.99,
+      "unit": "kg CO2e/t",
+      "module": "A1/D",
+      "replacement": "EPD kopalni lub zweryfikowane dane kopalni",
+      "source_url": "https://itb.pl/wp-content/uploads/2025/01/ITB-EPD_706_Trzuskawica-S.A.-for-BASALT-AGGREGATES.pdf#page=7"
+    },
+    {
+      "dataset_code": "POLCA-AGG-PL-NATURAL-DEFAULT-2026",
+      "name": "Kruszywo naturalne: piasek i żwir",
+      "value": 3.86,
+      "unit": "kg CO2e/t",
+      "module": "D",
+      "replacement": "kruszywo faktycznie zastępowane w miejscu zastosowania granulatu",
+      "source_url": "https://itb.pl/wp-content/uploads/2024/10/ITB-EPD_674_CEMEX-Polska-Sp.-z-o.o.-Natural-crushed-and-gravel-aggregates-and-recycled-crushed-aggregates-offered-by-Cemex-Polska.pdf#page=6"
+    },
+    {
+      "dataset_code": "POLCA-BITUMEN-ROAD-DEFAULT-2026",
+      "name": "Lepiszcze asfaltowe drogowe",
+      "value": 530,
+      "unit": "kg CO2e/t",
+      "module": "A1/D",
+      "replacement": "EPD producenta asfaltu lub zweryfikowany wskaźnik dostawcy",
+      "source_url": "https://eurobitume.eu/wp-content/uploads/2025/03/EB-GWP-Report-to-LCA-4.0-2025.pdf#page=8"
+    },
+    {
+      "dataset_code": "POLCA-FILLER-LIMESTONE-DEFAULT-2026",
+      "name": "Wypełniacz wapienny",
+      "value": 28.4,
+      "unit": "kg CO2e/t",
+      "module": "A1/D",
+      "replacement": "EPD dostawcy wypełniacza lub dane procesu mielenia/suszenia",
+      "source_url": "https://api.prod.environdec.com/api/v1/EPDLibrary/Files/EPDs/adb08729-b173-4e34-a84c-08d9a99d445e/Documents#page=6"
+    },
+    {
+      "dataset_code": "POLCA-RAP-PROCESSING-DEFAULT-2026",
+      "name": "RAP / destrukt asfaltowy, przygotowanie",
+      "value": 3,
+      "unit": "kg CO2e/t",
+      "module": "A1/A3",
+      "replacement": "dane zakładu: frakcjonowanie, wilgotność, energia i podgrzewanie RAP"
+    },
+    {
+      "dataset_code": "POLCA-TRUCK-40T-DEFAULT-2026",
+      "name": "Transport drogowy 40 t",
+      "value": 0.0843,
+      "unit": "kg CO2e/tkm",
+      "module": "A2/A4/C2",
+      "replacement": "dokumenty WZ/CMR, trasa, ładowność i spalanie floty",
+      "source_url": "https://oekobaudat.de/OEKOBAU.DAT/datasetdetail/process.xhtml?uuid=330f8948-8463-4b63-a14a-3fedcc175180&version=20.26.070"
+    },
+    {
+      "dataset_code": "POLCA-FUEL-NATURAL-GAS-DEFAULT-2026",
+      "name": "Gaz ziemny",
+      "value": 2.46,
+      "unit": "kg CO2e/m3",
+      "module": "A3",
+      "replacement": "faktury, wartość opałowa i zużycie zakładu",
+      "source_url": "https://www.kobize.pl/uploads/materialy/materialy_do_pobrania/aktualnosci/2025/135.WO_i_WE_do_monitorowania_ETS_2026.pdf#page=6"
+    },
+    {
+      "dataset_code": "PL2025_PHYSICAL_DELIVERED_v5",
+      "name": "Energia elektryczna, Polska",
+      "value": 0.6700305358587492,
+      "unit": "kg CO2e/kWh",
+      "module": "A3",
+      "replacement": "zweryfikowany wskaźnik dostawcy energii lub zasady energii kontraktowej",
+      "source_url": "/data/energia-pl-2025-v5/METODA-I-ZMIANY.txt"
+    },
+    {
+      "dataset_code": "POLCA-FUEL-DIESEL-DEFAULT-2026",
+      "name": "Olej napędowy",
+      "value": 3.72,
+      "unit": "kg CO2e/l",
+      "module": "A5/C1/C3",
+      "replacement": "rzeczywiste zużycie paliwa i dane sprzętu",
+      "source_url": "https://www.kobize.pl/uploads/materialy/materialy_do_pobrania/aktualnosci/2025/135.WO_i_WE_do_monitorowania_ETS_2026.pdf#page=7"
+    }
+  ],
+  "non_transport_gwp_shares": {
+    "note": "Modelowe udziały składowych całkowitego wpływu na klimat, odtworzone z wyników przykładu 2026.1. Dla A2, A4 i C2 stosuje się składowe procesu przewozu z ÖKOBAUDAT.",
+    "components": ["GWP-fossil", "GWP-biogenic", "GWP-luluc"],
+    "A1": [0.96, 0.02, 0.02],
+    "A3": [0.92, 0.05, 0.03],
+    "A5": [0.99, 0.005, 0.005],
+    "C1": [0.99, 0.005, 0.005],
+    "C3": [0.94, 0.03, 0.03],
+    "C4": [0.94, 0.03, 0.03]
+  },
+  "module_results_kg_co2e_per_mg": {
+    "A1": 29.765,
+    "A2": 4.37,
+    "A3": 19.524,
+    "A1-A3": 53.659,
+    "A4": 2.108,
+    "A5": 1.705,
+    "C1": 1.488,
+    "C2": 2.950,
+    "C3": 1.376,
+    "C4": 0,
+    "C1-C4": 5.815,
+    "D": -25.253,
+    "A-C_without_D": 63.287,
+    "net_with_D": 38.034
+  },
+  "en15804_a2_indicators": {
+    "GWP-total": {
+      "unit": "kg CO2e",
+      "A1-A3": 53.659,
+      "A4-A5": 3.813,
+      "C1-C4": 5.815,
+      "D": -25.253
+    },
+    "GWP-fossil": {
+      "unit": "kg CO2e",
+      "A1-A3": 50.803,
+      "A4-A5": 3.746,
+      "C1-C4": 5.647,
+      "D": -24.243
+    },
+    "GWP-biogenic": {
+      "unit": "kg CO2e",
+      "A1-A3": 1.594,
+      "A4-A5": 0.019,
+      "C1-C4": 0.064,
+      "D": -0.505
+    },
+    "GWP-luluc": {
+      "unit": "kg CO2e",
+      "A1-A3": 1.263,
+      "A4-A5": 0.048,
+      "C1-C4": 0.104,
+      "D": -0.505
+    },
+    "ODP": {
+      "unit": "kg CFC-11 eq.",
+      "A1-A3": 0.0000001206,
+      "A4-A5": 0.0000000097,
+      "C1-C4": 0.0000000147,
+      "D": -0.000000063
+    },
+    "AP": {
+      "unit": "mol H+ eq.",
+      "A1-A3": 0.1206,
+      "A4-A5": 0.0097,
+      "C1-C4": 0.0147,
+      "D": -0.063
+    },
+    "EP-freshwater": {
+      "unit": "kg PO4 eq.",
+      "A1-A3": 0.0004,
+      "A4-A5": 0,
+      "C1-C4": 0,
+      "D": -0.0004
+    },
+    "EP-marine": {
+      "unit": "kg N eq.",
+      "A1-A3": 0.0019,
+      "A4-A5": 0.0002,
+      "C1-C4": 0.0002,
+      "D": -0.0012
+    },
+    "EP-terrestrial": {
+      "unit": "mol N eq.",
+      "A1-A3": 0.1448,
+      "A4-A5": 0.0116,
+      "C1-C4": 0.0175,
+      "D": -0.0758
+    },
+    "POCP": {
+      "unit": "kg NMVOC eq.",
+      "A1-A3": 0.0579,
+      "A4-A5": 0.0046,
+      "C1-C4": 0.0070,
+      "D": -0.0304
+    },
+    "ADP-minerals-metals": {
+      "unit": "kg Sb eq.",
+      "A1-A3": 0.000001448,
+      "A4-A5": 0.000000116,
+      "C1-C4": 0.000000176,
+      "D": -0.000000758
+    },
+    "ADP-fossil": {
+      "unit": "MJ",
+      "A1-A3": 579.09,
+      "A4-A5": 46.46,
+      "C1-C4": 70.18,
+      "D": -303.0
+    },
+    "WDP": {
+      "unit": "m3 world eq.",
+      "A1-A3": 0.7239,
+      "A4-A5": 0.0581,
+      "C1-C4": 0.0877,
+      "D": -0.379
+    },
+    "PERT": {
+      "unit": "MJ",
+      "A1-A3": 72.39,
+      "A4-A5": 5.81,
+      "C1-C4": 8.77,
+      "D": -37.9
+    },
+    "PENRT": {
+      "unit": "MJ",
+      "A1-A3": 675.61,
+      "A4-A5": 54.2,
+      "C1-C4": 81.86,
+      "D": -353.5
+    },
+    "PENRM": {
+      "unit": "MJ",
+      "A1-A3": 1929.6,
+      "A4-A5": 0,
+      "C1-C4": 0,
+      "D": 0
+    },
+    "SM": {
+      "unit": "kg",
+      "A1-A3": 200,
+      "A4-A5": 0,
+      "C1-C4": 0,
+      "D": 0
+    },
+    "MFR": {
+      "unit": "kg",
+      "A1-A3": 0,
+      "A4-A5": 0,
+      "C1-C4": 1000,
+      "D": 0
+    }
+  },
+  "data_quality_note": "W wersji 2026.7 z 10.12.2026 r. przeliczono moduły C1–C4 i D. Przy frezowaniu przyjęto zużycie oleju napędowego 0,40 l/t. Jest to mediana wartości z 16 deklaracji środowiskowych mieszanek mineralno-asfaltowych z Czech, Danii, Norwegii, Polski i Szwecji. Przyjęto transport destruktu na odległość 35 km. Jest to mediana odległości podanych w 18 deklaracjach z tych państw oraz z Niemiec i Słowacji. Przy ładowaniu i kruszeniu destruktu przyjęto zużycie oleju napędowego 0,37 l/t według tabeli 13 raportu TNO 2020 R10987. Przyjęto, że 85% destruktu zastępuje składniki nowych mieszanek mineralno-asfaltowych, a 15% zastępuje kruszywo naturalne w warstwach niezwiązanych. Wynik dla tego podziału obliczono według wzoru (1) podanego w CEN/TS 18301, pkt 6.3.9 d). Nie przyjęto składowania destruktu, dlatego wynik modułu C4 wynosi 0. W Polsce brak statystyki krajowej dotyczącej zagospodarowania destruktu. Według zestawienia EAPA za 2024 r. w państwach, dla których podano pełne dane, 73% destruktu ponownie użyto w mieszankach, 24% poddano recyklingowi w innych zastosowaniach, a 3% trafiło do zastosowań nieznanych lub na składowisko. W module D nie przypisano korzyści granulatowi asfaltowemu zawartemu w mieszance. Dla 85% destruktu korzyść obliczono dla zastąpionych składników pierwotnych: asfaltu, wypełniacza i kruszywa łamanego (−24,790 kg CO₂e/t). Dla 15% destruktu korzyść obliczono dla 120 kg zastąpionego kruszywa naturalnego, czyli dla 15% masy składników mieszanki innych niż granulat asfaltowy (−0,463 kg CO₂e/t). W modułach C1, C3 i C4 składowe GWP-fossil, GWP-biogenic i GWP-luluc obliczono według udziałów podanych w polu non_transport_gwp_shares, a w module C2 według składowych GWP dla przewozu podanych w ÖKOBAUDAT. W module D składowe GWP obliczono z wyniku GWP-total według udziałów dla modułu A1. W modułach C1–C4 i D wskaźniki PENRM i SM wynoszą 0. Masa materiałów do recyklingu (MFR) wynika z bilansu masy: z 1 t mieszanki 850 kg destruktu trafia do nowych mieszanek, a 150 kg do warstw niezwiązanych. Pozostałe wskaźniki w modułach C1–C4 i D przeliczono proporcjonalnie do GWP-total, tak samo jak w wersji 2026.1. Po przyjęciu polskich uzupełniających zasad kategorii wyrobu (c-PCR) dla mieszanek mineralno-asfaltowych odległość transportu destruktu w module C2 oraz sposób obliczania modułu D zostaną do nich dostosowane. W wersji 2026.6 przyjęto dla wypełniacza wapiennego medianę wyników A1–A3 z trzech deklaracji środowiskowych (28,4 kg CO₂e/t). W wersji 2026.5 zastosowano pełną wartość GWP-total dla energii Polska 2025 v5. Przeliczono moduły A3 i C3, stratę materiału w A5 oraz sumy i udziały składowych. W wersji 2026.4 z 23.11.2026 przeliczono kruszywo, wypełniacz i paliwa według zaktualizowanych rekordów. Dla asfaltu drogowego przyjęto wskaźnik z raportu Eurobitume (2025, s. 8). Przeliczono całkowity wpływ na klimat i jego trzy składowe. Dla przewozu w modułach A2, A4 i C2 użyto wskaźnika poLCA i składowych źródłowych ÖKOBAUDAT. Zachowano modelowy podział wpływu pozostałych procesów. Straty przy wbudowaniu wynoszą 0,5% wyniku A1–A3. Pozostałe wskaźniki środowiskowe pochodzą z wersji 2026.1 i zachowują jej założenia. Wskaźniki poza GWP są wartościami modelowymi opartymi na proporcjach z generatora EPD+ MMA i publicznych źródłach branżowych. W finalnej EPD powinny zostać potwierdzone pełnym modelem LCIA, EPD dostawców albo zweryfikowanymi danymi producenta."
+}
