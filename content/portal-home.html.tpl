@@ -6,8 +6,14 @@
       <p class="home-description">Katalog zawiera $positions danych dla energii, paliw, transportu i materiałów budowlanych. Przy każdej wartości podajemy jednostkę, rok, źródło i status.</p>
       <form class="home-search" action="/szukaj.html" method="get" role="search">
         <label for="home-query">Szukaj w danych i dokumentacji</label>
-        <div class="portal-search-control"><input id="home-query" type="search" name="q" placeholder="Np. energia 2025, cement"><button type="submit">Szukaj</button></div>
+        <div class="portal-search-control"><input id="home-query" type="search" name="q" placeholder="Nazwa lub oznaczenie"><button type="submit">Szukaj</button></div>
       </form>
+      <nav class="home-search-examples" aria-label="Przykładowe wyszukiwania">
+        <span aria-hidden="true">Np.</span>
+        <a href="/szukaj.html?q=energia+$energy_year">Energia $energy_year</a>
+        <a href="/szukaj.html?q=CEM+I">Cement CEM I</a>
+        <a href="/szukaj.html?q=transport+drogowy">Transport drogowy</a>
+      </nav>
       <div class="home-actions"><a href="/datasety.html">Przeglądaj dane</a><a href="/kalkulatory.html">Wybierz kalkulator</a></div>
     </div>
     $environment_atlas

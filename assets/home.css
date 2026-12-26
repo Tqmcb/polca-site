@@ -66,6 +66,9 @@ body.portal .home-main p a { font-weight: 600; }
 .home-search .portal-search-control { display: flex; gap: 0; flex-wrap: nowrap; }
 .home-search .portal-search-control input { min-width: 0; min-height: 54px; padding: 12px 14px; border: 1px solid #8393ac; border-right: 0; border-radius: 3px 0 0 3px; background: #fff; }
 .home-search .portal-search-control button { min-width: 84px; width: auto; border-radius: 0 3px 3px 0; padding-inline: 18px; }
+.home-search-examples { display: flex; align-items: baseline; flex-wrap: wrap; column-gap: 14px; margin-top: 6px; font-size: var(--text-sm); }
+.home-search-examples span { color: var(--portal-muted); }
+body.portal .home-search-examples a { display: inline-block; padding-block: 5px; text-decoration: underline; text-underline-offset: .18em; }
 .home-actions { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-top: 10px; }
 body.portal .home-actions a { display: inline-block; padding-block: 8px; font-size: var(--text-base); font-weight: 600; color: var(--portal-link); }
 .home-actions a::after { content: " →"; }
