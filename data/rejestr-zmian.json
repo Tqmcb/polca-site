@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "poLCA — rejestr przeglądów i zmian bazy referencyjnej",
-    "version": "2026.12",
-    "updated_at": "2026-12-10",
+    "version": "2026.12.1",
+    "updated_at": "2026-12-26",
     "operator": "Multicert Sp. z o.o. / EPD Polska",
     "purpose": "Publiczny zapis przeglądów okresowych, aktualizacji danych i zmian metodycznych w bazie poLCA. Rejestr realizuje zasadę audytowalności z polityki aktualizacji: każde wydanie ma numer wersji, datę przeglądu i opis zmian.",
     "policy_url": "data/update-policy.json",
@@ -51,9 +51,53 @@
       "name": "Format i interoperacyjność",
       "opis": "Zmiany formatu wymiany danych, eksportu i zgodności z systemami zewnętrznymi.",
       "cykl": "event_driven"
+    },
+    {
+      "code": "zmiana_serwisu",
+      "name": "Zmiana w serwisie",
+      "opis": "Zmiana w sposobie korzystania z portalu, w tym w wyszukiwaniu i prezentacji danych.",
+      "cykl": "event_driven"
     }
   ],
   "wpisy": [
+    {
+      "data": "2026-12-26",
+      "kategoria": "przeglad_okresowy",
+      "status": "zakonczony",
+      "dotyczy": "Dwie karty energii elektrycznej za 2024 r. i karta przewozu zestawem ciężarowym o masie do 40 t",
+      "tytul": "Przegląd danych o energii elektrycznej za 2024 r. i transporcie drogowym",
+      "opis": "Potwierdziliśmy wskaźnik KOBiZE dla odbiorców końcowych i wartość ze zbioru transportowego ÖKOBAUDAT. W historycznym modelu energii poLCA suma składników kopalnych w załączniku C różni się od wyniku głównego. Na karcie modelu podajemy obie wartości.",
+      "sprawdzone_zrodla": [
+        {
+          "zrodlo": "Krajowy Ośrodek Bilansowania i Zarządzania Emisjami (KOBiZE)",
+          "wersja": "Energia elektryczna za 2024 r., tabela 2",
+          "wynik": "553 kg CO₂/MWh dla odbiorców końcowych. Podajemy nowy adres publikacji wydawcy.",
+          "url": "https://dokumenty.kobize.pl/web/dane_analizy/wskazniki_EEE/Wskazniki_emisyjnosci_energii_elektrycznej_2024.pdf#page=5"
+        },
+        {
+          "zrodlo": "poLCA",
+          "wersja": "Historyczny model energii za 2024 r., v9.1",
+          "wynik": "Wynik główny to 0,599 kg CO₂e/kWh dla składnika kopalnego. Suma tej kolumny w załączniku C wynosi 0,5982 kg CO₂e/kWh.",
+          "url": "/dane/polca-en-pl-lca-2024.html"
+        },
+        {
+          "zrodlo": "ÖKOBAUDAT",
+          "wersja": "Niemiecki zestaw ciężarowy, wersja 20.26.070, rok odniesienia 2023",
+          "wynik": "Całkowity wpływ na klimat na etapie transportu wynosi w zaokrągleniu 0,0843 kg CO₂e na tonokilometr. Źródło zachowuje ważność do końca 2026 r.",
+          "url": "https://oekobaudat.de/OEKOBAU.DAT/datasetdetail/process.xhtml?uuid=330f8948-8463-4b63-a14a-3fedcc175180&version=20.26.070"
+        }
+      ],
+      "link": "/dane/polca-en-pl-lca-2024.html"
+    },
+    {
+      "data": "2026-12-26",
+      "kategoria": "zmiana_serwisu",
+      "status": "zakonczony",
+      "dotyczy": "Strona główna, wyszukiwarka i katalog poLCA",
+      "tytul": "Wyszukiwanie cementu według typu i wyniki na telefonie",
+      "opis": "Po wpisaniu „CEM I” pierwszym wynikiem jest karta średniej krajowej dla tego typu cementu. Na stronie głównej dodaliśmy odsyłacze do danych o energii, cemencie i transporcie. Na telefonie filtry można rozwinąć, a pod nazwą wyniku od razu widać wartość i jednostkę, jeśli zbiór je podaje.",
+      "link": "/szukaj.html?q=CEM+I"
+    },
     {
       "data": "2026-12-13",
       "kategoria": "aktualizacja_danych",
@@ -453,6 +497,6 @@
       "podstawa": "Polityka aktualizacji poLCA — audytowalność"
     }
   ],
-  "metadata_revision": "2026-12-10",
+  "metadata_revision": "2026-12-26",
   "current_catalog_url": "/data/portal-catalog.json"
 }

@@ -76,6 +76,12 @@ def build_legacy_record(raw: dict, editorial: dict) -> dict:
     )
     if 'scope_profile' in note:
         result.update(editorial['material_scopes'][note['scope_profile']])
+    review_note = raw.get('source_review_note')
+    if isinstance(review_note, str) and review_note.strip():
+        result['source_review_note'] = review_note
+        for field in ('last_reviewed_at', 'next_review_due'):
+            if field in raw:
+                result[field] = raw[field]
     if raw['status'] == 'withdrawn':
         result.update(withdrawn_at=raw['withdrawn_at'], superseded_by=raw['superseded_by'],
                       is_default=False)

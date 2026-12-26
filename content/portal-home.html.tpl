@@ -63,7 +63,7 @@
     <div class="home-products-index"><div class="home-products-columns" aria-hidden="true"><span>Rodzina wyrobów</span><span>Co jest dostępne</span></div><ul class="home-products-list">$product_links</ul><div class="home-common"><span>Dane wspólne dla wszystkich branż</span><div><a href="/datasety.html?category=energia">Energia</a><a href="/datasety.html?category=paliwa">Paliwa</a><a href="/datasety.html?category=transport">Transport</a></div></div></div>
   </section>
   <section class="home-updates" aria-labelledby="home-updates-title">
-    <h2 id="home-updates-title">Co ostatnio zmieniliśmy w danych?</h2>
+    <h2 id="home-updates-title">Co ostatnio zmieniliśmy w danych i serwisie?</h2>
     <ol>$update_items</ol>
     <a href="/rejestr-zmian.html">Pełny rejestr zmian</a>
   </section>

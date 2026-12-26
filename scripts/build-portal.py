@@ -197,10 +197,11 @@ def independent_comparison(r):
          f'<tbody>{"".join(rows)}</tbody></table></div>'
          '<p>Różnica to stosunek wartości porównawczej do wartości rekordu, pomniejszony o 1. Różnica nie oznacza błędu żadnej z wartości: wynika zwykle z innej technologii, innego obszaru albo innych założeń zbioru.</p>'
          + ''.join(notes[s] for s in sources) + '</section>')
-def build_cards():
+def build_cards(record_ids=None):
  current = {r['id']: r for r in CAT['datasets']}
  for r in [*CAT['datasets'], *CAT['withdrawn_datasets']]:
   if not r['href'].startswith('/dane/'):continue
+  if record_ids is not None and r['id'] not in record_ids:continue
   contexts = r.get('application_contexts', {})
   scope_fields = []
   if 'publication_year' in r and r['year_type'] != 'publication':
@@ -210,6 +211,14 @@ def build_cards():
    scope_fields.append(('Zakres u producenta', r['production_scope']))
    scope_fields.extend((context['label'], context['description']) for context in contexts.values())
   fields=scope_fields+[('Rodzaj wskaźnika',r.get('indicator_label')),('Jednostka',r.get('unit')),('Rok',r.get('year')),('Znaczenie roku',{'reference':'Rok danych','publication':'Rok publikacji','application':'Rok zastosowania'}.get(r.get('year_type'),'')),('Obszar',r.get('geography')),('Przeniesienie danych',r.get('data_transfer')),('Zakres',None if contexts else r.get('boundary')),('Status',r.get('status_label')),('Identyfikator',r['id'])]
+  review_note = r.get('source_review_note')
+  has_source_review = isinstance(review_note, str) and bool(review_note.strip())
+  if has_source_review:
+   fields.append(('Wynik przeglądu źródeł', review_note))
+   for field, label in (('last_reviewed_at', 'Data ostatniego przeglądu źródeł'),
+                        ('next_review_due', 'Termin następnego przeglądu źródeł')):
+    if r.get(field):
+     fields.append((label, date.fromisoformat(r[field]).strftime('%d.%m.%Y')))
   meta='<dl class="portal-metadata">'+''.join(f'<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k,v in fields if v is not None and v!='')+'</dl>'
   value=(f'<p class="portal-dataset-value"><strong>{e(record_value(r))}</strong> <span>{e(r.get("unit"))}</span></p><p>{e(r.get("indicator_label"))}</p>') if isinstance(r.get('value'),(int,float)) else '<p>Zestaw parametrów modelu. Szczegóły zawiera plik danych.</p>'
   if 'gwp_gross_kg_co2e' in r:
@@ -245,7 +254,7 @@ def build_cards():
   if 'gwp_gross_kg_co2e' in r:
    notes.append(BASIS_RULE)
   if r.get('limitations'):notes.append(r['limitations'])
-  if r['id']=='POLCA-EN-PL-LCA-2024':notes.append('Wartość 0,599 dotyczy składnika kopalnego wpływu na klimat. Informacyjna suma w pełnym modelu 2024 wynosi 0,600 kg CO₂e/kWh. Rekord do pobrania zachowuje rozróżnienie rodzaju wskaźnika.')
+  if r['id']=='POLCA-EN-PL-LCA-2024' and not has_source_review:notes.append('Wartość 0,599 dotyczy składnika kopalnego wpływu na klimat. Informacyjna suma w pełnym modelu 2024 wynosi 0,600 kg CO₂e/kWh. Rekord do pobrania zachowuje rozróżnienie rodzaju wskaźnika.')
   if r['id']=='KOBIZE-EN-PL-ENDUSER-2024':notes.append('Wartość dotyczy emisji CO₂ u odbiorcy końcowego, w granicach opisanych w publikacji KOBiZE. Do pełnej oceny cyklu życia energii służy odrębny profil środowiskowy.')
   if r.get('status_id') in ['proxy','reference','earlier_model','control']:notes.append('Dobór do konkretnego obliczenia wymaga zgodności jednostki, granic i roku. Status opisuje tę pozycję katalogu; źródło i warunki stosowania są wskazane w pliku oraz dokumentacji.')
   notes_html = ''.join(f'<p>{e(t)}</p>' for t in notes)

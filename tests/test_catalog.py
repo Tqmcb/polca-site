@@ -78,6 +78,17 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(expected, BUILDER.serialize(BUILDER.build_catalog()))
         self.assertEqual(expected, (ROOT / 'data/portal-catalog.json').read_text(encoding='utf-8'))
 
+    def test_public_csv_keeps_reviewed_sources_in_sync(self):
+        with (ROOT / 'data/datasets.csv').open(encoding='utf-8', newline='') as stream:
+            rows = {row['code']: row for row in csv.DictReader(stream)}
+        for code, record in self.legacy.items():
+            if record.get('source_review_note'):
+                with self.subTest(code=code):
+                    self.assertIn(code, rows)
+                    for key in ('name', 'source_url', 'scope', 'preferred_replacement',
+                                'last_reviewed_at', 'next_review_due', 'source_review_note'):
+                        self.assertEqual(rows[code][key], record[key], key)
+
     def test_positions_not_files_or_indicators(self):
         self.assertEqual(len(self.datasets), 70)
         self.assertEqual(set(self.datasets), set(self.legacy) | {ENERGY_ID, RESIDUAL_ID, 'PL2025_PHYSICAL_DELIVERED_v4'})

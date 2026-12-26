@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "catalog_version": "2026-12-10.1",
+  "catalog_version": "2026-12-26.1",
   "record": {
     "id": "POLCA-TRUCK-40T-DEFAULT-2026",
     "title": "Transport drogowy — zestaw 40 t",
@@ -45,6 +45,9 @@
     "geography": "DE",
     "reference_unit": "tkm",
     "source_record_href": "/data/datasets/POLCA-TRUCK-40T-DEFAULT-2026.json",
+    "source_review_note": "W niemieckim zbiorze ÖKOBAUDAT dla zestawu ciężarowego o dopuszczalnej masie całkowitej 34–40 t wskaźnik wynosi po zaokrągleniu 0,0843 kg CO₂e na tonokilometr. Wydawca określił ważność wersji 20.26.070 do końca 2026 r. Dla przewozów od 2027 r. potrzebne są dane przewoźnika lub zbiór obejmujący okres przewozu.",
+    "last_reviewed_at": "2026-12-26",
+    "next_review_due": "2026-12-31",
     "source_trace": [
       {
         "name": "ÖKOBAUDAT 2026, LKW-Zug (zestaw ciężarowy), UUID 330f8948-8463-4b63-a14a-3fedcc175180, wersja 20.26.070",

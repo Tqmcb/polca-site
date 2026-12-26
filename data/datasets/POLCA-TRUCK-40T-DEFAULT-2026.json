@@ -36,7 +36,7 @@
     "unit": "tkm",
     "gwp_total_kg_co2e": 0.0843,
     "year": 2023,
-    "last_reviewed_at": "2026-11-23",
+    "last_reviewed_at": "2026-12-26",
     "next_review_due": "2026-12-31",
     "review_cycle": "quarterly",
     "geography": "DE",
@@ -90,8 +90,9 @@
     "epd_use_status": "requires_context_specific_assessment",
     "data_level": "aggregated_indicators_and_parameters",
     "publication_year": 2026,
-    "source_valid_until": 2026
+    "source_valid_until": 2026,
+    "source_review_note": "W niemieckim zbiorze ÖKOBAUDAT dla zestawu ciężarowego o dopuszczalnej masie całkowitej 34–40 t wskaźnik wynosi po zaokrągleniu 0,0843 kg CO₂e na tonokilometr. Wydawca określił ważność wersji 20.26.070 do końca 2026 r. Dla przewozów od 2027 r. potrzebne są dane przewoźnika lub zbiór obejmujący okres przewozu."
   },
-  "metadata_revision": "2026-11-23",
+  "metadata_revision": "2026-12-26",
   "current_catalog_url": "/data/portal-catalog.json"
 }
