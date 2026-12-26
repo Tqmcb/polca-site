@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026-12-10.1",
+  "catalog_version": "2026-12-26.1",
   "categories": {
     "energia": "Energia",
     "paliwa": "Paliwa",
@@ -95,7 +95,7 @@
       "category_id": "energia",
       "year_type": "reference",
       "status_id": "earlier_model",
-      "description": "Wcześniejszy model energii, nadal używany w opublikowanych kalkulatorach. Podana wartość dotyczy składnika kopalnego.",
+      "description": "W wydaniu v9.1 podaliśmy 0,599 kg CO₂e/kWh jako składnik kopalny. Z załącznika C wynika 0,5982 kg CO₂e/kWh dla tego składnika.",
       "methodology_href": "/metodyki/MET-001-poLCA-EN-PL-2024.html",
       "keywords": [
         "POLCA-EN-PL-LCA-2024",
@@ -105,7 +105,7 @@
         "GWP-fossil"
       ],
       "boundary": "Cykl życia dostarczonej energii; składnik kopalny",
-      "indicator_label": "GWP — składnik kopalny",
+      "indicator_label": "Składnik kopalny śladu węglowego według wyniku głównego wydania v9.1",
       "related_ids": [
         "PL2025_PHYSICAL_DELIVERED_v5",
         "KOBIZE-EN-PL-ENDUSER-2024",

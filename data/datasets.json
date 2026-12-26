@@ -37,15 +37,15 @@
       "unit": "kWh",
       "gwp_total_kg_co2e": 0.553,
       "year": 2024,
-      "last_reviewed_at": "2026-07-31",
-      "next_review_due": "2026-10-31",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-03-26",
       "review_cycle": "quarterly",
       "geography": "PL",
       "technology": "Polski miks energii elektrycznej dla odbiorcy końcowego",
       "data_quality": "official_public",
       "status": "active",
       "source_name": "KOBiZE, wskaźniki emisyjności dla energii elektrycznej za 2024 rok",
-      "source_url": "https://www.kobize.pl/uploads/materialy/materialy_do_pobrania/aktualnosci/2025/142_Wskazniki_emisyjnosci_2025.pdf#page=5",
+      "source_url": "https://dokumenty.kobize.pl/web/dane_analizy/wskazniki_EEE/Wskazniki_emisyjnosci_energii_elektrycznej_2024.pdf#page=5",
       "scope": "Oficjalny wskaźnik KOBiZE dla energii elektrycznej dostarczonej do odbiorcy końcowego. Jest to wskaźnik CO2 ze spalania, a nie pełny wskaźnik LCA CO2e.",
       "methodology_note": "Oficjalny wskaźnik CO2 jako wejście kontrolne i punkt odniesienia. Nie obejmuje pełnego cyklu życia; nie należy automatycznie zastępować nim wskaźnika LCA ani uznawać innego modelu za obowiązkowy.",
       "limitations": "Zakres: tylko CO2 / odbiorca końcowy; nie jest to pełny wskaźnik GWP-fossil w cyklu życia. Rekord ma inną granicę systemu niż wynik 0,599 kg CO2e/kWh.",
@@ -63,7 +63,7 @@
           "name": "KOBiZE",
           "type": "official_public",
           "use": "emisje CO2 i wskaźnik end-user energii elektrycznej",
-          "url": "https://www.kobize.pl/uploads/materialy/materialy_do_pobrania/aktualnosci/2025/142_Wskazniki_emisyjnosci_2025.pdf#page=5"
+          "url": "https://dokumenty.kobize.pl/web/dane_analizy/wskazniki_EEE/Wskazniki_emisyjnosci_energii_elektrycznej_2024.pdf#page=5"
         }
       ],
       "methodology_url": "https://polca.org.pl/metodyka.html",
@@ -86,7 +86,8 @@
       "indicator_unit": "kg CO2/kWh",
       "legacy_field_semantics": {
         "gwp_total_kg_co2e": "Historyczny klucz zawiera CO2 dla odbiorcy końcowego, nie GWP-total. Liczbę zachowano dla zgodności odczytu."
-      }
+      },
+      "source_review_note": "Tabela 2 raportu Krajowego Ośrodka Bilansowania i Zarządzania Emisjami (KOBiZE) podaje 553 kg CO₂ na megawatogodzinę energii elektrycznej dostarczonej odbiorcom końcowym w 2024 r. Odpowiada to 0,553 kg CO₂/kWh. Wskaźnik obejmuje emisję dwutlenku węgla ze spalania paliw."
     },
     {
       "code": "POLCA-EN-PL-LCA-2024",
@@ -100,8 +101,8 @@
       "gwp_luluc_kg_co2e": 0.001,
       "gwp_total_info_kg_co2e": 0.6,
       "year": 2024,
-      "last_reviewed_at": "2026-07-31",
-      "next_review_due": "2026-10-31",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-03-26",
       "review_cycle": "quarterly",
       "geography": "PL",
       "technology": "Historyczny model fizycznego miksu energii dostarczonej do odbiorcy końcowego",
@@ -112,7 +113,7 @@
       "source_name": "poLCA-EN-PL-2024 (KOBiZE + PSE + WUG + GUS + EEA + IPCC/JEC)",
       "source_url": "https://polca.org.pl/data/polca-en-pl-2024.json",
       "scope": "Historyczny model fizycznego miksu energii dostarczonej w Polsce. Dobór danych energii zależy od zastosowania i zasad programu; model nie stanowi automatycznej wartości domyślnej. Nie jest samodzielnym wynikiem A1-A3 produktu.",
-      "methodology_note": "Wynik 0,599 kg CO2e/kWh powstaje z sumy: EF_oper 0,528, WTT_CH4 0,057, WTT_fuels 0,008 i WTT_OZE 0,006 kg CO2e/kWh. Dane wejściowe pochodzą z KOBiZE, PSE, WUG, GUS i EEA; przeliczenie CO2e bazuje na IPCC AR6/EF 3.1 oraz JEC WTT v5. Jest to model jawny, przeznaczony do konsultacji i walidacji zewnętrznej.",
+      "methodology_note": "Wynik główny wydania v9.1 i podział przedstawiony w załączniku C różnią się. Ustalenia z przeglądu źródła podajemy w polu source_review_note.",
       "limitations": "Nie jest oficjalnym wskaźnikiem państwowym. Element WTT_OZE opiera się na wartości referencyjnej z bazy licencjonowanej, dlatego publikowany jest wynik i metodyka, a nie pełny zamknięty inwentarz. Finalna EPD wymaga potwierdzenia aktualnego roku danych i zasad energii kontraktowej.",
       "preferred_replacement": "Zweryfikowane dane dostawcy energii albo aktualizacja roczna po publikacji KOBiZE/PSE/WUG/GUS.",
       "calculation_components": [
@@ -230,9 +231,10 @@
       "indicator_type": "GWP-fossil",
       "indicator_unit": "kg CO2e/kWh",
       "legacy_field_semantics": {
-        "gwp_total_kg_co2e": "Historyczny klucz powiela GWP-fossil. Informacyjny GWP-total zapisano osobno w gwp_total_info_kg_co2e. Liczby zachowano dla zgodności odczytu."
+        "gwp_total_kg_co2e": "Pole zawiera historyczną wartość 0,599 opublikowaną jako składnik kopalny. Rozbieżność z załącznikiem C opisano w polu source_review_note."
       },
-      "review_status": "external_review_not_documented"
+      "review_status": "external_review_not_documented",
+      "source_review_note": "W wydaniu v9.1 podaliśmy 0,599 kg CO₂e/kWh jako składnik kopalny i 0,600 kg CO₂e/kWh jako sumę informacyjną. Z wierszy załącznika C wynika odpowiednio 0,5982 i 0,5987 kg CO₂e/kWh. Wartość 0,599 odpowiada zaokrąglonej sumie wszystkich składników. Do nowych obliczeń wymagających oddzielnej wartości składnika kopalnego potrzebny jest zbiór ze spójnym podziałem wyniku."
     },
     {
       "code": "POLCA-FUEL-DIESEL-DEFAULT-2026",
@@ -406,7 +408,7 @@
       "unit": "tkm",
       "gwp_total_kg_co2e": 0.0843,
       "year": 2023,
-      "last_reviewed_at": "2026-11-23",
+      "last_reviewed_at": "2026-12-26",
       "next_review_due": "2026-12-31",
       "review_cycle": "quarterly",
       "geography": "DE",
@@ -460,7 +462,8 @@
       "epd_use_status": "requires_context_specific_assessment",
       "data_level": "aggregated_indicators_and_parameters",
       "publication_year": 2026,
-      "source_valid_until": 2026
+      "source_valid_until": 2026,
+      "source_review_note": "W niemieckim zbiorze ÖKOBAUDAT dla zestawu ciężarowego o dopuszczalnej masie całkowitej 34–40 t wskaźnik wynosi po zaokrągleniu 0,0843 kg CO₂e na tonokilometr. Wydawca określił ważność wersji 20.26.070 do końca 2026 r. Dla przewozów od 2027 r. potrzebne są dane przewoźnika lub zbiór obejmujący okres przewozu."
     },
     {
       "code": "POLCA-AGG-PL-CRUSHED-DEFAULT-2026",
@@ -6701,7 +6704,7 @@
   "meta": {
     "registry_code": "POLCA-REF-MMA-2026-MVP",
     "version": "2026.12-wypelniacz",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-26",
     "status": "legacy_metadata",
     "methodology_note": "Katalog źródłowy obejmuje bieżące i wycofane rekordy w starszym schemacie danych. W eksporcie portal-catalog.json rekordy wycofane znajdują się w polu withdrawn_datasets.",
     "evidence_levels": {
@@ -6735,6 +6738,6 @@
       "status": "context_specific_selection"
     }
   },
-  "metadata_revision": "2026-12-10",
+  "metadata_revision": "2026-12-26",
   "current_catalog_url": "/data/portal-catalog.json"
 }

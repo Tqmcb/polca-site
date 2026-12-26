@@ -27,15 +27,15 @@
     "unit": "kWh",
     "gwp_total_kg_co2e": 0.553,
     "year": 2024,
-    "last_reviewed_at": "2026-07-31",
-    "next_review_due": "2026-10-31",
+    "last_reviewed_at": "2026-12-26",
+    "next_review_due": "2027-03-26",
     "review_cycle": "quarterly",
     "geography": "PL",
     "technology": "Polski miks energii elektrycznej dla odbiorcy końcowego",
     "data_quality": "official_public",
     "status": "active",
     "source_name": "KOBiZE, wskaźniki emisyjności dla energii elektrycznej za 2024 rok",
-    "source_url": "https://www.kobize.pl/uploads/materialy/materialy_do_pobrania/aktualnosci/2025/142_Wskazniki_emisyjnosci_2025.pdf#page=5",
+    "source_url": "https://dokumenty.kobize.pl/web/dane_analizy/wskazniki_EEE/Wskazniki_emisyjnosci_energii_elektrycznej_2024.pdf#page=5",
     "scope": "Oficjalny wskaźnik KOBiZE dla energii elektrycznej dostarczonej do odbiorcy końcowego. To jest wskaźnik CO2 ze spalania, nie pełny wskaźnik LCA CO2e.",
     "methodology_note": "Oficjalny wskaźnik CO2 jako wejście kontrolne i punkt odniesienia. Nie obejmuje pełnego cyklu życia; nie należy automatycznie zastępować nim wskaźnika LCA ani uznawać innego modelu za obowiązkowy.",
     "limitations": "Zakres CO2 only / end-user; nie jest pełnym GWP-fossil w cyklu życia. Rekord ma inną granicę systemu niż wynik 0,599 kg CO2e/kWh.",
@@ -53,7 +53,7 @@
         "name": "KOBiZE",
         "type": "official_public",
         "use": "emisje CO2 i wskaźnik end-user energii elektrycznej",
-        "url": "https://www.kobize.pl/uploads/materialy/materialy_do_pobrania/aktualnosci/2025/142_Wskazniki_emisyjnosci_2025.pdf#page=5"
+        "url": "https://dokumenty.kobize.pl/web/dane_analizy/wskazniki_EEE/Wskazniki_emisyjnosci_energii_elektrycznej_2024.pdf#page=5"
       }
     ],
     "methodology_url": "https://polca.org.pl/metodyka.html",
@@ -76,8 +76,9 @@
     "indicator_unit": "kg CO2/kWh",
     "legacy_field_semantics": {
       "gwp_total_kg_co2e": "Historyczny klucz zawiera CO2 dla odbiorcy końcowego, nie GWP-total. Liczbę zachowano dla zgodności odczytu."
-    }
+    },
+    "source_review_note": "Tabela 2 raportu Krajowego Ośrodka Bilansowania i Zarządzania Emisjami (KOBiZE) podaje 553 kg CO₂ na megawatogodzinę energii elektrycznej dostarczonej odbiorcom końcowym w 2024 r. Odpowiada to 0,553 kg CO₂/kWh. Wskaźnik obejmuje emisję dwutlenku węgla ze spalania paliw."
   },
-  "metadata_revision": "2026-10-18",
+  "metadata_revision": "2026-12-26",
   "current_catalog_url": "/data/portal-catalog.json"
 }

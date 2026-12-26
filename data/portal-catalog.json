@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "catalog_version": "2026-12-10.1",
+  "catalog_version": "2026-12-26.1",
   "counts": {
     "data_positions": 58,
     "withdrawn_positions": 12,
@@ -193,7 +193,7 @@
       "boundary": "CO₂ ze spalania, energia dla odbiorcy końcowego",
       "indicator_label": "Emisja CO₂",
       "source_name": "KOBiZE, wskaźniki emisyjności dla energii elektrycznej za 2024 rok",
-      "source_url": "https://www.kobize.pl/uploads/materialy/materialy_do_pobrania/aktualnosci/2025/142_Wskazniki_emisyjnosci_2025.pdf#page=5",
+      "source_url": "https://dokumenty.kobize.pl/web/dane_analizy/wskazniki_EEE/Wskazniki_emisyjnosci_energii_elektrycznej_2024.pdf#page=5",
       "formats": [
         "JSON"
       ],
@@ -224,6 +224,9 @@
       "geography": "PL",
       "reference_unit": "kWh",
       "source_record_href": "/data/datasets/KOBIZE-EN-PL-ENDUSER-2024.json",
+      "source_review_note": "Tabela 2 raportu Krajowego Ośrodka Bilansowania i Zarządzania Emisjami (KOBiZE) podaje 553 kg CO₂ na megawatogodzinę energii elektrycznej dostarczonej odbiorcom końcowym w 2024 r. Odpowiada to 0,553 kg CO₂/kWh. Wskaźnik obejmuje emisję dwutlenku węgla ze spalania paliw.",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-03-26",
       "value": 0.553,
       "cpr_family_ids": [],
       "cpr_related": [],
@@ -239,11 +242,11 @@
       "year_type": "reference",
       "status_id": "earlier_model",
       "status_label": "Model 2024",
-      "description": "Wcześniejszy model energii, nadal używany w opublikowanych kalkulatorach. Podana wartość dotyczy składnika kopalnego.",
+      "description": "W wydaniu v9.1 podaliśmy 0,599 kg CO₂e/kWh jako składnik kopalny. Z załącznika C wynika 0,5982 kg CO₂e/kWh dla tego składnika.",
       "href": "/dane/polca-en-pl-lca-2024.html",
       "unit": "kg CO₂e/kWh",
       "boundary": "Cykl życia dostarczonej energii; składnik kopalny",
-      "indicator_label": "GWP — składnik kopalny",
+      "indicator_label": "Składnik kopalny śladu węglowego według wyniku głównego wydania v9.1",
       "source_name": "poLCA-EN-PL-2024 (KOBiZE + PSE + WUG + GUS + EEA + IPCC/JEC)",
       "source_url": "https://polca.org.pl/data/polca-en-pl-2024.json",
       "formats": [
@@ -277,6 +280,9 @@
       "geography": "PL",
       "reference_unit": "kWh",
       "source_record_href": "/data/datasets/POLCA-EN-PL-LCA-2024.json",
+      "source_review_note": "W wydaniu v9.1 podaliśmy 0,599 kg CO₂e/kWh jako składnik kopalny i 0,600 kg CO₂e/kWh jako sumę informacyjną. Z wierszy załącznika C wynika odpowiednio 0,5982 i 0,5987 kg CO₂e/kWh. Wartość 0,599 odpowiada zaokrąglonej sumie wszystkich składników. Do nowych obliczeń wymagających oddzielnej wartości składnika kopalnego potrzebny jest zbiór ze spójnym podziałem wyniku.",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-03-26",
       "value": 0.599,
       "cpr_family_ids": [],
       "cpr_related": [],
@@ -488,6 +494,9 @@
       "geography": "DE",
       "reference_unit": "tkm",
       "source_record_href": "/data/datasets/POLCA-TRUCK-40T-DEFAULT-2026.json",
+      "source_review_note": "W niemieckim zbiorze ÖKOBAUDAT dla zestawu ciężarowego o dopuszczalnej masie całkowitej 34–40 t wskaźnik wynosi po zaokrągleniu 0,0843 kg CO₂e na tonokilometr. Wydawca określił ważność wersji 20.26.070 do końca 2026 r. Dla przewozów od 2027 r. potrzebne są dane przewoźnika lub zbiór obejmujący okres przewozu.",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2026-12-31",
       "source_trace": [
         {
           "name": "ÖKOBAUDAT 2026, LKW-Zug (zestaw ciężarowy), UUID 330f8948-8463-4b63-a14a-3fedcc175180, wersja 20.26.070",

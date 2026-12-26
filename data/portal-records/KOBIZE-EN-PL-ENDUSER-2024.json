@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "catalog_version": "2026-12-10.1",
+  "catalog_version": "2026-12-26.1",
   "record": {
     "id": "KOBIZE-EN-PL-ENDUSER-2024",
     "title": "KOBiZE — energia elektryczna 2024",
@@ -17,7 +17,7 @@
     "boundary": "CO₂ ze spalania, energia dla odbiorcy końcowego",
     "indicator_label": "Emisja CO₂",
     "source_name": "KOBiZE, wskaźniki emisyjności dla energii elektrycznej za 2024 rok",
-    "source_url": "https://www.kobize.pl/uploads/materialy/materialy_do_pobrania/aktualnosci/2025/142_Wskazniki_emisyjnosci_2025.pdf#page=5",
+    "source_url": "https://dokumenty.kobize.pl/web/dane_analizy/wskazniki_EEE/Wskazniki_emisyjnosci_energii_elektrycznej_2024.pdf#page=5",
     "formats": [
       "JSON"
     ],
@@ -48,6 +48,9 @@
     "geography": "PL",
     "reference_unit": "kWh",
     "source_record_href": "/data/datasets/KOBIZE-EN-PL-ENDUSER-2024.json",
+    "source_review_note": "Tabela 2 raportu Krajowego Ośrodka Bilansowania i Zarządzania Emisjami (KOBiZE) podaje 553 kg CO₂ na megawatogodzinę energii elektrycznej dostarczonej odbiorcom końcowym w 2024 r. Odpowiada to 0,553 kg CO₂/kWh. Wskaźnik obejmuje emisję dwutlenku węgla ze spalania paliw.",
+    "last_reviewed_at": "2026-12-26",
+    "next_review_due": "2027-03-26",
     "value": 0.553,
     "cpr_family_ids": [],
     "cpr_related": [],

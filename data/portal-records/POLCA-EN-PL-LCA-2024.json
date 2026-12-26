@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "catalog_version": "2026-12-10.1",
+  "catalog_version": "2026-12-26.1",
   "record": {
     "id": "POLCA-EN-PL-LCA-2024",
     "title": "Energia elektryczna — Polska 2024",
@@ -11,11 +11,11 @@
     "year_type": "reference",
     "status_id": "earlier_model",
     "status_label": "Model 2024",
-    "description": "Wcześniejszy model energii, nadal używany w opublikowanych kalkulatorach. Podana wartość dotyczy składnika kopalnego.",
+    "description": "W wydaniu v9.1 podaliśmy 0,599 kg CO₂e/kWh jako składnik kopalny. Z załącznika C wynika 0,5982 kg CO₂e/kWh dla tego składnika.",
     "href": "/dane/polca-en-pl-lca-2024.html",
     "unit": "kg CO₂e/kWh",
     "boundary": "Cykl życia dostarczonej energii; składnik kopalny",
-    "indicator_label": "GWP — składnik kopalny",
+    "indicator_label": "Składnik kopalny śladu węglowego według wyniku głównego wydania v9.1",
     "source_name": "poLCA-EN-PL-2024 (KOBiZE + PSE + WUG + GUS + EEA + IPCC/JEC)",
     "source_url": "https://polca.org.pl/data/polca-en-pl-2024.json",
     "formats": [
@@ -49,6 +49,9 @@
     "geography": "PL",
     "reference_unit": "kWh",
     "source_record_href": "/data/datasets/POLCA-EN-PL-LCA-2024.json",
+    "source_review_note": "W wydaniu v9.1 podaliśmy 0,599 kg CO₂e/kWh jako składnik kopalny i 0,600 kg CO₂e/kWh jako sumę informacyjną. Z wierszy załącznika C wynika odpowiednio 0,5982 i 0,5987 kg CO₂e/kWh. Wartość 0,599 odpowiada zaokrąglonej sumie wszystkich składników. Do nowych obliczeń wymagających oddzielnej wartości składnika kopalnego potrzebny jest zbiór ze spójnym podziałem wyniku.",
+    "last_reviewed_at": "2026-12-26",
+    "next_review_due": "2027-03-26",
     "value": 0.599,
     "cpr_family_ids": [],
     "cpr_related": [],
