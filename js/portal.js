@@ -43,7 +43,9 @@
             .replace(/[\u0300-\u036f]/g, '').toLowerCase();
     }
     function words(value) {
-        var tokens = normalize(value).replace(/\bcem([ivx]+)(?=\d|\b)/g, 'cem $1').replace(/([a-z])([0-9])/g, '$1 $2').replace(/([0-9])([a-z])/g, '$1 $2').match(/[a-z0-9]+/g) || [];
+        // Keep the Roman numeral in cement labels, including “CEM I” where “i” alone is a stopword.
+        var tokens = normalize(value).replace(/\bcem[\s_-]+([ivx]+)(?![a-z])/g, 'cem$1')
+            .replace(/([a-z])([0-9])/g, '$1 $2').replace(/([0-9])([a-z])/g, '$1 $2').match(/[a-z0-9]+/g) || [];
         var stop = new Set(['czy','jak','do','dla','moge','mozna','mam','sie','w','na','z','i','a','to','co','jest','sa','o','czym','obliczyc','policzyc','wyliczyc','obliczam','policze','oblicze','wybrac','uzyc','stosowac','potrzebuje','chce','ktore','jakie','jaki','jaka']);
         var families = {
             produkt: ['produkt','produktu','produkty','produktow','wyrob','wyrobu','wyroby','wyrobow'],
@@ -80,7 +82,8 @@
         ].map(textValue).join(' ')).join(' ');
     }
     function matchesToken(text, token) {
-        return (' ' + text + ' ').indexOf(' ' + token + (/^\d+$/.test(token) ? ' ' : '')) !== -1;
+        var wholeWord = /^(?:\d+|cem[ivx]+)$/.test(token);
+        return (' ' + text + ' ').indexOf(' ' + token + (wholeWord ? ' ' : '')) !== -1;
     }
 
     function initCatalog() {
@@ -109,7 +112,7 @@
         if (!rows.length || rows.some(function (row) { return !byId.has(row.getAttribute('data-record-id')); })) return;
         var items = rows.map(function (row) {
             var record = byId.get(row.getAttribute('data-record-id'));
-            return { element: row, record: record, text: searchableText(record) };
+            return { element: row, record: record, title: words(record.title).join(' '), text: searchableText(record) };
         });
         var names = ['q', 'category', 'year', 'status', 'kind', 'family'];
         var controls = {};
@@ -161,13 +164,15 @@
             var selected = activeFilter(name);
             return !selected || String(record[field] == null ? '' : record[field]) === selected;
         }
+        var previousQuery = '';
         function render(persist) {
-            var tokens = words(value('q'));
+            var query = value('q');
+            var tokens = words(query);
             if (filterCount) filterCount.textContent = names.filter(function (name) {
                 return name !== 'q' && activeFilter(name);
             }).length;
             var visible = 0;
-            var question = /^(jak|czy|co|ktore|jakie|jaki|jaka|czym)\b/.test(normalize(value('q')));
+            var question = /^(jak|czy|co|ktore|jakie|jaki|jaka|czym)\b/.test(normalize(query));
             items.forEach(function (item) {
                 var match = tokens.every(function (token) { return matchesToken(item.text, token); }) &&
                     matchesFilter(item.record, 'category', 'category_id') &&
@@ -178,13 +183,15 @@
                 item.element.hidden = !match;
                 if (match) visible++;
             });
-            if (main.getAttribute('data-catalog-mode') === 'all') {
+            if (query !== previousQuery) {
+                var phrase = tokens.join(' ');
                 items.map(function (item, index) {
-                    var title = words(item.record.title).join(' ');
-                    var score = tokens.reduce(function (sum, token) { return sum + (matchesToken(title, token) ? 2 : 0); }, 0);
+                    var score = tokens.reduce(function (sum, token) { return sum + (matchesToken(item.title, token) ? 2 : 0); }, 0);
+                    if (phrase && (item.title === phrase || item.title.startsWith(phrase + ' '))) score++;
                     if (question && item.record.status_id === 'guide') score += 10;
                     return {item: item, index: index, score: score};
                 }).sort(function (a, b) { return b.score - a.score || a.index - b.index; }).forEach(function (rank) { resultList.appendChild(rank.item.element); });
+                previousQuery = query;
             }
             if (count) count.textContent = 'Wyniki: ' + visible + ' z ' + items.length + (value('q') ? ' · „' + value('q') + '”' : '');
             if (empty) empty.hidden = visible !== 0;
